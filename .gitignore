@@ -54,3 +54,8 @@ sysinfo.txt
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 *.slnx
 ignore.conf
+
+# 難易度確認用の自動プレイ（ボット）とその結果。コミットしない
+/[Aa]ssets/[Ss]cripts/[Dd]ebug/
+/[Aa]ssets/[Ss]cripts/[Dd]ebug.meta
+/BotLogs/

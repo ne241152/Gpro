@@ -2,7 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// 宇宙人の通常攻撃：範囲内で一番近い敵に稲妻を放ち、そこから 1 → 2 → 4 → 8 体と確率で伝播させる。
+// 宇宙人の通常攻撃：範囲内で一番近い敵に稲妻を放ち、そこから 1 → 2 → 4 → 8 本と確率で伝播させる。
+// 伝わる先は自分以外の近い敵で、一度当たった敵にもまた伝わる（1→2→1→2 もあり）。
 // 稲妻は相手の方向に向き、距離に合わせて伸び縮みする。当たり判定は見た目の稲妻に沿った細い帯。
 // 攻撃力・攻撃速度の強化と分身スキルが効く。
 // （試し用シーンの AlienPlayer は、別の AlienAutoAttack と AlienBeam を使っている）
@@ -21,9 +22,9 @@ public class AlienBeamAttack : BasicAttack
     public float intervalMultiplier = 1.78f;
     [Tooltip("ダメージの基準にする攻撃力。この攻撃力のときに damage の値になる")]
     public float referenceAttackPower = 3f;
-    public float damage = 5.5f;
+    public float damage = 4f;
     [Tooltip("最初に狙う敵を探す範囲")]
-    public float detectRadius = 5.5f;
+    public float detectRadius = 7f;
 
     [Header("伝播")]
     [Tooltip("1体から次に伝わる数（2 なら 1 → 2 → 4）")]
@@ -31,7 +32,7 @@ public class AlienBeamAttack : BasicAttack
     [Tooltip("最初の1体を含めた段の数")]
     public int chainStages = 4;
     [Tooltip("当たった敵から、次の敵を探す範囲")]
-    public float chainRadius = 4f;
+    public float chainRadius = 5f;
     [Tooltip("次の敵へ伝わる確率（1本ごとに判定）。1つ目が 1段目→2段目、2つ目が 2段目→3段目、3つ目が 3段目→4段目")]
     public float[] chainChances = { 0.9f, 0.8f, 0.6f };
 
@@ -60,8 +61,7 @@ public class AlienBeamAttack : BasicAttack
         if (player == null || boltFrames == null || boltFrames.Length == 0) return;
 
         Vector3 center = origin + (Vector3)attackCenterOffset;
-        List<EnemyHealth> first = FindNearest(center, detectRadius, 1,
-            new HashSet<EnemyHealth>(), new HashSet<EnemyHealth>());
+        List<EnemyHealth> first = FindNearest(center, detectRadius, 1, null);
         if (first.Count == 0) return;
 
         // 攻撃力が上がった分だけダメージも上げる
@@ -75,9 +75,9 @@ public class AlienBeamAttack : BasicAttack
     // 段ごとに稲妻を出し、伸びきったら当たった敵から次の敵へ伝える
     IEnumerator ChainRoutine(Vector3 start, EnemyHealth firstTarget, float opacity, float hitDamage)
     {
-        // hit：ダメージを与えた敵（同じ敵には1回だけ）。claimed：狙うと決めた敵
-        HashSet<EnemyHealth> hit = new HashSet<EnemyHealth>();
-        HashSet<EnemyHealth> claimed = new HashSet<EnemyHealth> { firstTarget };
+        // 狙った敵には、伝わってくるたびにダメージを与える（一度当たった敵にも、また伝わってよい）。
+        // passHit：稲妻の通り道でついでに当たった敵。こちらは1回の攻撃につき1回だけ
+        HashSet<EnemyHealth> passHit = new HashSet<EnemyHealth>();
 
         List<Vector3> froms = new List<Vector3> { start };
         List<EnemyHealth> targets = new List<EnemyHealth> { firstTarget };
@@ -91,24 +91,23 @@ public class AlienBeamAttack : BasicAttack
             {
                 Vector3 to = targets[i] != null ? targets[i].transform.position : froms[i];
                 ends.Add(to);
-                StartCoroutine(BoltRoutine(froms[i], to, targets[i], opacity, hitDamage, hit));
+                StartCoroutine(BoltRoutine(froms[i], to, targets[i], opacity, hitDamage, passHit));
             }
 
             yield return new WaitForSeconds(growTime);
             if (this == null) yield break;
             if (stage + 1 >= chainStages) break;
 
-            // 当たった敵（倒れていたら当たった位置）から、近くの敵へ伝える
+            // 当たった敵（倒れていたら当たった位置）から、自分以外の近くの敵へ伝える（すでに当たった敵も候補）
             List<Vector3> nextFroms = new List<Vector3>();
             List<EnemyHealth> nextTargets = new List<EnemyHealth>();
             for (int i = 0; i < targets.Count; i++)
             {
                 Vector3 from = targets[i] != null ? targets[i].transform.position : ends[i];
-                foreach (EnemyHealth next in FindNearest(from, chainRadius, branchCount, claimed, hit))
+                foreach (EnemyHealth next in FindNearest(from, chainRadius, branchCount, targets[i]))
                 {
                     // 伝わるかどうかは1本ごとに運で決める
                     if (Random.value >= ChainChance(stage)) continue;
-                    claimed.Add(next);
                     nextFroms.Add(from);
                     nextTargets.Add(next);
                 }
@@ -120,13 +119,13 @@ public class AlienBeamAttack : BasicAttack
 
     // 1本の稲妻：コマ送りで伸ばし、見えている部分に当たり判定を出し、最後に薄くして消す
     IEnumerator BoltRoutine(Vector3 from, Vector3 to, EnemyHealth target,
-        float opacity, float hitDamage, HashSet<EnemyHealth> hit)
+        float opacity, float hitDamage, HashSet<EnemyHealth> passHit)
     {
         Vector2 diff = to - from;
         float length = diff.magnitude;
         if (length < 0.05f)
         {
-            HitTarget(target, hitDamage, hit);
+            HitTarget(target, hitDamage);
             yield break;
         }
 
@@ -160,7 +159,7 @@ public class AlienBeamAttack : BasicAttack
         {
             int frame = Mathf.Min(boltFrames.Length - 1, (int)(t / Mathf.Max(0.001f, frameDuration)));
             sr.sprite = boltFrames[frame];
-            DamageAlong(from, dir, length * Reach(frame), hitboxWidth, angle, hitDamage, hit);
+            DamageAlong(from, dir, length * Reach(frame), hitboxWidth, angle, hitDamage, passHit, target);
             yield return null;
             if (bolt == null) yield break;
             t += Time.deltaTime;
@@ -168,13 +167,13 @@ public class AlienBeamAttack : BasicAttack
 
         // 伸びきったら、狙った敵には帯から少しずれていても必ず当てる
         sr.sprite = boltFrames[boltFrames.Length - 1];
-        HitTarget(target, hitDamage, hit);
+        HitTarget(target, hitDamage);
 
         // 表示している間は当たり判定を残す
         t = 0f;
         while (t < holdDuration)
         {
-            DamageAlong(from, dir, length, hitboxWidth, angle, hitDamage, hit);
+            DamageAlong(from, dir, length, hitboxWidth, angle, hitDamage, passHit, target);
             yield return null;
             if (bolt == null) yield break;
             t += Time.deltaTime;
@@ -208,8 +207,9 @@ public class AlienBeamAttack : BasicAttack
         return Mathf.Clamp01(frameReach[frame]);
     }
 
+    // 通り道でついでに当たる敵（狙った敵は HitTarget で当てるので除く）
     void DamageAlong(Vector2 from, Vector2 dir, float reach, float width, float angle,
-        float hitDamage, HashSet<EnemyHealth> hit)
+        float hitDamage, HashSet<EnemyHealth> passHit, EnemyHealth target)
     {
         if (reach <= 0f) return;
         Vector2 boxCenter = from + dir * (reach * 0.5f);
@@ -217,27 +217,32 @@ public class AlienBeamAttack : BasicAttack
         {
             if (!col.CompareTag("Enemy")) continue;
             EnemyHealth enemy = col.GetComponentInParent<EnemyHealth>();
-            if (enemy == null || !hit.Add(enemy)) continue;
+            if (enemy == null || enemy == target || !passHit.Add(enemy)) continue;
             enemy.TakeDamage(hitDamage);
         }
     }
 
-    void HitTarget(EnemyHealth target, float hitDamage, HashSet<EnemyHealth> hit)
+    void HitTarget(EnemyHealth target, float hitDamage)
     {
-        if (target == null || !hit.Add(target)) return;
+        if (target == null) return;
         target.TakeDamage(hitDamage);
     }
 
-    // position から radius 以内で近い順に、まだ狙っていない・当たっていない敵を count 体まで探す
-    List<EnemyHealth> FindNearest(Vector3 position, float radius, int count,
-        HashSet<EnemyHealth> claimed, HashSet<EnemyHealth> hit)
+    // position から radius 以内で近い順に、exclude（伝わってきた元の敵自身）以外を count 体まで探す。
+    // 全部の敵を調べず、物理エンジンの範囲検索で円の中にいる敵だけを取り出してから調べる
+    private readonly List<Collider2D> overlapBuffer = new List<Collider2D>();
+    private static readonly ContactFilter2D OverlapFilter = new ContactFilter2D { useTriggers = true };
+
+    List<EnemyHealth> FindNearest(Vector3 position, float radius, int count, EnemyHealth exclude)
     {
         List<EnemyHealth> candidates = new List<EnemyHealth>();
-        foreach (GameObject enemyObject in GameObject.FindGameObjectsWithTag("Enemy"))
+        overlapBuffer.Clear();
+        Physics2D.OverlapCircle(position, radius, OverlapFilter, overlapBuffer);
+        foreach (Collider2D col in overlapBuffer)
         {
-            EnemyHealth enemy = enemyObject.GetComponentInParent<EnemyHealth>();
-            if (enemy == null || claimed.Contains(enemy) || hit.Contains(enemy)
-                || candidates.Contains(enemy)) continue;
+            if (col == null || !col.CompareTag("Enemy")) continue;
+            EnemyHealth enemy = col.GetComponentInParent<EnemyHealth>();
+            if (enemy == null || enemy == exclude || candidates.Contains(enemy)) continue;
             if (Vector2.Distance(position, enemy.transform.position) > radius) continue;
             candidates.Add(enemy);
         }

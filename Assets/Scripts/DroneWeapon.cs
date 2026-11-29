@@ -34,6 +34,13 @@ public class DroneWeapon : MonoBehaviour
     }
 
     //攻撃系
+    [Header("2方向に撃つ設定")]
+    [Tooltip("1回の攻撃で撃つレーザーの本数。狙った敵を中心に左右へ開く")]
+    [Min(1)] public int shotCount = 2;
+    [Tooltip("レーザーを開く角度（度）。2本なら狙った方向から ±この角度")]
+    [Min(0f)] public float spreadAngle = 15f;
+    [Tooltip("レーザー1本のダメージ（固定）。ゾンビを削り、通常攻撃1発で倒せる量にしている")]
+    [Min(0f)] public float shotDamage = 10f / 3f;
     public float minAttackInterval = 0.6f;
     public float maxAttackInterval = 1.4f;
     private float attackTimer = 0f;
@@ -89,10 +96,18 @@ public class DroneWeapon : MonoBehaviour
             Sprite facing = dir.x < 0 ? leftSprite : rightSprite;
             if (facing != null) droneRenderer.sprite = facing;
         }
-        GameObject b = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
-        SpectralAppearance.Apply(b, visualOpacity);
-        b.GetComponent<Rigidbody2D>().linearVelocity = dir * bulletSpeed;
-        b.GetComponent<Bullet>().damage = 5f * damageMultiplier
+        float damage = shotDamage * damageMultiplier
             * (attackSource != null ? attackSource.RiskAttackMultiplier : 1f);
+        int count = Mathf.Max(1, shotCount);
+        for (int i = 0; i < count; i++)
+        {
+            // 本数に合わせて、-spreadAngle から +spreadAngle まで均等に並べる（1本なら真っすぐ）
+            float offset = count == 1 ? 0f : Mathf.Lerp(-spreadAngle, spreadAngle, i / (float)(count - 1));
+            Vector2 shotDir = Quaternion.Euler(0f, 0f, offset) * dir;
+            GameObject b = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
+            SpectralAppearance.Apply(b, visualOpacity);
+            b.GetComponent<Rigidbody2D>().linearVelocity = shotDir * bulletSpeed;
+            b.GetComponent<Bullet>().damage = damage;
+        }
     }
 }

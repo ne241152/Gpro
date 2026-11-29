@@ -7,6 +7,8 @@ public class WizardAutoAttack : MonoBehaviour
     public float detectRadius = 26f;
     public float visualOpacity = 1f;
     public float damageMultiplier = 1f;
+    [Tooltip("ダメージの基準にする攻撃力。この攻撃力のときにメテオ本来のダメージになり、攻撃力が上がるとその分強くなる")]
+    public float referenceAttackPower = 3f;
     [System.NonSerialized] public WizardPlayerController attackSource;
 
     void Awake()
@@ -45,11 +47,30 @@ public class WizardAutoAttack : MonoBehaviour
         }
     }
 
+    // 全部の敵を調べず、物理エンジンの範囲検索で画面に映る範囲の敵だけを取り出してから調べる
+    private readonly System.Collections.Generic.List<Collider2D> overlapBuffer = new System.Collections.Generic.List<Collider2D>();
+    private readonly System.Collections.Generic.HashSet<GameObject> found = new System.Collections.Generic.HashSet<GameObject>();
+    private static readonly ContactFilter2D OverlapFilter = new ContactFilter2D { useTriggers = true };
+
     GameObject[] FindEnemiesInRange()
     {
-        GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
         Camera gameCamera = Camera.main;
         if (gameCamera == null) return System.Array.Empty<GameObject>();
+
+        Vector2 min = gameCamera.ViewportToWorldPoint(new Vector3(0f, 0f, 0f));
+        Vector2 max = gameCamera.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
+        overlapBuffer.Clear();
+        found.Clear();
+        Physics2D.OverlapArea(min, max, OverlapFilter, overlapBuffer);
+        foreach (Collider2D col in overlapBuffer)
+        {
+            if (col == null) continue;
+            GameObject owner = col.CompareTag("Enemy") ? col.gameObject
+                : col.attachedRigidbody != null && col.attachedRigidbody.CompareTag("Enemy") ? col.attachedRigidbody.gameObject : null;
+            if (owner != null) found.Add(owner);
+        }
+        GameObject[] enemies = new GameObject[found.Count];
+        found.CopyTo(enemies);
 
         return System.Array.FindAll(enemies, enemy =>
         {
@@ -69,8 +90,10 @@ public class WizardAutoAttack : MonoBehaviour
         Vector3 spawnPos = target.transform.position + new Vector3(0, 3f, 0);
         GameObject meteor = Instantiate(meteorPrefab, spawnPos, Quaternion.identity);
         Meteor projectile = meteor.GetComponent<Meteor>();
-        if (projectile != null) projectile.damageMultiplier = damageMultiplier
-            * (attackSource != null ? attackSource.RiskAttackMultiplier : 1f);
+        // 攻撃力（リスクベース認証の倍率を含む）に比例させる
+        float powerRate = attackSource != null && referenceAttackPower > 0f
+            ? attackSource.EffectiveAttackPower / referenceAttackPower : 1f;
+        if (projectile != null) projectile.damageMultiplier = damageMultiplier * powerRate;
         SpectralAppearance.Apply(meteor, visualOpacity);
     }
 }

@@ -9,6 +9,10 @@ public class SampleSceneManager : MonoBehaviour
     [Header("キャラクター画像（プレハブ）の配列")]
     public GameObject[] playerPrefabs;
 
+    [Header("魔法使い（ID 0）の設定")]
+    [Tooltip("経験値が寄ってくる範囲の倍率。初心者向けなので、経験値を拾いやすくしている")]
+    [Min(0f)] public float wizardExpAttractionRadiusMultiplier = 1.5f;
+
     [Header("最初からヒエラルキーにいる完璧なPlayer")]
     public GameObject defaultPlayer;
 
@@ -53,6 +57,9 @@ public class SampleSceneManager : MonoBehaviour
                 {
                     // ID 2 = 宇宙人だけ逆操作
                     controller.invertMovement = (selectedID == 2);
+                    // ID 0 = 魔法使いだけ経験値を拾いやすい
+                    controller.expAttractionRadiusMultiplier =
+                        selectedID == 0 ? wizardExpAttractionRadiusMultiplier : 1f;
                 }
 
                 if (meteorAttack != null)

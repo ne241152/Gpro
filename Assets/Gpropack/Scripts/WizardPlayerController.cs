@@ -9,6 +9,8 @@ public class WizardPlayerController : MonoBehaviour
     [Header("移動・アニメーション設定")]
     public float moveSpeed = 3.3f;
     public bool invertMovement = false;
+    // 経験値が寄ってくる範囲の倍率。キャラクターごとの設定は SampleSceneManager で入れる
+    [System.NonSerialized] public float expAttractionRadiusMultiplier = 1f;
     [Header("スマホ操作")]
     public MobileJoystick mobileJoystick;
     public Sprite front;
@@ -47,6 +49,8 @@ public class WizardPlayerController : MonoBehaviour
 
     public float attackPower = 3f;
     public float gatlingInterval = 0.45f;
+    [Tooltip("レベルアップ1回ごとに、カードとは別に攻撃力をこの割合だけ上げる（%）")]
+    [Min(0f)] public float levelUpAttackBonusPercent = 15f;
     public float damageRate = 1.0f;
     public float invincibleTime = 3f;
     [Min(0f)] public float hitInvincibilityDuration = 0.3f;
@@ -58,6 +62,9 @@ public class WizardPlayerController : MonoBehaviour
     private bool hasBurst = false;
     private bool isInvincible = false;
     public bool hasRevive = false;
+    // 演出用。二段階認証（復活）で生き返った瞬間に1回だけ呼ばれる
+    public event System.Action Revived;
+    public bool IsInvincible => isInvincible;
 
     private GameObject currentDrone;
     private GameObject currentSmsCannon;
@@ -296,8 +303,18 @@ if (moveInput != Vector2.zero)
         if (currentExp >= expToNextLevel) {
             currentExp -= expToNextLevel;
             currentLevel++;
-            if (currentLevel == 2) expToNextLevel = 60;
-            else if (currentLevel == 3) expToNextLevel = 60;
+            // どのカードを選んでも、レベルアップで強くなったと感じられるようにする
+            attackPower *= 1f + levelUpAttackBonusPercent / 100f;
+            // 戦闘時間を延ばした分（ボス戦まで 80秒 → 143秒）、必要経験値も約1.8倍にしている
+            // 敵を約1.3倍に増やした分、さらに約1.3倍にしている（72 / 108 / 108 → 94 / 140 / 140）
+            // カードがそろうのが早すぎたため、Lv3以降はさらに約1.5倍にしている（140 → 210）
+            // 序盤が苦しすぎたため、3枚目までの合計は変えずに2枚目を早めている（210 / 210 → 150 / 270）
+            // 敵が経験値を落とす確率を50%にしたので、すべて半分にしている（94 / 150 / 270 / 219 → 47 / 75 / 135 / 110）
+            // 初心者がドローン（2枚目）を取る前にゾンビの段階で負けたため、Lv2→3 だけ減らしている（75 → 55）
+            if (currentLevel == 2) expToNextLevel = 55;
+            // 3枚目が早すぎたため一度 135 → 165 にしたが、初心者には遅すぎたため 140 にしている
+            else if (currentLevel == 3) expToNextLevel = 140;
+            else if (currentLevel == 4) expToNextLevel = 110;
             else expToNextLevel += 5;
             
             if (uiManager != null) {
@@ -334,6 +351,8 @@ if (moveInput != Vector2.zero)
                 hp = maxHp / 2;
                 isInvincible = true;
                 invincibleTimer = 0f;
+                // 復活の演出を呼ぶ（強さには関わらない）
+                Revived?.Invoke();
             }else{
                 hp = 0;
                 if (uiManager != null) {
@@ -380,6 +399,38 @@ if (moveInput != Vector2.zero)
     public void DecreaseMoveSpeed(float percent) { moveSpeed *= (100f - percent) / 100f; }
     public void EnableRevive() { hasRevive = true; }
     public void EnablePasskey() { hasPasskey = true; }
+
+    // =========================
+    // パスキーをそろえたときの特別なパワーアップ
+    // パスキー（1回目）・生体認証（2回目）・同期パスキー（分身）の3枚をすべて取ると発動する
+    // =========================
+    [Header("パスキーをそろえたときの特別なパワーアップ")]
+    [Tooltip("攻撃力の上昇（%）")]
+    [Min(0f)] public float passkeySetAttackBonusPercent = 20f;
+    [Tooltip("攻撃速度の上昇（%）")]
+    [Min(0f)] public float passkeySetAttackSpeedBonusPercent = 15f;
+    [System.NonSerialized] public bool hasBiometric;
+    public bool HasPasskeySet { get; private set; }
+    // 演出用。発動した瞬間に1回だけ呼ばれる
+    public event System.Action PasskeySetCompleted;
+
+    public void EnableBiometric() { hasBiometric = true; }
+
+    // カードを選ぶたびに呼ぶ。3枚そろった最初の1回だけ発動する
+    public void TryCompletePasskeySet()
+    {
+        if (HasPasskeySet || !hasPasskey || !hasBiometric || currentCompanion == null) return;
+        HasPasskeySet = true;
+        IncreaseAttackPowerPercent(passkeySetAttackBonusPercent);
+        IncreaseAttackSpeed(passkeySetAttackSpeedBonusPercent);
+        PlayPasskeySetEffect();
+    }
+
+    // パスキーをそろえたときの演出を呼ぶ場所（デザインはメテオと一緒に後で作る）
+    void PlayPasskeySetEffect()
+    {
+        PasskeySetCompleted?.Invoke();
+    }
     public void EnableDelayBomb()
     {
         if (delayBombPrefab == null) {

@@ -168,6 +168,7 @@ public class UIManager : MonoBehaviour
                         player.IncreaseAttackPowerPercent(50f);
                         player.IncreaseAttackSpeed(50f);
                         player.IncreaseMoveSpeed(50f);
+                        player.EnableBiometric();
                         break;
                     case 3:
                         player.CreateDrone();
@@ -204,8 +205,11 @@ public class UIManager : MonoBehaviour
                 }
                 break;
         }
-        // レベル3到達時のカード選択を終えた時点から強襲までを計測する。
-        if (player.currentLevel >= 3) player.MarkLevel3Acquired();
+        // パスキー・生体認証・同期パスキーの3枚がそろったら、特別なパワーアップを発動する
+        player.TryCompletePasskeySet();
+        // 3回目のレベルアップ（Lv4）のカード選択を終えた時点から、無双モード → 強襲までを計測する。
+        // （関数名は以前の仕様「レベル3」のまま）
+        if (player.currentLevel >= 4) player.MarkLevel3Acquired();
         player.BattlePhase++;
         player.UpdateExpBar();
         levelUpPanel.SetActive(false);

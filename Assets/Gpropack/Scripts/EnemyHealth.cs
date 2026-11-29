@@ -4,6 +4,8 @@ public class EnemyHealth : MonoBehaviour
 {
     public float hp = 15f;
     public GameObject expPrefab;
+    [Tooltip("倒したときに経験値を落とす確率（0〜1）。落ちる数を減らして画面と処理を軽くし、その分必要経験値も減らしている")]
+    [Range(0f, 1f)] public float expDropChance = 0.5f;
     public float knockbackDistance = 0.18f;
     public float knockbackDuration = 0.08f;
     public float flashDuration = 0.1f;
@@ -78,7 +80,8 @@ public class EnemyHealth : MonoBehaviour
             foreach (Collider2D body in GetComponentsInChildren<Collider2D>()) body.enabled = false;
             Rigidbody2D rigidBody = GetComponent<Rigidbody2D>();
             if (rigidBody != null) rigidBody.simulated = false;
-            if (expPrefab != null) Instantiate(expPrefab, transform.position, Quaternion.identity);
+            if (expPrefab != null && Random.value < expDropChance)
+                Instantiate(expPrefab, transform.position, Quaternion.identity);
             Destroy(gameObject, Mathf.Max(0.01f, flashDuration));
             return;
         }
