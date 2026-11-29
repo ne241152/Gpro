@@ -426,7 +426,7 @@ if (moveInput != Vector2.zero)
         PlayPasskeySetEffect();
     }
 
-    // パスキーをそろえたときの演出を呼ぶ場所（デザインはメテオと一緒に後で作る）
+    // パスキーをそろえたときの演出を呼ぶ（演出は PasskeyCompleteEffect.cs）
     void PlayPasskeySetEffect()
     {
         PasskeySetCompleted?.Invoke();

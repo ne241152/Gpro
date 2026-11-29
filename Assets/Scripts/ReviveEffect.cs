@@ -61,17 +61,27 @@ public class ReviveEffect : MonoBehaviour
     private Image[] digits;
     // ゲーム側の乱数（UnityEngine.Random）の状態に左右されないよう、演出専用の乱数を使う
     private readonly System.Random digitRandom = new System.Random();
+    private UIManager uiManager;
     private bool pausedByEffect;
     private float timeScaleBeforePause = 1f;
 
     void Start()
     {
-        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
-        if (playerObject != null) player = playerObject.GetComponent<WizardPlayerController>();
+        player = FindPlayerController();
         if (player == null) return;
         Transform visual = player.transform.Find("WizardSprite");
         if (visual != null) playerVisual = visual.GetComponent<SpriteRenderer>();
         player.Revived += OnRevived;
+    }
+
+    // 起動時はタイトル画面のためプレイヤーが非表示になっていることがある。非表示のものも含めて探す
+    static WizardPlayerController FindPlayerController()
+    {
+        foreach (WizardPlayerController candidate in FindObjectsByType<WizardPlayerController>(FindObjectsInactive.Include))
+        {
+            if (candidate.CompareTag("Player")) return candidate;
+        }
+        return null;
     }
 
     void OnDestroy()
@@ -113,14 +123,22 @@ public class ReviveEffect : MonoBehaviour
             }
 
             canvasObject.SetActive(false);
-            Time.timeScale = timeScaleBeforePause;
             pausedByEffect = false;
+            // 演出の間に結果画面が出た（ゲームが終わった）ときは、止めたままにする
+            if (IsResultShown()) yield break;
+            Time.timeScale = timeScaleBeforePause;
         }
 
         // 3〜4. 周りの敵を押し出し、光の柱と点滅は、ゲームの時間で進める
         PushEnemies();
         StartCoroutine(PillarRoutine());
         StartCoroutine(BlinkRoutine());
+    }
+
+    bool IsResultShown()
+    {
+        if (uiManager == null) uiManager = FindAnyObjectByType<UIManager>();
+        return uiManager != null && uiManager.resultPanel != null && uiManager.resultPanel.activeInHierarchy;
     }
 
     // キャラクターの周りの敵を、キャラクターから離れる向きへ押し出す（敵の動きにある押し出しの仕組みを使う）
@@ -134,6 +152,8 @@ public class ReviveEffect : MonoBehaviour
             if (!other.CompareTag("Enemy")) continue;
             EnemyMove movement = other.GetComponentInParent<EnemyMove>();
             if (movement == null || !pushed.Add(movement)) continue;
+            // ボスは押し出さない（攻撃が当たったときの押し戻しと同じく、ボスは対象外）
+            if (movement.GetComponent<BossController>() != null) continue;
             Vector2 direction = (Vector2)movement.transform.position - center;
             // ちょうど重なっている敵は、向きが決まらないので適当な向きへ押す
             if (direction.sqrMagnitude < 0.0001f) direction = Random.insideUnitCircle;
@@ -185,10 +205,24 @@ public class ReviveEffect : MonoBehaviour
     IEnumerator BlinkRoutine()
     {
         if (player == null || playerVisual == null) yield break;
-        while (player != null && player.IsInvincible)
+        // ゲームの時間で数える。ゲームが止まっている間（レベルアップ画面・結果画面など）は、
+        // キャラを表示したまま待ち、再開したら残りの無敵の間だけ点滅を続ける
+        float elapsed = 0f;
+        while (player != null && player.IsInvincible && playerVisual != null)
         {
-            playerVisual.enabled = !playerVisual.enabled;
-            yield return new WaitForSeconds(blinkInterval);
+            if (Time.timeScale <= 0f)
+            {
+                playerVisual.enabled = true;
+                yield return null;
+                continue;
+            }
+            elapsed += Time.deltaTime;
+            if (elapsed >= blinkInterval)
+            {
+                elapsed -= blinkInterval;
+                playerVisual.enabled = !playerVisual.enabled;
+            }
+            yield return null;
         }
         if (playerVisual != null) playerVisual.enabled = true;
     }

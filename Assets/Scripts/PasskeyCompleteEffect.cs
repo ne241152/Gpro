@@ -48,12 +48,21 @@ public class PasskeyCompleteEffect : MonoBehaviour
 
     void Start()
     {
-        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
-        if (playerObject != null) player = playerObject.GetComponent<WizardPlayerController>();
+        player = FindPlayerController();
         if (player == null) return;
         Transform visual = player.transform.Find("WizardSprite");
         if (visual != null) playerVisual = visual.GetComponent<SpriteRenderer>();
         player.PasskeySetCompleted += OnPasskeySetCompleted;
+    }
+
+    // 起動時はタイトル画面のためプレイヤーが非表示になっていることがある。非表示のものも含めて探す
+    static WizardPlayerController FindPlayerController()
+    {
+        foreach (WizardPlayerController candidate in FindObjectsByType<WizardPlayerController>(FindObjectsInactive.Include))
+        {
+            if (candidate.CompareTag("Player")) return candidate;
+        }
+        return null;
     }
 
     void OnDestroy()
@@ -112,7 +121,8 @@ public class PasskeyCompleteEffect : MonoBehaviour
     IEnumerator GlowRoutine()
     {
         if (playerVisual == null) yield break;
-        Color original = playerVisual.color;
+        // 今の色は被弾の赤の途中かもしれないので、元の色は白とする（キャラの絵は白で表示している）
+        Color original = Color.white;
         // 白い光が収まってから光らせる
         float wait = 0f;
         while (wait < flashDuration) { wait += Time.deltaTime; yield return null; }
