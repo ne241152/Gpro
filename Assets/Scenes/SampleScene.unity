@@ -5153,7 +5153,7 @@ PrefabInstance:
       objectReference: {fileID: 9135767063249597970, guid: 02a8faa0a016a42a1ace488cc40d0421, type: 3}
     - target: {fileID: 3883314898495956719, guid: ee2c1a059a9bb45e4862616e50d63774, type: 3}
       propertyPath: expToNextLevel
-      value: 40
+      value: 47
       objectReference: {fileID: 0}
     - target: {fileID: 3883314898495956719, guid: ee2c1a059a9bb45e4862616e50d63774, type: 3}
       propertyPath: delayBombPrefab
@@ -5189,7 +5189,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7584904733753895881, guid: ee2c1a059a9bb45e4862616e50d63774, type: 3}
       propertyPath: detectRadius
-      value: 26
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6744,6 +6744,64 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1968267941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1968267937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5de1647db2b744e28c81e8eea4613fdd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frameSprite: {fileID: 21300000, guid: bc7b1b92bcce48d1805f69062b89aa2f, type: 3}
+  warningBannerSprite: {fileID: 21300000, guid: d434d43c895c4d9cacdf9d2f652b89f3, type: 3}
+--- !u!114 &1968267942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1968267937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ca2e0ad3084c6fa8eb623323b10e59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  codePanelSprite: {fileID: 21300000, guid: 6619658b7bad447dbc210a4c6831cf60, type: 3}
+  successIconSprite: {fileID: 21300000, guid: e846c457dc7545578abafcfbe73e9880, type: 3}
+  pillarFrames:
+  - {fileID: 21300000, guid: 3bcf28cd0a64485d97c6b6113f003b67, type: 3}
+  - {fileID: 21300000, guid: 5ed1d3fba34d412494594de398411206, type: 3}
+  - {fileID: 21300000, guid: 7fb77ab4353a4768a63a95eb88147a8a, type: 3}
+  - {fileID: 21300000, guid: 38a0632756b548968527ef468ccc2686, type: 3}
+  digitSprites:
+  - {fileID: 21300000, guid: f35092032db24787ab245070e766bdcf, type: 3}
+  - {fileID: 21300000, guid: 664003800bbb49e0af90b80da71bf991, type: 3}
+  - {fileID: 21300000, guid: 127f828fa48e47259752fec14b4fc78a, type: 3}
+  - {fileID: 21300000, guid: 20fed5a866a9490a8a3b83c5833d1582, type: 3}
+  - {fileID: 21300000, guid: 78ee43202e7c460984938a559ebc1e5c, type: 3}
+  - {fileID: 21300000, guid: db344e04fd9643d5bdd68be6be4cc34e, type: 3}
+  - {fileID: 21300000, guid: a9f60f36c059427bb9f00f28e9ad5d32, type: 3}
+  - {fileID: 21300000, guid: bc127a0b7f494009a761b201dde0e92b, type: 3}
+  - {fileID: 21300000, guid: a81727f261fb4eadaaf0408f114be3f8, type: 3}
+  - {fileID: 21300000, guid: 2d94d7d2f18c4031b6ebeb813f5c0d50, type: 3}
+--- !u!114 &1968267943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1968267937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02fbbdd4d85146c78ba6288af90f0e9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  iconSprite: {fileID: 21300000, guid: 87a0c34476b2417ab34c9f6416d2a09b, type: 3}
+  textSprite: {fileID: 21300000, guid: e2d094a1ffb04665a1a99a472a3e5d96, type: 3}
 --- !u!1 &1968267937
 GameObject:
   m_ObjectHideFlags: 0
@@ -6755,6 +6813,9 @@ GameObject:
   - component: {fileID: 1968267939}
   - component: {fileID: 1968267938}
   - component: {fileID: 1968267940}
+  - component: {fileID: 1968267941}
+  - component: {fileID: 1968267942}
+  - component: {fileID: 1968267943}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -6782,7 +6843,7 @@ MonoBehaviour:
   - {fileID: 1673305358250306745, guid: 255421ea9d1d40238a6da4be26f5d031, type: 3}
   bossPrefab: {fileID: 9189011263165887692, guid: ebb742597625a4b15badc800da2f7207, type: 3}
   bossHpSlider: {fileID: 1090189872}
-  bossStartRemainingTime: 40
+  bossStartRemainingTime: 28
   doubleSpawnPrefab: {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
   spawnPhases:
   - startTime: 0
@@ -6790,20 +6851,20 @@ MonoBehaviour:
     - {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
     - {fileID: 1673305358250306745, guid: 9f969baa188446a6807dea97f74c1349, type: 3}
     populationWeights: 0900000001000000
-    maxActiveEnemies: 135
-  - startTime: 40
+    maxActiveEnemies: 150
+  - startTime: 45
     prefabs:
     - {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
     - {fileID: 1673305358250306745, guid: 9f969baa188446a6807dea97f74c1349, type: 3}
     populationWeights: 0300000007000000
-    maxActiveEnemies: 120
-  - startTime: 80
+    maxActiveEnemies: 175
+  - startTime: 95
     prefabs:
     - {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
     - {fileID: 1673305358250306745, guid: 9f969baa188446a6807dea97f74c1349, type: 3}
     - {fileID: 1673305358250306745, guid: 255421ea9d1d40238a6da4be26f5d031, type: 3}
     populationWeights: 020000000600000002000000
-    maxActiveEnemies: 150
+    maxActiveEnemies: 215
   assaultDelay: 20
   assaultPhase:
     startTime: 0
@@ -6812,11 +6873,11 @@ MonoBehaviour:
     - {fileID: 1673305358250306745, guid: 9f969baa188446a6807dea97f74c1349, type: 3}
     - {fileID: 1673305358250306745, guid: 255421ea9d1d40238a6da4be26f5d031, type: 3}
     populationWeights: 020000000400000004000000
-    maxActiveEnemies: 200
+    maxActiveEnemies: 260
   timerText: {fileID: 794336380}
   uiManager: {fileID: 1501246635}
-  timeLimit: 120
-  maxActiveEnemies: 180
+  timeLimit: 180
+  maxActiveEnemies: 235
 --- !u!4 &1968267939
 Transform:
   m_ObjectHideFlags: 0
