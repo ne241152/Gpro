@@ -58,6 +58,13 @@ login_section_end = register.rfind('\n</body>')
 if login_section_start < 0 or login_section_end < login_section_start:
     parser.error("登録ページのログインテスト領域が見つかりません")
 register = register[:login_section_start] + register[login_section_end:]
+# 展示登録画面に案内役の先生を表示する（元の認証処理は変更しない）。
+style_anchor = '  </style>'
+title_anchor = '  <h1>Gpro パスキー体験</h1>'
+if register.count(style_anchor) != 1 or register.count(title_anchor) != 1:
+    parser.error('登録ページの先生画像の挿入先が見つかりません')
+register = register.replace(style_anchor, "    .gpro-teacher { display: block; width: min(52vw, 210px); height: auto; margin: 16px auto 12px; image-rendering: pixelated; }\n" + style_anchor, 1)
+register = register.replace(title_anchor, title_anchor + '\n' + "  <img class=\"gpro-teacher\" src=\"gpro-teacher.png\" alt=\"案内役の先生\" width=\"256\" height=\"256\">", 1)
 
 if dest.exists():
     shutil.rmtree(dest)
