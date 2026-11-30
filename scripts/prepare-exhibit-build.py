@@ -64,6 +64,7 @@ if dest.exists():
 shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".DS_Store"))
 (dest / "index.html").write_text(html, encoding="utf-8")
 shutil.copy2(tpl / "passkey-exhibit.js", dest / "passkey-exhibit.js")
+shutil.copy2(tpl / "gpro-teacher.png", dest / "gpro-teacher.png")
 (dest / "register.html").write_text(register, encoding="utf-8")
 print("展示テスト版の作成完了:", dest)
 print("QRコード用: https://ne241152.github.io/Gpro/exhibit-test/register.html")
