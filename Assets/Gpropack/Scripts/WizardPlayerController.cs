@@ -250,9 +250,11 @@ if (hpFillTransform != null)
         // 吹き飛ばし中は、入力より吹き飛ばしを優先する
         if (knockbackRemaining > 0f)
         {
-            knockbackRemaining -= Time.fixedDeltaTime;
+            // 最後の1回は残り時間の分だけ動かし、指定の距離ちょうどにする
+            float step = Mathf.Min(Time.fixedDeltaTime, knockbackRemaining);
+            knockbackRemaining -= step;
             rb.MovePosition(
-                rb.position + knockbackVelocity * Time.fixedDeltaTime
+                rb.position + knockbackVelocity * step
             );
             return;
         }
