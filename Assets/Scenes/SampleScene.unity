@@ -6845,7 +6845,7 @@ MonoBehaviour:
   assaultHpMultiplier: 1
   timerText: {fileID: 794336380}
   uiManager: {fileID: 1501246635}
-  timeLimit: 120
+  timeLimit: 180
   aheadSpawnChance: 0.7
   aheadSpawnAngle: 60
   aheadSpawnMinSpeed: 1

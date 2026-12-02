@@ -66,11 +66,6 @@ public class PCStageManager : MonoBehaviour
 
         Vector2Int newPlayerChunk = GetPlayerChunk();
 
-        Debug.Log(
-            "Player座標: " + player.position +
-            " / 判定チャンク: " + newPlayerChunk
-        );
-
         // プレイヤーが別のチャンクへ移動したとき
         if (newPlayerChunk != currentPlayerChunk)
         {

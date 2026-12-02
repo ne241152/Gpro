@@ -204,9 +204,6 @@ public class UIManager : MonoBehaviour
                 }
                 switch (cardNo){
                     case 1:
-                        player.IncreaseAttackSpeed(20f);
-                        player.IncreaseDefense(10f);
-                        player.IncreaseMoveSpeed(10f);
                         // バリアを有効化
                         if (linkBarrier != null)
                         {
@@ -326,7 +323,7 @@ public class UIManager : MonoBehaviour
                             "解読にはより多くの時間が必要となり、敵は簡単には突破できない。\n" +
                             "しかし扱いづらくなり行動は少し鈍くなる。\n\n" +
                             "<color=#FF0000>効果</color>\n" +
-                            "最大HP・攻撃力 <color=#FFFF00>UP</color>\n" +
+                            "最大HP・防御力 <color=#FFFF00>UP</color>\n" +
                             "攻撃速度 <color=#00BFFF>DOWN</color>";
                         //hintText.text = "【長いパスワード】\n\n文字数が多いほど解読時間は爆発的に伸びます。\n強力ですが、入力が面倒になるため「攻撃速度低下」のデメリットがついています。";
                         break;

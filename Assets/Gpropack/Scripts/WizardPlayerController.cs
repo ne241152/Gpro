@@ -398,6 +398,9 @@ if (hpFillTransform != null)
             return;
         }
 
+        dmg = Mathf.RoundToInt(dmg * EffectiveDamageRate);
+        if (dmg <= 0) return;
+
         hitInvincibilityUntil = Time.time + hitInvincibilityDuration;
         hp -= dmg;
         GameplayAudio.Play(GameplaySound.PlayerHit);
