@@ -50,6 +50,47 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+// 連携バリアがプレイヤーを守っているか
+public bool IsBarrierProtecting
+{
+    get
+    {
+        LinkBarrierController barrier =
+            GetComponentInChildren<LinkBarrierController>();
+        return barrier != null && barrier.IsProtecting;
+    }
+}
+
+// ボスの攻撃によるダメージ
+// 連携バリアがあれば、バリアの耐久値を1削ってダメージを防ぎ、プレイヤーを吹き飛ばす
+public void TakeBossDamage(
+    int damage,
+    Vector2 knockbackDirection,
+    float knockbackDistance,
+    float knockbackDuration = 0.15f)
+{
+    LinkBarrierController barrier =
+        GetComponentInChildren<LinkBarrierController>();
+
+    if (barrier != null && barrier.IsProtecting)
+    {
+        barrier.AbsorbBossHit();
+
+        WizardPlayerController controller =
+            GetComponent<WizardPlayerController>();
+        if (controller != null)
+        {
+            controller.ApplyKnockback(
+                knockbackDirection,
+                knockbackDistance,
+                knockbackDuration);
+        }
+        return;
+    }
+
+    TakeDamage(damage);
+}
+
 public void TakeDamage(int damage)
 {
     var controller = GetComponent<WizardPlayerController>();
