@@ -69,6 +69,7 @@ public class HeroWhipAttack : BasicAttack
             dir * size.x * (0.5f + forwardOffset), size.y * verticalOffset, 0f);
 
         SpriteRenderer sr = SpawnEffect(center, scale, toLeft, opacity);
+        GameplayAudio.Play(GameplaySound.Whip);
         float damage = player.EffectiveAttackPower * damageScale * damageMultiplier;
         StartCoroutine(PlayAndDestroy(sr, center, Vector2.Scale(size, hitboxScale), damage));
     }

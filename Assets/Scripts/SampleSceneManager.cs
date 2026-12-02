@@ -218,6 +218,8 @@ public class SampleSceneManager : MonoBehaviour
             if (defaultPlayer != null)
                 defaultPlayer.SetActive(true);
 
+            GameplayAudio.StartBattleMusic();
+
             PlayerPrefs.SetInt("IsGameStart", 0);
             PlayerPrefs.Save();
         }

@@ -18,6 +18,9 @@ public class StoryDialogueLine
 public class StoryDialoguePage
 {
     public StoryDialogueLine[] lines;
+
+    [Tooltip("このページの画像を表示したときに一度だけ鳴る効果音")]
+    public AudioClip entrySound;
 }
 
 
@@ -118,24 +121,20 @@ public class StoryManager : MonoBehaviour
         storyImage.sprite = storySprites[currentIndex];
         currentLineIndex = 0;
 
+        GameplayAudio.PlayOneShot(GetCurrentPage()?.entrySound);
         ShowLine();
     }
 
-    StoryDialogueLine[] GetCurrentLines()
+    StoryDialoguePage GetCurrentPage()
     {
-        if (storyPages == null ||
-            currentIndex >= storyPages.Length ||
-            storyPages[currentIndex] == null)
-        {
-            return null;
-        }
-
-        return storyPages[currentIndex].lines;
+        return storyPages != null && currentIndex < storyPages.Length
+            ? storyPages[currentIndex]
+            : null;
     }
 
     void ShowLine()
     {
-        StoryDialogueLine[] lines = GetCurrentLines();
+        StoryDialogueLine[] lines = GetCurrentPage()?.lines;
 
         if (lines == null ||
             lines.Length == 0)
@@ -190,7 +189,7 @@ public class StoryManager : MonoBehaviour
             return;
         }
 
-        StoryDialogueLine[] lines = GetCurrentLines();
+        StoryDialogueLine[] lines = GetCurrentPage()?.lines;
 
         // 同じ画像に次のセリフがあれば表示
         if (lines != null &&

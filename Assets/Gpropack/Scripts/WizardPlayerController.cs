@@ -337,6 +337,7 @@ if (hpFillTransform != null)
         if (currentExp >= expToNextLevel) {
             currentExp -= expToNextLevel;
             currentLevel++;
+            GameplayAudio.Play(GameplaySound.LevelUp);
             // どのカードを選んでも、レベルアップで強くなったと感じられるようにする
             attackPower *= 1f + levelUpAttackBonusPercent / 100f;
             // 戦闘時間を延ばした分（ボス戦まで 80秒 → 143秒）、必要経験値も約1.8倍にしている
@@ -399,6 +400,7 @@ if (hpFillTransform != null)
 
         hitInvincibilityUntil = Time.time + hitInvincibilityDuration;
         hp -= dmg;
+        GameplayAudio.Play(GameplaySound.PlayerHit);
         if (hp <= 0) {
             if (hasRevive){
                 hasRevive = false;

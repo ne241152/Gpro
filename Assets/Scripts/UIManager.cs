@@ -87,6 +87,7 @@ public class UIManager : MonoBehaviour
     // タイトル画面を表示
     public void ShowTitle()
     {
+        GameplayAudio.StopBattleMusic();
         titlePanel.SetActive(true);
         gameHUDPanel.SetActive(false);
         levelUpPanel.SetActive(false);
@@ -107,7 +108,8 @@ public class UIManager : MonoBehaviour
         if (player != null) player.gameObject.SetActive(true);
         if (enemySpawner != null) enemySpawner.SetActive(true);
 
-        Time.timeScale = 1; 
+        Time.timeScale = 1;
+        GameplayAudio.StartBattleMusic();
     }
 
     // レベルアップ画面を表示
@@ -238,6 +240,7 @@ public class UIManager : MonoBehaviour
     // クリアまたは失敗画面を表示
     public void ShowResult(bool isClear)
     {
+        GameplayAudio.StopBattleMusic();
         resultPanel.SetActive(true);
         gameHUDPanel.SetActive(false);
         Time.timeScale = 0;

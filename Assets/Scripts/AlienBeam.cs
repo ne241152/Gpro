@@ -19,6 +19,7 @@ public class AlienBeam : MonoBehaviour
     {
         // 一定時間が経過したらビームを消す
         Destroy(gameObject, lifeTime);
+        GameplayAudio.Play(GameplaySound.Beam);
     }
 
     void OnTriggerEnter2D(Collider2D collision)
