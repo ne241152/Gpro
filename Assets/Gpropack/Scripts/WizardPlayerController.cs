@@ -84,6 +84,17 @@ public class WizardPlayerController : MonoBehaviour
 
     public bool IsBossMovementLocked => bossMovementLocked;
 
+    // 吹き飛ばし（連携バリアでボスの攻撃を防いだときなど）
+    private Vector2 knockbackVelocity;
+    private float knockbackRemaining;
+
+    public void ApplyKnockback(Vector2 direction, float distance, float duration)
+    {
+        if (duration <= 0f || distance <= 0f || direction == Vector2.zero) return;
+        knockbackVelocity = direction.normalized * distance / duration;
+        knockbackRemaining = duration;
+    }
+
         // ボスの攻撃から移動制限を切り替える
     public void SetBossMovementLocked(bool locked)
     {
@@ -235,6 +246,16 @@ if (hpFillTransform != null)
     void FixedUpdate()
     {
         if (rb == null) return;
+
+        // 吹き飛ばし中は、入力より吹き飛ばしを優先する
+        if (knockbackRemaining > 0f)
+        {
+            knockbackRemaining -= Time.fixedDeltaTime;
+            rb.MovePosition(
+                rb.position + knockbackVelocity * Time.fixedDeltaTime
+            );
+            return;
+        }
 
         // ボスの攻撃による拘束中は移動を停止
         if (bossMovementLocked)

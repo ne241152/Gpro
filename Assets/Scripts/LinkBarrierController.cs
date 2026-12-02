@@ -50,6 +50,20 @@ public class LinkBarrierController : MonoBehaviour
         Debug.Log("連携バリアが有効になりました");
     }
 
+    // ボスの攻撃を受けたとき、すべてのバリアの耐久値を1ずつ削る
+    public void AbsorbBossHit()
+    {
+        if (!IsProtecting) return;
+
+        bool shouldBreak = false;
+        foreach (BarrierPiece piece in barrierPieces)
+        {
+            if (piece != null && piece.ReduceDurability(1)) shouldBreak = true;
+        }
+
+        if (shouldBreak) BreakAll();
+    }
+
     public void BreakAll()
     {
         if (isBroken) return;
