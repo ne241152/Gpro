@@ -1,0 +1,3211 @@
+fileFormatVersion: 2
+guid: 782e5dcf027644e539e943abf6962b0b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4689503978492266050
+    second: moveMagicCircle_0
+  - first:
+      213: 5821003702218921455
+    second: moveMagicCircle_1
+  - first:
+      213: -5793205932663312465
+    second: moveMagicCircle_2
+  - first:
+      213: -6940600588484662961
+    second: moveMagicCircle_3
+  - first:
+      213: 3410116014726340258
+    second: moveMagicCircle_4
+  - first:
+      213: -4690627180995785482
+    second: moveMagicCircle_5
+  - first:
+      213: 3788909598983257947
+    second: moveMagicCircle_6
+  - first:
+      213: 818407987270297695
+    second: moveMagicCircle_7
+  - first:
+      213: 8918559708659514567
+    second: moveMagicCircle_8
+  - first:
+      213: 2084006573715691327
+    second: moveMagicCircle_9
+  - first:
+      213: 2213136737826555040
+    second: moveMagicCircle_10
+  - first:
+      213: -3467441960017886747
+    second: moveMagicCircle_11
+  - first:
+      213: 6781722786455970890
+    second: moveMagicCircle_12
+  - first:
+      213: -4843049578141429563
+    second: moveMagicCircle_13
+  - first:
+      213: -8765678655251856004
+    second: moveMagicCircle_14
+  - first:
+      213: 519872736517449739
+    second: moveMagicCircle_15
+  - first:
+      213: -4224200836539857646
+    second: moveMagicCircle_16
+  - first:
+      213: 2411860881829614744
+    second: moveMagicCircle_17
+  - first:
+      213: -3329860788329761094
+    second: moveMagicCircle_18
+  - first:
+      213: 2215834974652095072
+    second: moveMagicCircle_19
+  - first:
+      213: 1051072657802546959
+    second: moveMagicCircle_20
+  - first:
+      213: -657202156351229665
+    second: moveMagicCircle_21
+  - first:
+      213: 4281619174755861886
+    second: moveMagicCircle_22
+  - first:
+      213: 7964079379320459341
+    second: moveMagicCircle_23
+  - first:
+      213: 4966208882539044753
+    second: moveMagicCircle_24
+  - first:
+      213: -1122864625642531562
+    second: moveMagicCircle_25
+  - first:
+      213: 5944774108956328578
+    second: moveMagicCircle_26
+  - first:
+      213: -7608173159188547737
+    second: moveMagicCircle_27
+  - first:
+      213: -602466029910928889
+    second: moveMagicCircle_28
+  - first:
+      213: -2550883715193124017
+    second: moveMagicCircle_29
+  - first:
+      213: 5643379655050257386
+    second: moveMagicCircle_30
+  - first:
+      213: -1149040847749084280
+    second: moveMagicCircle_31
+  - first:
+      213: -8602446561018045182
+    second: moveMagicCircle_32
+  - first:
+      213: 8913131487122037525
+    second: moveMagicCircle_33
+  - first:
+      213: 8729363796907274206
+    second: moveMagicCircle_34
+  - first:
+      213: 6109807844549143813
+    second: moveMagicCircle_35
+  - first:
+      213: 2491068131820189504
+    second: moveMagicCircle_36
+  - first:
+      213: -531525887354963085
+    second: moveMagicCircle_37
+  - first:
+      213: -380035895910097981
+    second: moveMagicCircle_38
+  - first:
+      213: -6894481223951452314
+    second: moveMagicCircle_39
+  - first:
+      213: 2582636751567150936
+    second: moveMagicCircle_40
+  - first:
+      213: 3074766004579372208
+    second: moveMagicCircle_41
+  - first:
+      213: -8661588456263322990
+    second: moveMagicCircle_42
+  - first:
+      213: -5614692167622495906
+    second: moveMagicCircle_43
+  - first:
+      213: 1801858253993723796
+    second: moveMagicCircle_44
+  - first:
+      213: 3945042040175527634
+    second: moveMagicCircle_45
+  - first:
+      213: -6549466315304319697
+    second: moveMagicCircle_46
+  - first:
+      213: 8785598696175807115
+    second: moveMagicCircle_47
+  - first:
+      213: 5801740251818010177
+    second: moveMagicCircle_48
+  - first:
+      213: -6875286328217211440
+    second: moveMagicCircle_49
+  - first:
+      213: -492809426664037628
+    second: moveMagicCircle_50
+  - first:
+      213: 4727837798882455448
+    second: moveMagicCircle_51
+  - first:
+      213: -2643368588311557621
+    second: moveMagicCircle_52
+  - first:
+      213: -7885982584785050331
+    second: moveMagicCircle_53
+  - first:
+      213: -4733975368846822395
+    second: moveMagicCircle_54
+  - first:
+      213: -5668238028393045573
+    second: moveMagicCircle_55
+  - first:
+      213: -1793294362394672182
+    second: moveMagicCircle_56
+  - first:
+      213: -5127607458017205799
+    second: moveMagicCircle_57
+  - first:
+      213: -3757194806263179793
+    second: moveMagicCircle_58
+  - first:
+      213: 4706262383201927713
+    second: moveMagicCircle_59
+  - first:
+      213: -8763520895403373734
+    second: moveMagicCircle_60
+  - first:
+      213: -871783900372294489
+    second: moveMagicCircle_61
+  - first:
+      213: -5259006711727866623
+    second: moveMagicCircle_62
+  - first:
+      213: 7972708824869855156
+    second: moveMagicCircle_63
+  - first:
+      213: 3931196031876769499
+    second: moveMagicCircle_64
+  - first:
+      213: -4908718103987335458
+    second: moveMagicCircle_65
+  - first:
+      213: 650885591135118068
+    second: moveMagicCircle_66
+  - first:
+      213: 8893253382619028065
+    second: moveMagicCircle_67
+  - first:
+      213: -1789739393809725143
+    second: moveMagicCircle_68
+  - first:
+      213: 4224599544201097056
+    second: moveMagicCircle_69
+  - first:
+      213: -6631446696917308499
+    second: moveMagicCircle_70
+  - first:
+      213: -2414755459650387937
+    second: moveMagicCircle_71
+  - first:
+      213: 2016211173505823292
+    second: moveMagicCircle_72
+  - first:
+      213: -927407016363257878
+    second: moveMagicCircle_73
+  - first:
+      213: 8015325118481894753
+    second: moveMagicCircle_74
+  - first:
+      213: 6547243758351818066
+    second: moveMagicCircle_75
+  - first:
+      213: 4673986579562490737
+    second: moveMagicCircle_76
+  - first:
+      213: -7131745249137230014
+    second: moveMagicCircle_77
+  - first:
+      213: -112044849232834308
+    second: moveMagicCircle_78
+  - first:
+      213: -6698678309874649831
+    second: moveMagicCircle_79
+  - first:
+      213: 7314099625417630514
+    second: moveMagicCircle_80
+  - first:
+      213: -5272532188890236403
+    second: moveMagicCircle_81
+  - first:
+      213: 1636453777902391206
+    second: moveMagicCircle_82
+  - first:
+      213: -6888417582917685765
+    second: moveMagicCircle_83
+  - first:
+      213: -7523526623112818853
+    second: moveMagicCircle_84
+  - first:
+      213: -3711877823018800075
+    second: moveMagicCircle_85
+  - first:
+      213: -29549093864262570
+    second: moveMagicCircle_86
+  - first:
+      213: 6373580642160785036
+    second: moveMagicCircle_87
+  - first:
+      213: -4732251852754497281
+    second: moveMagicCircle_88
+  - first:
+      213: 8962122647722037169
+    second: moveMagicCircle_89
+  - first:
+      213: -353796067663070477
+    second: moveMagicCircle_90
+  - first:
+      213: -4813319328446550705
+    second: moveMagicCircle_91
+  - first:
+      213: -5921712212409425217
+    second: moveMagicCircle_92
+  - first:
+      213: -4913996678979735095
+    second: moveMagicCircle_93
+  - first:
+      213: -8317335379639773379
+    second: moveMagicCircle_94
+  - first:
+      213: -8740171919487147268
+    second: moveMagicCircle_95
+  - first:
+      213: 1499816566407155604
+    second: moveMagicCircle_96
+  - first:
+      213: 8521456075738482030
+    second: moveMagicCircle_97
+  - first:
+      213: 8235444857057542198
+    second: moveMagicCircle_98
+  - first:
+      213: 2551677691363842864
+    second: moveMagicCircle_99
+  - first:
+      213: -4519626471521529667
+    second: moveMagicCircle_100
+  - first:
+      213: -5569413615301095085
+    second: moveMagicCircle_101
+  - first:
+      213: 6623724963439212354
+    second: moveMagicCircle_102
+  - first:
+      213: 3407236014481104434
+    second: moveMagicCircle_103
+  - first:
+      213: -4257932982779060235
+    second: moveMagicCircle_104
+  - first:
+      213: -1921896875650486224
+    second: moveMagicCircle_105
+  - first:
+      213: -2494678671869065205
+    second: moveMagicCircle_106
+  - first:
+      213: 4510012904469827688
+    second: moveMagicCircle_107
+  - first:
+      213: -7932040181141064103
+    second: moveMagicCircle_108
+  - first:
+      213: -6479247365318332
+    second: moveMagicCircle_109
+  - first:
+      213: -7808785043927215321
+    second: moveMagicCircle_110
+  - first:
+      213: -1019450902605060692
+    second: moveMagicCircle_111
+  - first:
+      213: -1055036503422641170
+    second: moveMagicCircle_112
+  - first:
+      213: -5844171268637666408
+    second: moveMagicCircle_113
+  - first:
+      213: 1218847733438615898
+    second: moveMagicCircle_114
+  - first:
+      213: -639492548699545759
+    second: moveMagicCircle_115
+  - first:
+      213: 6789223002270703573
+    second: moveMagicCircle_116
+  - first:
+      213: 1476289702959965394
+    second: moveMagicCircle_117
+  - first:
+      213: -2964946645327757327
+    second: moveMagicCircle_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moveMagicCircle_0
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1116
+        width: 89
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9ff254af88beeb0800000000000000
+      internalID: -4689503978492266050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_1
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1128
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe51ef2b60c58c050800000000000000
+      internalID: 5821003702218921455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1195
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafeae0e5e56a9fa0800000000000000
+      internalID: -5793205932663312465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_3
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1195
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f492183a9880eaf90800000000000000
+      internalID: -6940600588484662961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1181
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae52a4a27a235f20800000000000000
+      internalID: 3410116014726340258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_5
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1135
+        width: 99
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc44fe4e6b87eeb0800000000000000
+      internalID: -4690627180995785482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_6
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1207
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ff67da439e49430800000000000000
+      internalID: 3788909598983257947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1181
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58a6927ab19b5b00800000000000000
+      internalID: 818407987270297695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_8
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1128
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccf2ce6dc615cb70800000000000000
+      internalID: 8918559708659514567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_9
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1150
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3717efefe0ebec10800000000000000
+      internalID: 2084006573715691327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_10
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1148
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4c4892324a6be10800000000000000
+      internalID: 2213136737826555040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_11
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1180
+        width: 84
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e189dd98eb21efc0800000000000000
+      internalID: -3467441960017886747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_12
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 1150
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4461e371f48d1e50800000000000000
+      internalID: 6781722786455970890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_13
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1132
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0564971180accb0800000000000000
+      internalID: -4843049578141429563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_14
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1173
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c754d72a4bd0a5680800000000000000
+      internalID: -8765678655251856004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_15
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1173
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08688cdf75f63700800000000000000
+      internalID: 519872736517449739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_16
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1110
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215422e48bf9065c0800000000000000
+      internalID: -4224200836539857646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_17
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1093
+        width: 39
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8945d1581b6a87120800000000000000
+      internalID: 2411860881829614744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 1185
+        height: 1133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab63a106145f9c1d0800000000000000
+      internalID: -3329860788329761094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_19
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1096
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a56016b2a30ce10800000000000000
+      internalID: 2215834974652095072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_20
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1076
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f42717309269e00800000000000000
+      internalID: 1051072657802546959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_21
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1108
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11701dee1621e6f0800000000000000
+      internalID: -657202156351229665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_22
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1110
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7503d654fd5b6b30800000000000000
+      internalID: 4281619174755861886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_23
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1091
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40d86ffff7168e60800000000000000
+      internalID: 7964079379320459341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_24
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f1124aaa48be440800000000000000
+      internalID: 4966208882539044753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_25
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1070
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61599b97298ca60f0800000000000000
+      internalID: -1122864625642531562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_26
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1044
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282084a2e84108250800000000000000
+      internalID: 5944774108956328578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_27
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 907
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767b7e052d65a6690800000000000000
+      internalID: -7608173159188547737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_28
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 880
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7025be9765c93a7f0800000000000000
+      internalID: -602466029910928889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_29
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 874
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bc594b6c0799cd0800000000000000
+      internalID: -2550883715193124017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_30
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 883
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3efe775ef415e40800000000000000
+      internalID: 5643379655050257386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_31
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 857
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b8085df69cd00f0800000000000000
+      internalID: -1149040847749084280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_32
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 821
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d1d333e68fd9880800000000000000
+      internalID: -8602446561018045182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_33
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 841
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b124e1dddc1bb70800000000000000
+      internalID: 8913131487122037525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 746
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf20d58f1ee42970800000000000000
+      internalID: 8729363796907274206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_35
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 785
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d2f3c0dd56ac450800000000000000
+      internalID: 6109807844549143813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_36
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 777
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0473074844d029220800000000000000
+      internalID: 2491068131820189504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_37
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 795
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b78478504af98f0800000000000000
+      internalID: -531525887354963085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_38
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 790
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb916ebd57d9baf0800000000000000
+      internalID: -380035895910097981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_39
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 773
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667f5c7fad1e150a0800000000000000
+      internalID: -6894481223951452314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_40
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 753
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f5701317e57d320800000000000000
+      internalID: 2582636751567150936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_41
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 757
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc866ee363cbaa20800000000000000
+      internalID: 3074766004579372208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_42
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 746
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292fcc9a03bdbc780800000000000000
+      internalID: -8661588456263322990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_43
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 706
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5171b1b83b9412b0800000000000000
+      internalID: -5614692167622495906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_44
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 726
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497c6ec098c710910800000000000000
+      internalID: 1801858253993723796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_45
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 728
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d605a475da9fb630800000000000000
+      internalID: 3945042040175527634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_46
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 734
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2546e7361f9b15a0800000000000000
+      internalID: -6549466315304319697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_47
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 739
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aa1b05777bce970800000000000000
+      internalID: 8785598696175807115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_48
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 739
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146a2b4250ce38050800000000000000
+      internalID: 5801740251818010177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_49
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 696
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd6385e2831690a0800000000000000
+      internalID: -6875286328217211440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_50
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 712
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403e9bdff603929f0800000000000000
+      internalID: -492809426664037628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_51
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 714
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fad0ecd67ac9140800000000000000
+      internalID: 4727837798882455448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_52
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 706
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a834b264ed05bd0800000000000000
+      internalID: -2643368588311557621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52568f0fe9c5f8290800000000000000
+      internalID: -7885982584785050331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546
+        width: 94
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504bf64db7a8d4eb0800000000000000
+      internalID: -4733975368846822395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_55
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 643
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1a5477b8f5651b0800000000000000
+      internalID: -5668238028393045573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_56
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 666
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac341c75740fc17e0800000000000000
+      internalID: -1793294362394672182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_57
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 577
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1ad352f2417d8b0800000000000000
+      internalID: -5127607458017205799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_58
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 542
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe59dbcea33cbdbc0800000000000000
+      internalID: -3757194806263179793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_59
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 692
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122c882e3b0005140800000000000000
+      internalID: 4706262383201927713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_60
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 497
+        width: 45
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bc4cf3d28b16680800000000000000
+      internalID: -8763520895403373734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_61
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 647
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4a769592dc6e3f0800000000000000
+      internalID: -871783900372294489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_62
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 648
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10db01452414407b0800000000000000
+      internalID: -5259006711727866623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_63
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 616
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf5dfb5f60c4ae60800000000000000
+      internalID: 7972708824869855156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_64
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6a07e66f96e8630800000000000000
+      internalID: 3931196031876769499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_65
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 509
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede4e4554eab0ebb0800000000000000
+      internalID: -4908718103987335458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_66
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 515
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f267012ff8680900800000000000000
+      internalID: 650885591135118068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_67
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 499
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a5c8045de2b6b70800000000000000
+      internalID: 8893253382619028065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_68
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 498
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929c277f0819927e0800000000000000
+      internalID: -1789739393809725143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_69
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 496
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f226e07eac0aa30800000000000000
+      internalID: 4224599544201097056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_70
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 499
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab6e433d5e58f3a0800000000000000
+      internalID: -6631446696917308499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_71
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 485
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f108a1014b01d7ed0800000000000000
+      internalID: -2414755459650387937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_72
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 481
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32fcf441650bfb10800000000000000
+      internalID: 2016211173505823292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_73
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 465
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef86737b303123f0800000000000000
+      internalID: -927407016363257878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_74
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 438
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d016e6ab72c3f60800000000000000
+      internalID: 8015325118481894753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_75
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 433
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d147a628b7cda50800000000000000
+      internalID: 6547243758351818066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_76
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 436
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17be3cfb7065dd040800000000000000
+      internalID: 4673986579562490737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_77
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 432
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f78944b73f60d90800000000000000
+      internalID: -7131745249137230014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_78
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 431
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf09092adcfe17ef0800000000000000
+      internalID: -112044849232834308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_79
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 432
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915be4b71938903a0800000000000000
+      internalID: -6698678309874649831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_80
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 417
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233e5d88bd6e08560800000000000000
+      internalID: 7314099625417630514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_81
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 375
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a7266c8e334d6b0800000000000000
+      internalID: -5272532188890236403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_82
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 383
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afc73b6a0ad5b610800000000000000
+      internalID: 1636453777902391206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_83
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 363
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfde2a964bc6760a0800000000000000
+      internalID: -6888417582917685765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_84
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 361
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f8a2bc560179790800000000000000
+      internalID: -7523526623112818853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_85
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 312
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c605d49c2cc7cc0800000000000000
+      internalID: -3711877823018800075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_86
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 310
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65439c47145079ff0800000000000000
+      internalID: -29549093864262570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_87
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 316
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86bc4b43d1837850800000000000000
+      internalID: 6373580642160785036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_88
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 298
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff052e0330aa35eb0800000000000000
+      internalID: -4732251852754497281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_89
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 168
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf84f2901bdf5c70800000000000000
+      internalID: 8962122647722037169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_90
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 160
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa3308d950171bf0800000000000000
+      internalID: -353796067663070477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_91
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 132
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4deb65a297a33db0800000000000000
+      internalID: -4813319328446550705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_92
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 148
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb26e3d0e1ad1dda0800000000000000
+      internalID: -5921712212409425217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_93
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 150
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1b6f15e0afdcbb0800000000000000
+      internalID: -4913996678979735095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_94
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 138
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3758c21a83e29c80800000000000000
+      internalID: -8317335379639773379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_95
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 126
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2ef1752fba4b680800000000000000
+      internalID: -8740171919487147268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_96
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 128
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc1f4883b60d410800000000000000
+      internalID: 1499816566407155604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_97
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 128
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e658c7bf62b424670800000000000000
+      internalID: 8521456075738482030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_98
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 118
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6308b38d67d2a4270800000000000000
+      internalID: 8235444857057542198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_99
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 117
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bd7074751696320800000000000000
+      internalID: 2551677691363842864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_100
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 111
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0d18f8baf0741c0800000000000000
+      internalID: -4519626471521529667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_101
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 111
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35111cc23d775b2b0800000000000000
+      internalID: -5569413615301095085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_102
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 111
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2477eaf92c23ceb50800000000000000
+      internalID: 6623724963439212354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_103
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e50155a1fe84f20800000000000000
+      internalID: 3407236014481104434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_104
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 117
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffd80cf288c8e4c0800000000000000
+      internalID: -4257932982779060235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_105
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 115
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0307be769fc0455e0800000000000000
+      internalID: -1921896875650486224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_106
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 104
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08408e17fe116dd0800000000000000
+      internalID: -2494678671869065205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_107
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 97
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8601a5f67d8c69e30800000000000000
+      internalID: 4510012904469827688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_108
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 93
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95636f22b7bbbe190800000000000000
+      internalID: -7932040181141064103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_109
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 60
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449d06aa82bf8eff0800000000000000
+      internalID: -6479247365318332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_110
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 60
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723d551106f91a390800000000000000
+      internalID: -7808785043927215321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_111
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 63
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5264c2ece2ad1f0800000000000000
+      internalID: -1019450902605060692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_112
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 65
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb5c64d3e1cb51f0800000000000000
+      internalID: -1055036503422641170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_113
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 63
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893de46e13555eea0800000000000000
+      internalID: -5844171268637666408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_114
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 49
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5116ea4e873ae010800000000000000
+      internalID: 1218847733438615898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_115
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 41
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f11464ae01027f0800000000000000
+      internalID: -639492548699545759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_116
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 47
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df9147895a283e50800000000000000
+      internalID: 6789223002270703573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_117
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 15
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4ee72c9a5dc7410800000000000000
+      internalID: 1476289702959965394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moveMagicCircle_118
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 17
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffb04b2cb46ad6d0800000000000000
+      internalID: -2964946645327757327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moveMagicCircle_0: -4689503978492266050
+      moveMagicCircle_1: 5821003702218921455
+      moveMagicCircle_10: 2213136737826555040
+      moveMagicCircle_100: -4519626471521529667
+      moveMagicCircle_101: -5569413615301095085
+      moveMagicCircle_102: 6623724963439212354
+      moveMagicCircle_103: 3407236014481104434
+      moveMagicCircle_104: -4257932982779060235
+      moveMagicCircle_105: -1921896875650486224
+      moveMagicCircle_106: -2494678671869065205
+      moveMagicCircle_107: 4510012904469827688
+      moveMagicCircle_108: -7932040181141064103
+      moveMagicCircle_109: -6479247365318332
+      moveMagicCircle_11: -3467441960017886747
+      moveMagicCircle_110: -7808785043927215321
+      moveMagicCircle_111: -1019450902605060692
+      moveMagicCircle_112: -1055036503422641170
+      moveMagicCircle_113: -5844171268637666408
+      moveMagicCircle_114: 1218847733438615898
+      moveMagicCircle_115: -639492548699545759
+      moveMagicCircle_116: 6789223002270703573
+      moveMagicCircle_117: 1476289702959965394
+      moveMagicCircle_118: -2964946645327757327
+      moveMagicCircle_12: 6781722786455970890
+      moveMagicCircle_13: -4843049578141429563
+      moveMagicCircle_14: -8765678655251856004
+      moveMagicCircle_15: 519872736517449739
+      moveMagicCircle_16: -4224200836539857646
+      moveMagicCircle_17: 2411860881829614744
+      moveMagicCircle_18: -3329860788329761094
+      moveMagicCircle_19: 2215834974652095072
+      moveMagicCircle_2: -5793205932663312465
+      moveMagicCircle_20: 1051072657802546959
+      moveMagicCircle_21: -657202156351229665
+      moveMagicCircle_22: 4281619174755861886
+      moveMagicCircle_23: 7964079379320459341
+      moveMagicCircle_24: 4966208882539044753
+      moveMagicCircle_25: -1122864625642531562
+      moveMagicCircle_26: 5944774108956328578
+      moveMagicCircle_27: -7608173159188547737
+      moveMagicCircle_28: -602466029910928889
+      moveMagicCircle_29: -2550883715193124017
+      moveMagicCircle_3: -6940600588484662961
+      moveMagicCircle_30: 5643379655050257386
+      moveMagicCircle_31: -1149040847749084280
+      moveMagicCircle_32: -8602446561018045182
+      moveMagicCircle_33: 8913131487122037525
+      moveMagicCircle_34: 8729363796907274206
+      moveMagicCircle_35: 6109807844549143813
+      moveMagicCircle_36: 2491068131820189504
+      moveMagicCircle_37: -531525887354963085
+      moveMagicCircle_38: -380035895910097981
+      moveMagicCircle_39: -6894481223951452314
+      moveMagicCircle_4: 3410116014726340258
+      moveMagicCircle_40: 2582636751567150936
+      moveMagicCircle_41: 3074766004579372208
+      moveMagicCircle_42: -8661588456263322990
+      moveMagicCircle_43: -5614692167622495906
+      moveMagicCircle_44: 1801858253993723796
+      moveMagicCircle_45: 3945042040175527634
+      moveMagicCircle_46: -6549466315304319697
+      moveMagicCircle_47: 8785598696175807115
+      moveMagicCircle_48: 5801740251818010177
+      moveMagicCircle_49: -6875286328217211440
+      moveMagicCircle_5: -4690627180995785482
+      moveMagicCircle_50: -492809426664037628
+      moveMagicCircle_51: 4727837798882455448
+      moveMagicCircle_52: -2643368588311557621
+      moveMagicCircle_53: -7885982584785050331
+      moveMagicCircle_54: -4733975368846822395
+      moveMagicCircle_55: -5668238028393045573
+      moveMagicCircle_56: -1793294362394672182
+      moveMagicCircle_57: -5127607458017205799
+      moveMagicCircle_58: -3757194806263179793
+      moveMagicCircle_59: 4706262383201927713
+      moveMagicCircle_6: 3788909598983257947
+      moveMagicCircle_60: -8763520895403373734
+      moveMagicCircle_61: -871783900372294489
+      moveMagicCircle_62: -5259006711727866623
+      moveMagicCircle_63: 7972708824869855156
+      moveMagicCircle_64: 3931196031876769499
+      moveMagicCircle_65: -4908718103987335458
+      moveMagicCircle_66: 650885591135118068
+      moveMagicCircle_67: 8893253382619028065
+      moveMagicCircle_68: -1789739393809725143
+      moveMagicCircle_69: 4224599544201097056
+      moveMagicCircle_7: 818407987270297695
+      moveMagicCircle_70: -6631446696917308499
+      moveMagicCircle_71: -2414755459650387937
+      moveMagicCircle_72: 2016211173505823292
+      moveMagicCircle_73: -927407016363257878
+      moveMagicCircle_74: 8015325118481894753
+      moveMagicCircle_75: 6547243758351818066
+      moveMagicCircle_76: 4673986579562490737
+      moveMagicCircle_77: -7131745249137230014
+      moveMagicCircle_78: -112044849232834308
+      moveMagicCircle_79: -6698678309874649831
+      moveMagicCircle_8: 8918559708659514567
+      moveMagicCircle_80: 7314099625417630514
+      moveMagicCircle_81: -5272532188890236403
+      moveMagicCircle_82: 1636453777902391206
+      moveMagicCircle_83: -6888417582917685765
+      moveMagicCircle_84: -7523526623112818853
+      moveMagicCircle_85: -3711877823018800075
+      moveMagicCircle_86: -29549093864262570
+      moveMagicCircle_87: 6373580642160785036
+      moveMagicCircle_88: -4732251852754497281
+      moveMagicCircle_89: 8962122647722037169
+      moveMagicCircle_9: 2084006573715691327
+      moveMagicCircle_90: -353796067663070477
+      moveMagicCircle_91: -4813319328446550705
+      moveMagicCircle_92: -5921712212409425217
+      moveMagicCircle_93: -4913996678979735095
+      moveMagicCircle_94: -8317335379639773379
+      moveMagicCircle_95: -8740171919487147268
+      moveMagicCircle_96: 1499816566407155604
+      moveMagicCircle_97: 8521456075738482030
+      moveMagicCircle_98: 8235444857057542198
+      moveMagicCircle_99: 2551677691363842864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

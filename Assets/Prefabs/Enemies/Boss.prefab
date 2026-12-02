@@ -15,6 +15,10 @@ GameObject:
   - component: {fileID: 1677410203852043764}
   - component: {fileID: 5943880988535285498}
   - component: {fileID: -2818034522810761659}
+  - component: {fileID: 2842652537953006182}
+  - component: {fileID: 2111744706051173335}
+  - component: {fileID: 4770429740885787533}
+  - component: {fileID: 2390920538212517251}
   m_Layer: 0
   m_Name: Boss
   m_TagString: Enemy
@@ -29,9 +33,9 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9189011263165887692}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 1}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.35, y: 0.35, z: 0.35}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -90,8 +94,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.9622642, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 11f6ed810e2e4407e9a57c57a0414ea3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -175,8 +179,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0b4e4f300c7e43e5948a5789b40a444, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  hp: 150
+  hp: 3000
   expPrefab: {fileID: 0}
+  expDropChance: 0.5
   knockbackDistance: 0.18
   knockbackDuration: 0.08
   flashDuration: 0.1
@@ -192,11 +197,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd2c16d0345ea4ff2ab17d94f3906658, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
-  firstPhaseMaxHp: 150
-  secondPhaseMaxHp: 250
-  hpRecoverySpeed: 50
-  secondPhaseColor: {r: 1, g: 0, b: 1, a: 1}
-  secondPhaseScale: {x: 2.5, y: 2.5, z: 1}
+  firstPhaseMaxHp: 3000
+  secondPhaseMaxHp: 4000
+  hpRecoveryDuration: 2
+  secondPhaseColor: {r: 0.9716981, g: 0.03208439, b: 0.87697077, a: 1}
+  secondPhaseScale: {x: 0.35, y: 0.35, z: 0.35}
+  firstPhaseFront: {fileID: 21300000, guid: 11f6ed810e2e4407e9a57c57a0414ea3, type: 3}
+  firstPhaseLeft: {fileID: 21300000, guid: 7c01dc6a4e90d4c759ac01b76e09323b, type: 3}
+  firstPhaseRight: {fileID: 21300000, guid: 2c07b0d409cb5402caf7bf42c5dde9bf, type: 3}
+  secondPhaseFront: {fileID: 21300000, guid: cc8b51eada79b4f3eb05392612a1c605, type: 3}
+  secondPhaseLeft: {fileID: 21300000, guid: 0e2f0b1e4b00c4507919dcb0d38298cd, type: 3}
+  secondPhaseRight: {fileID: 21300000, guid: 140473ee8f62d4a9aa8cb19ba7d4c25e, type: 3}
   firstPhaseHpColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &-2818034522810761659
 MonoBehaviour:
@@ -205,7 +216,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9189011263165887692}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 536dd2050e3854fcaa7fd1de731388a5, type: 3}
   m_Name: 
@@ -223,5 +234,105 @@ MonoBehaviour:
   separationStrength: 4
   separationCheckInterval: 0.05
   enemySpacing: 2.6
+  offscreenSpeedMultiplier: 1.8
+  offscreenMargin: 0.05
   despawnDistance: 27
   despawnDelay: 5
+--- !u!114 &2842652537953006182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6952bfbb42a704eb883160cec9fc0d4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossTeleport
+  teleportEffectPrefab: {fileID: 4231553561832933744, guid: f7c9942b8f06d42b6a400ca5a45def5b, type: 3}
+  teleportInterval: 1
+  teleportDistance: 5
+  minimumMoveDistance: 2
+  warningTime: 0.5
+  fadeOutTime: 0.5
+  fadeInTime: 0.3
+  frontHoldTime: 0.5
+  effectFadeTime: 0.3
+--- !u!114 &2111744706051173335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46595a50595e24a018666feaaf55e674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossLaserAttack
+  laserPrefab: {fileID: 3818080536297349597, guid: b5ce0f420e26541d5b96ee1e8d937ddb, type: 3}
+  laserCount: 6
+  attackInterval: 5
+  firstAttackDelay: 3
+  laserLength: 12
+  laserWidth: 0.7
+  startOffset: 0.7
+  damage: 25
+  secondPhaseDamage: 30
+  secondPhaseWarningTime: 1
+  warningTime: 1.5
+  laserDuration: 1
+  warningColor: {r: 1, g: 0, b: 0, a: 0.38431373}
+  warningOrder: 8
+  laserOrder: 9
+--- !u!114 &4770429740885787533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa28268f50f0547f2a11291d7d074a93, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossAreaAttack
+  attackMagicCirclePrefab: {fileID: 2328032349800074673, guid: f7901f7d18b394ea5aa3d14e74aaae19, type: 3}
+  sludgePrefab: {fileID: 3875776248873997670, guid: 29bc1e4cec0234460a6ad32a251816c2, type: 3}
+  hpGemPrefab: {fileID: 4394720426275455531, guid: 825b785e81d9f4039b33e05aa3205f03, type: 3}
+  hpGemTravelTime: 0.4
+  hpAbsorbRate: 1
+  hpGemOrder: 12
+  attackInterval: 7
+  firstAttackDelay: 4
+  areaRadius: 1.8
+  placementDistance: 5.5
+  bindDuration: 1
+  damageInterval: 0.5
+  firstPhaseCircleCount: 5
+  firstPhaseDamage: 5
+  firstPhaseWarningTime: 1.5
+  firstPhaseDuration: 3
+  secondPhaseCircleCount: 9
+  secondPhaseDamage: 10
+  secondPhaseWarningTime: 1
+  secondPhaseDuration: 4
+  magicCircleOrder: 7
+  sludgeOrder: 11
+--- !u!114 &2390920538212517251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e704089a3348418491ccc4696f90edb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossActionManager
+  actionMode: 0
+  firstPhaseActionDelay: 1
+  secondPhaseActionDelay: 0.5
+  initialDelay: 1

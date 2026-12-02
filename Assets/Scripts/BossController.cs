@@ -4,17 +4,27 @@ using UnityEngine.UI;
 
 public class BossController : MonoBehaviour
 {
-
     [Header("First Phase")]
     public float firstPhaseMaxHp = 150f;
 
     [Header("SecondSetting")]
     public float secondPhaseMaxHp = 250f;
-    public float hpRecoverySpeed = 50f;
+    public float hpRecoveryDuration = 2f;
 
     [Header("AppearanceSetting")]
     public Color secondPhaseColor = Color.magenta;
-    public Vector3 secondPhaseScale = new Vector3(2.5f, 2.5f, 1f);
+    public Vector3 secondPhaseScale =
+        new Vector3(0.35f, 0.35f, 0.35f);
+
+    [Header("第一形態の画像")]
+    public Sprite firstPhaseFront;
+    public Sprite firstPhaseLeft;
+    public Sprite firstPhaseRight;
+
+    [Header("第二形態の画像")]
+    public Sprite secondPhaseFront;
+    public Sprite secondPhaseLeft;
+    public Sprite secondPhaseRight;
 
     [Header("HPBarColor")]
     public Color firstPhaseHpColor = Color.red;
@@ -29,10 +39,18 @@ public class BossController : MonoBehaviour
     private Color firstPhaseColor;
     private Slider hpSlider;
 
+    private Transform player;
+    private bool facingLocked;
+    private Vector2 lockedDirection;
+
+    public bool IsSecondPhase => secondPhase;
+    public bool IsTransitioning => transitioning;
+
     void Awake()
     {
         enemyHealth = GetComponent<EnemyHealth>();
-        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        spriteRenderer =
+            GetComponentInChildren<SpriteRenderer>();
 
         firstPhaseScale = transform.localScale;
 
@@ -52,7 +70,8 @@ public class BossController : MonoBehaviour
 
             if (fillTransform != null)
             {
-                hpFillImage = fillTransform.GetComponent<Image>();
+                hpFillImage =
+                    fillTransform.GetComponent<Image>();
             }
 
             if (hpFillImage != null)
@@ -60,16 +79,99 @@ public class BossController : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("BossHPSliderが見つかりません");
+            Debug.LogWarning(
+                "BossHPSliderが見つかりません"
+            );
         }
+    }
+
+    void Start()
+    {
+        GameObject playerObject =
+            GameObject.FindGameObjectWithTag("Player");
+
+        if (playerObject != null)
+            player = playerObject.transform;
+
+        UpdateBossSprite();
     }
 
     void Update()
     {
-        if (hpSlider == null || enemyHealth == null) return;
+        // プレイヤーの方向に画像を切り替える
+        UpdateBossSprite();
 
-        float maxHp = secondPhase ? secondPhaseMaxHp : firstPhaseMaxHp;
+        // HPバーの更新
+        if (hpSlider == null || enemyHealth == null)
+            return;
+
+        float maxHp = secondPhase
+            ? secondPhaseMaxHp
+            : firstPhaseMaxHp;
+
         hpSlider.value = enemyHealth.hp / maxHp * 100f;
+    }
+
+    void UpdateBossSprite()
+    {
+        if (spriteRenderer == null)
+            return;
+
+        Sprite front = secondPhase
+            ? secondPhaseFront
+            : firstPhaseFront;
+
+        Sprite left = secondPhase
+            ? secondPhaseLeft
+            : firstPhaseLeft;
+
+        Sprite right = secondPhase
+            ? secondPhaseRight
+            : firstPhaseRight;
+
+        Sprite nextSprite = front;
+
+        Vector2 direction = Vector2.zero;
+
+        // 瞬間移動中は移動先の方向を優先
+        if (facingLocked)
+        {
+            direction = lockedDirection;
+        }
+        // 通常時はプレイヤーの方向を向く
+        else if (player != null)
+        {
+            direction = player.position - transform.position;
+        }
+
+        // 左右方向の差が大きい場合
+        if (Mathf.Abs(direction.x) >
+            Mathf.Abs(direction.y))
+        {
+            nextSprite = direction.x < 0
+                ? left
+                : right;
+        }
+
+        if (nextSprite != null)
+            spriteRenderer.sprite = nextSprite;
+    }
+
+    // 指定された方向に向きを固定する
+    public void LockFacing(Vector2 direction)
+    {
+        facingLocked = true;
+        lockedDirection = direction;
+
+        UpdateBossSprite();
+    }
+
+    // 向きの固定を解除する
+    public void UnlockFacing()
+    {
+        facingLocked = false;
+
+        UpdateBossSprite();
     }
 
     public bool BeginSecondPhase()
@@ -94,22 +196,33 @@ public class BossController : MonoBehaviour
         secondPhase = true;
 
         if (hpFillImage != null)
-        hpFillImage.color = secondPhaseColor;
+            hpFillImage.color = secondPhaseColor;
 
-        if (spriteRenderer != null)
-            spriteRenderer.color = secondPhaseColor;
+        UpdateBossSprite();
 
         transform.localScale = secondPhaseScale;
 
-        // HPを0から徐々に回復
+        // HPを0から回復
         enemyHealth.SetHP(0f);
 
-        while (enemyHealth.hp < secondPhaseMaxHp)
+        float elapsed = 0f;
+
+        float duration = Mathf.Max(
+            0.01f, hpRecoveryDuration
+        );
+
+        while (elapsed < duration)
         {
-            float nextHp = Mathf.MoveTowards(
-                enemyHealth.hp,
+            elapsed += Time.deltaTime;
+
+            float t = Mathf.Clamp01(
+                elapsed / duration
+            );
+
+            float nextHp = Mathf.Lerp(
+                0f,
                 secondPhaseMaxHp,
-                hpRecoverySpeed * Time.deltaTime
+                t
             );
 
             enemyHealth.SetHP(nextHp);
@@ -117,7 +230,7 @@ public class BossController : MonoBehaviour
             yield return null;
         }
 
-        // HP回復完了後、再び攻撃を受け付ける
+        // HP回復完了
         enemyHealth.SetHP(secondPhaseMaxHp);
         enemyHealth.SetInvulnerable(false);
 

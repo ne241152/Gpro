@@ -79,6 +79,27 @@ public class WizardPlayerController : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
     private Vector2 moveInput;
+    // ボスのHP吸収攻撃による移動制限
+    private bool bossMovementLocked = false;
+
+    public bool IsBossMovementLocked => bossMovementLocked;
+
+        // ボスの攻撃から移動制限を切り替える
+    public void SetBossMovementLocked(bool locked)
+    {
+        bossMovementLocked = locked;
+
+        if (locked)
+        {
+            moveInput = Vector2.zero;
+
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+            }
+        }
+    }
+
     private float animTimer;
     private int frameIndex;
     private Sprite[] lastWalkDirection;
@@ -157,30 +178,36 @@ if (hpFillTransform != null)
     {
         if (Time.timeScale == 0) return;
 
-if (mobileJoystick != null && mobileJoystick.IsActive)
-{
-    // スマホ操作
-    moveInput = mobileJoystick.Direction;
-}
-else
-{
-    // 従来のPC操作
-    moveInput.x = Input.GetAxisRaw("Horizontal");
-    moveInput.y = Input.GetAxisRaw("Vertical");
-    moveInput = moveInput.normalized;
-}
+    if (mobileJoystick != null && mobileJoystick.IsActive)
+    {
+        // スマホ操作
+        moveInput = mobileJoystick.Direction;
+    }
+    else
+    {
+        // 従来のPC操作
+        moveInput.x = Input.GetAxisRaw("Horizontal");
+        moveInput.y = Input.GetAxisRaw("Vertical");
+        moveInput = moveInput.normalized;
+    }
 
-// 宇宙人だけ移動方向を完全に反転
-if (invertMovement)
-{
-    moveInput *= -1f;
-}
+    // 宇宙人だけ移動方向を完全に反転
+    if (invertMovement)
+    {
+        moveInput *= -1f;
+    }
 
-// 止まっている間は、最後に動いた方向を覚えておく
-if (moveInput != Vector2.zero)
-{
-    lastMoveDirection = moveInput;
-}
+    // ボスの攻撃で拘束されている間は移動できない
+    if (bossMovementLocked)
+    {
+        moveInput = Vector2.zero;
+    }
+
+    // 止まっている間は、最後に動いた方向を覚えておく
+    if (moveInput != Vector2.zero)
+    {
+        lastMoveDirection = moveInput;
+    }
 
         UpdateSprite();
 
@@ -208,6 +235,13 @@ if (moveInput != Vector2.zero)
     void FixedUpdate()
     {
         if (rb == null) return;
+
+        // ボスの攻撃による拘束中は移動を停止
+        if (bossMovementLocked)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
 
         rb.MovePosition(
             rb.position + moveInput * EffectiveMoveSpeed * Time.fixedDeltaTime
@@ -339,10 +373,30 @@ if (moveInput != Vector2.zero)
 
     public void TakeDamage(int dmg)
     {
-        if (isInvincible || Time.time < hitInvincibilityUntil) return;
+        Debug.Log(
+            "[ダメージ確認]" +
+            " 元のダメージ: " + dmg +
+            " / 現在HP: " + hp +
+            " / 無敵状態: " + isInvincible +
+            " / 被弾無敵の残り時間: " +
+            Mathf.Max(0f, hitInvincibilityUntil - Time.time) +
+            " / DamageRate: " + damageRate +
+            " / RiskMultiplier: " +
+            (riskScanner != null ? riskScanner.DamageMultiplier : 1f) +
+            " / EffectiveDamageRate: " + EffectiveDamageRate
+        );
 
-        dmg = Mathf.RoundToInt(dmg * EffectiveDamageRate);
-        if (dmg <= 0) return;
+        if (isInvincible)
+        {
+            Debug.Log("[ダメージ無効] 復活後の無敵状態");
+            return;
+        }
+
+        if (Time.time < hitInvincibilityUntil)
+        {
+            Debug.Log("[ダメージ無効] 被弾後の一時的な無敵状態");
+            return;
+        }
 
         hitInvincibilityUntil = Time.time + hitInvincibilityDuration;
         hp -= dmg;
