@@ -36,6 +36,25 @@ public class UIManager : MonoBehaviour
     [Header("UI Elements")]
     public TextMeshProUGUI resultText;
 
+    [Header("Result UI")]
+    public RectTransform surveyButton;
+    public RectTransform exitButton;
+
+    [System.Serializable]
+    public class ResultLayout
+    {
+        public Sprite background;
+        public Vector2 surveyPosition;
+        public Vector2 surveySize;
+        public Vector2 exitPosition;
+        public Vector2 exitSize;
+    }
+
+    [Header("Result Layout Settings")]
+    public ResultLayout result01 = new ResultLayout();
+    public ResultLayout result02 = new ResultLayout();
+    public ResultLayout result03 = new ResultLayout();
+
     [Header("Hint UI")]
     public GameObject hintPanel;       // ネタバレを出すポップアップ画面
     public TextMeshProUGUI hintText;   // ネタバレの文章を入れるテキスト
@@ -223,11 +242,60 @@ public class UIManager : MonoBehaviour
         gameHUDPanel.SetActive(false);
         Time.timeScale = 0;
 
-        if (isClear) {
-            resultText.text = "Congratulation\nアカウントを保護しました"; 
-        } else {
-            resultText.text = "GAME OVER\nあなたの情報が漏洩しました"; 
+        // リザルト画面を判定
+        ResultLayout layout;
+
+        if (!isClear)
+        {
+            layout = result03;
         }
+        else if (player != null && player.HasPasskeySet)
+        {
+            layout = result01;
+        }
+        else
+        {
+            layout = result02;
+        }
+
+        // 背景画像を切り替える
+        Image resultImage = resultPanel.GetComponent<Image>();
+        resultImage.sprite = layout.background;
+        resultImage.preserveAspect = true;
+
+        // 既存のリザルトテキストを非表示
+        if (resultText != null)
+        {
+            resultText.gameObject.SetActive(false);
+        }
+
+        // 背景の表示サイズに合わせて座標を調整
+        Canvas.ForceUpdateCanvases();
+
+        RectTransform panelRect =
+            resultPanel.GetComponent<RectTransform>();
+
+        float scale = Mathf.Min(
+            panelRect.rect.width / 2560f,
+            panelRect.rect.height / 1440f
+        );
+
+        // アンケートボタンの位置・サイズ
+        surveyButton.anchoredPosition =
+            layout.surveyPosition * scale;
+
+        surveyButton.sizeDelta =
+            layout.surveySize * scale;
+
+        // タイトルへ戻るボタンの位置・サイズ
+        exitButton.anchoredPosition =
+            layout.exitPosition * scale;
+
+        exitButton.sizeDelta =
+            layout.exitSize * scale;
+
+        surveyButton.gameObject.SetActive(true);
+        exitButton.gameObject.SetActive(true);
     }
 
     public void OpenSurvey()

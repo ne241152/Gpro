@@ -1,0 +1,7501 @@
+fileFormatVersion: 2
+guid: d1d27546caa1645309a22e71679d9121
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 705256340924315385
+    second: bossLaser_0
+  - first:
+      213: 1898821368277514053
+    second: bossLaser_1
+  - first:
+      213: -3533023318403989889
+    second: bossLaser_2
+  - first:
+      213: -2836775970937820312
+    second: bossLaser_3
+  - first:
+      213: -7490817896773714312
+    second: bossLaser_4
+  - first:
+      213: 4530597408504652874
+    second: bossLaser_5
+  - first:
+      213: -2405243088111447262
+    second: bossLaser_6
+  - first:
+      213: -1448177783901203856
+    second: bossLaser_7
+  - first:
+      213: -1319247365871915749
+    second: bossLaser_8
+  - first:
+      213: -3807548526024622682
+    second: bossLaser_9
+  - first:
+      213: -3785338679854162278
+    second: bossLaser_10
+  - first:
+      213: 8068398962320478862
+    second: bossLaser_11
+  - first:
+      213: 4663091268338524093
+    second: bossLaser_12
+  - first:
+      213: 5126921921354901656
+    second: bossLaser_13
+  - first:
+      213: -6764113243399779547
+    second: bossLaser_14
+  - first:
+      213: 6499298834413769978
+    second: bossLaser_15
+  - first:
+      213: 7056404902366044717
+    second: bossLaser_16
+  - first:
+      213: -2669024473844259739
+    second: bossLaser_17
+  - first:
+      213: -1031446723171977501
+    second: bossLaser_18
+  - first:
+      213: 9006886658024647241
+    second: bossLaser_19
+  - first:
+      213: 3635181826281591052
+    second: bossLaser_20
+  - first:
+      213: 1518707854712017653
+    second: bossLaser_21
+  - first:
+      213: 1433090829611317395
+    second: bossLaser_22
+  - first:
+      213: -3312405326609906348
+    second: bossLaser_23
+  - first:
+      213: -369028351399674019
+    second: bossLaser_24
+  - first:
+      213: -4318004773369472230
+    second: bossLaser_25
+  - first:
+      213: -985625062482072320
+    second: bossLaser_26
+  - first:
+      213: -6666794449433596570
+    second: bossLaser_27
+  - first:
+      213: -7711185133872655695
+    second: bossLaser_28
+  - first:
+      213: -6862667188753603614
+    second: bossLaser_29
+  - first:
+      213: 386858969338208910
+    second: bossLaser_30
+  - first:
+      213: 8340362255881948047
+    second: bossLaser_31
+  - first:
+      213: 7983274886162281826
+    second: bossLaser_32
+  - first:
+      213: 3865890904882977138
+    second: bossLaser_33
+  - first:
+      213: -987861916684678325
+    second: bossLaser_34
+  - first:
+      213: 2287544582920275057
+    second: bossLaser_35
+  - first:
+      213: -2309574855724208991
+    second: bossLaser_36
+  - first:
+      213: 6862601133758017277
+    second: bossLaser_37
+  - first:
+      213: -646889332102780302
+    second: bossLaser_38
+  - first:
+      213: -8030728150761757243
+    second: bossLaser_39
+  - first:
+      213: 1236053240246202311
+    second: bossLaser_40
+  - first:
+      213: 610485102604161508
+    second: bossLaser_41
+  - first:
+      213: 3613681081113581869
+    second: bossLaser_42
+  - first:
+      213: -3554177586998670740
+    second: bossLaser_43
+  - first:
+      213: -8239824717821765606
+    second: bossLaser_44
+  - first:
+      213: 8111943610445327796
+    second: bossLaser_45
+  - first:
+      213: 6766967416396456462
+    second: bossLaser_46
+  - first:
+      213: 6093399202101911075
+    second: bossLaser_47
+  - first:
+      213: -3193061337765111629
+    second: bossLaser_48
+  - first:
+      213: 5835315009939399461
+    second: bossLaser_49
+  - first:
+      213: -1431437075483366335
+    second: bossLaser_50
+  - first:
+      213: 7477089246129191210
+    second: bossLaser_51
+  - first:
+      213: 3566262524902395913
+    second: bossLaser_52
+  - first:
+      213: -8558558809717801353
+    second: bossLaser_53
+  - first:
+      213: 7548951789936406011
+    second: bossLaser_54
+  - first:
+      213: 4075516976171690519
+    second: bossLaser_55
+  - first:
+      213: -8096893569182087144
+    second: bossLaser_56
+  - first:
+      213: -3173008051212973629
+    second: bossLaser_57
+  - first:
+      213: -6917584802449186906
+    second: bossLaser_58
+  - first:
+      213: 8140308532562142034
+    second: bossLaser_59
+  - first:
+      213: -5240483479141407883
+    second: bossLaser_60
+  - first:
+      213: 3589764944772332294
+    second: bossLaser_61
+  - first:
+      213: -2115837316136340015
+    second: bossLaser_62
+  - first:
+      213: -1549756576323525951
+    second: bossLaser_63
+  - first:
+      213: 7968011431501912849
+    second: bossLaser_64
+  - first:
+      213: -5598486043023392318
+    second: bossLaser_65
+  - first:
+      213: 2515475245248076104
+    second: bossLaser_66
+  - first:
+      213: -1715173638437078068
+    second: bossLaser_67
+  - first:
+      213: 4648526151942859077
+    second: bossLaser_68
+  - first:
+      213: -74516353237448712
+    second: bossLaser_69
+  - first:
+      213: 2384037658609155338
+    second: bossLaser_70
+  - first:
+      213: -3898683005146104346
+    second: bossLaser_71
+  - first:
+      213: 3315444455630396060
+    second: bossLaser_72
+  - first:
+      213: 9135980692585261380
+    second: bossLaser_73
+  - first:
+      213: -3347089229317556085
+    second: bossLaser_74
+  - first:
+      213: 7939603066978061800
+    second: bossLaser_75
+  - first:
+      213: -6165582864256444028
+    second: bossLaser_76
+  - first:
+      213: -3780447106334274757
+    second: bossLaser_77
+  - first:
+      213: -5679312871911835929
+    second: bossLaser_78
+  - first:
+      213: 2784024341844901035
+    second: bossLaser_79
+  - first:
+      213: -3960779398933774421
+    second: bossLaser_80
+  - first:
+      213: 5683687217659911695
+    second: bossLaser_81
+  - first:
+      213: 3442857437957156022
+    second: bossLaser_82
+  - first:
+      213: 8478360566405060021
+    second: bossLaser_83
+  - first:
+      213: 7758686268272858090
+    second: bossLaser_84
+  - first:
+      213: -7393995800438568517
+    second: bossLaser_85
+  - first:
+      213: -4546384886720152854
+    second: bossLaser_86
+  - first:
+      213: -1856036274675917343
+    second: bossLaser_87
+  - first:
+      213: -6080846764795735684
+    second: bossLaser_88
+  - first:
+      213: -486831205672220691
+    second: bossLaser_89
+  - first:
+      213: 1259373803798425673
+    second: bossLaser_90
+  - first:
+      213: 1141348717198965900
+    second: bossLaser_91
+  - first:
+      213: 2335282826586641087
+    second: bossLaser_92
+  - first:
+      213: -1403437949014046651
+    second: bossLaser_93
+  - first:
+      213: -8261950262552445592
+    second: bossLaser_94
+  - first:
+      213: 5615134545941048971
+    second: bossLaser_95
+  - first:
+      213: 7722820820345626025
+    second: bossLaser_96
+  - first:
+      213: 7026151880901947886
+    second: bossLaser_97
+  - first:
+      213: -3125436283308645689
+    second: bossLaser_98
+  - first:
+      213: 587355454433386894
+    second: bossLaser_99
+  - first:
+      213: 1116454831233339054
+    second: bossLaser_100
+  - first:
+      213: 3374204283206592878
+    second: bossLaser_101
+  - first:
+      213: -8703097568298125755
+    second: bossLaser_102
+  - first:
+      213: -4207855512866328227
+    second: bossLaser_103
+  - first:
+      213: 7227088655443386177
+    second: bossLaser_104
+  - first:
+      213: 2419417037954254871
+    second: bossLaser_105
+  - first:
+      213: 5782614084052215236
+    second: bossLaser_106
+  - first:
+      213: 3461608483842687191
+    second: bossLaser_107
+  - first:
+      213: 2846459205051840172
+    second: bossLaser_108
+  - first:
+      213: 8473143322946832476
+    second: bossLaser_109
+  - first:
+      213: -6670284738303314743
+    second: bossLaser_110
+  - first:
+      213: -6130147675371598128
+    second: bossLaser_111
+  - first:
+      213: -7217761810771691615
+    second: bossLaser_112
+  - first:
+      213: -9037780081679104185
+    second: bossLaser_113
+  - first:
+      213: 8050594848260503714
+    second: bossLaser_114
+  - first:
+      213: -5360230719642518592
+    second: bossLaser_115
+  - first:
+      213: -8506948260377444307
+    second: bossLaser_116
+  - first:
+      213: -2217891827115031909
+    second: bossLaser_117
+  - first:
+      213: 1092508188630114588
+    second: bossLaser_118
+  - first:
+      213: 686516810073679454
+    second: bossLaser_119
+  - first:
+      213: -8882675133065533133
+    second: bossLaser_120
+  - first:
+      213: 238444589570899944
+    second: bossLaser_121
+  - first:
+      213: -3669148429356440655
+    second: bossLaser_122
+  - first:
+      213: -752886579107056145
+    second: bossLaser_123
+  - first:
+      213: -5767865540799248007
+    second: bossLaser_124
+  - first:
+      213: -7399302456999674498
+    second: bossLaser_125
+  - first:
+      213: 1586663629178884669
+    second: bossLaser_126
+  - first:
+      213: -1509017961980892706
+    second: bossLaser_127
+  - first:
+      213: 4759398872970323080
+    second: bossLaser_128
+  - first:
+      213: 452072228254777025
+    second: bossLaser_129
+  - first:
+      213: 9077801416599696415
+    second: bossLaser_130
+  - first:
+      213: 7596466008388355760
+    second: bossLaser_131
+  - first:
+      213: 412199627950684445
+    second: bossLaser_132
+  - first:
+      213: -6745924420850254592
+    second: bossLaser_133
+  - first:
+      213: 178674647337065756
+    second: bossLaser_134
+  - first:
+      213: 5463860696015542272
+    second: bossLaser_135
+  - first:
+      213: -6247996002264520883
+    second: bossLaser_136
+  - first:
+      213: 1899499762658027169
+    second: bossLaser_137
+  - first:
+      213: 2111263096758563751
+    second: bossLaser_138
+  - first:
+      213: 3721775952049981702
+    second: bossLaser_139
+  - first:
+      213: 3403180084172265679
+    second: bossLaser_140
+  - first:
+      213: -3002427411569684687
+    second: bossLaser_141
+  - first:
+      213: 8060534507092096722
+    second: bossLaser_142
+  - first:
+      213: 4731221295378062568
+    second: bossLaser_143
+  - first:
+      213: 5863794145393585086
+    second: bossLaser_144
+  - first:
+      213: 1357864795119217823
+    second: bossLaser_145
+  - first:
+      213: -5588224191276764180
+    second: bossLaser_146
+  - first:
+      213: 6468487112011947252
+    second: bossLaser_147
+  - first:
+      213: -4954970341608589021
+    second: bossLaser_148
+  - first:
+      213: -1776434633331856595
+    second: bossLaser_149
+  - first:
+      213: 1465497905970895586
+    second: bossLaser_150
+  - first:
+      213: 6664439835173807994
+    second: bossLaser_151
+  - first:
+      213: 7035153887244423314
+    second: bossLaser_152
+  - first:
+      213: 1973340964494404033
+    second: bossLaser_153
+  - first:
+      213: 3210129312988542743
+    second: bossLaser_154
+  - first:
+      213: 7681067347506688768
+    second: bossLaser_155
+  - first:
+      213: 7877923589264456472
+    second: bossLaser_156
+  - first:
+      213: -6355644763940355892
+    second: bossLaser_157
+  - first:
+      213: 8297122304333268753
+    second: bossLaser_158
+  - first:
+      213: 7735453683112822490
+    second: bossLaser_159
+  - first:
+      213: 4943378416502317184
+    second: bossLaser_160
+  - first:
+      213: -8799349329769160331
+    second: bossLaser_161
+  - first:
+      213: -2927966781449728482
+    second: bossLaser_162
+  - first:
+      213: -4804744917298600282
+    second: bossLaser_163
+  - first:
+      213: -4356772099241284233
+    second: bossLaser_164
+  - first:
+      213: -1606823850526004926
+    second: bossLaser_165
+  - first:
+      213: 2197489732355937295
+    second: bossLaser_166
+  - first:
+      213: -6433275206129472128
+    second: bossLaser_167
+  - first:
+      213: 5006113504072041951
+    second: bossLaser_168
+  - first:
+      213: 5786215074349072913
+    second: bossLaser_169
+  - first:
+      213: 8665692170583919912
+    second: bossLaser_170
+  - first:
+      213: 2143416560987526353
+    second: bossLaser_171
+  - first:
+      213: 7545248432509187243
+    second: bossLaser_172
+  - first:
+      213: 4941702202204234521
+    second: bossLaser_173
+  - first:
+      213: 7769654849570086878
+    second: bossLaser_174
+  - first:
+      213: -2371726445255403011
+    second: bossLaser_175
+  - first:
+      213: 9018614334378951750
+    second: bossLaser_176
+  - first:
+      213: 5157139057416021850
+    second: bossLaser_177
+  - first:
+      213: -3523499388814147820
+    second: bossLaser_178
+  - first:
+      213: 1443292853633971684
+    second: bossLaser_179
+  - first:
+      213: 5529594311129210991
+    second: bossLaser_180
+  - first:
+      213: -4490076570527303304
+    second: bossLaser_181
+  - first:
+      213: 8205200251229529933
+    second: bossLaser_182
+  - first:
+      213: 2588581072184217854
+    second: bossLaser_183
+  - first:
+      213: -5044785846247198552
+    second: bossLaser_184
+  - first:
+      213: -294026575562964496
+    second: bossLaser_185
+  - first:
+      213: 87715079984961928
+    second: bossLaser_186
+  - first:
+      213: 1012474332690725749
+    second: bossLaser_187
+  - first:
+      213: 6785688295636750073
+    second: bossLaser_188
+  - first:
+      213: 3957836391033899751
+    second: bossLaser_189
+  - first:
+      213: -3912386092915260798
+    second: bossLaser_190
+  - first:
+      213: 4787062620628433154
+    second: bossLaser_191
+  - first:
+      213: 6465253931734357384
+    second: bossLaser_192
+  - first:
+      213: -2238395980311371938
+    second: bossLaser_193
+  - first:
+      213: 1339176397072957106
+    second: bossLaser_194
+  - first:
+      213: -7814657024965441825
+    second: bossLaser_195
+  - first:
+      213: -8970446948525813343
+    second: bossLaser_196
+  - first:
+      213: 3600502737752218267
+    second: bossLaser_197
+  - first:
+      213: -7756933151411377843
+    second: bossLaser_198
+  - first:
+      213: 2347984112759581029
+    second: bossLaser_199
+  - first:
+      213: -8118850021945099030
+    second: bossLaser_200
+  - first:
+      213: -608965633092009076
+    second: bossLaser_201
+  - first:
+      213: -3708316679720067996
+    second: bossLaser_202
+  - first:
+      213: 5931586180843167585
+    second: bossLaser_203
+  - first:
+      213: 5226825504973060861
+    second: bossLaser_204
+  - first:
+      213: -684296241727383315
+    second: bossLaser_205
+  - first:
+      213: -8255422090996362724
+    second: bossLaser_206
+  - first:
+      213: -4271624621600853267
+    second: bossLaser_207
+  - first:
+      213: 1879993163271125121
+    second: bossLaser_208
+  - first:
+      213: 9158649852042361226
+    second: bossLaser_209
+  - first:
+      213: -303189114254800836
+    second: bossLaser_210
+  - first:
+      213: 5907426880461536981
+    second: bossLaser_211
+  - first:
+      213: -8490069554475977413
+    second: bossLaser_212
+  - first:
+      213: 9160551844027458392
+    second: bossLaser_213
+  - first:
+      213: 2220897599787229902
+    second: bossLaser_214
+  - first:
+      213: -671865601275804015
+    second: bossLaser_215
+  - first:
+      213: -7102688991667259390
+    second: bossLaser_216
+  - first:
+      213: -4642601994226547910
+    second: bossLaser_217
+  - first:
+      213: 1106600060480062908
+    second: bossLaser_218
+  - first:
+      213: -7459615035420215752
+    second: bossLaser_219
+  - first:
+      213: -3666912804753116391
+    second: bossLaser_220
+  - first:
+      213: 6922387546215430704
+    second: bossLaser_221
+  - first:
+      213: 586610546777209323
+    second: bossLaser_222
+  - first:
+      213: -7285847011901275066
+    second: bossLaser_223
+  - first:
+      213: 4856056971895226887
+    second: bossLaser_224
+  - first:
+      213: 4364813447091585931
+    second: bossLaser_225
+  - first:
+      213: -5504611103905470077
+    second: bossLaser_226
+  - first:
+      213: 5869470408015554813
+    second: bossLaser_227
+  - first:
+      213: -6065702601101035454
+    second: bossLaser_228
+  - first:
+      213: -1899913187537616991
+    second: bossLaser_229
+  - first:
+      213: -1674743266695631370
+    second: bossLaser_230
+  - first:
+      213: 1073172118943636642
+    second: bossLaser_231
+  - first:
+      213: 5748443637571679082
+    second: bossLaser_232
+  - first:
+      213: -7384728432483798313
+    second: bossLaser_233
+  - first:
+      213: 164607604559657613
+    second: bossLaser_234
+  - first:
+      213: -5088897141003752253
+    second: bossLaser_235
+  - first:
+      213: 2665974620999880374
+    second: bossLaser_236
+  - first:
+      213: -2144088797192225128
+    second: bossLaser_237
+  - first:
+      213: 6522034155968083988
+    second: bossLaser_238
+  - first:
+      213: -290418198003951848
+    second: bossLaser_239
+  - first:
+      213: 5306939068016040152
+    second: bossLaser_240
+  - first:
+      213: -8479024508198450649
+    second: bossLaser_241
+  - first:
+      213: -3974905233082669706
+    second: bossLaser_242
+  - first:
+      213: 4769900264873185849
+    second: bossLaser_243
+  - first:
+      213: -3587678042067708904
+    second: bossLaser_244
+  - first:
+      213: -4640778813258883730
+    second: bossLaser_245
+  - first:
+      213: -8973082907030076566
+    second: bossLaser_246
+  - first:
+      213: 125139533161214579
+    second: bossLaser_247
+  - first:
+      213: 9195919736583448359
+    second: bossLaser_248
+  - first:
+      213: -5869825531109822255
+    second: bossLaser_249
+  - first:
+      213: 6667893744910936555
+    second: bossLaser_250
+  - first:
+      213: 4215048491588277097
+    second: bossLaser_251
+  - first:
+      213: 9196900772916422938
+    second: bossLaser_252
+  - first:
+      213: -8646812683333505771
+    second: bossLaser_253
+  - first:
+      213: -8801153944901535074
+    second: bossLaser_254
+  - first:
+      213: -2034201808530701091
+    second: bossLaser_255
+  - first:
+      213: -7217058878999769467
+    second: bossLaser_256
+  - first:
+      213: 4305963081673104410
+    second: bossLaser_257
+  - first:
+      213: 8865791666091605896
+    second: bossLaser_258
+  - first:
+      213: -8761970818234259569
+    second: bossLaser_259
+  - first:
+      213: -5445408242205005853
+    second: bossLaser_260
+  - first:
+      213: -7686234456922962209
+    second: bossLaser_261
+  - first:
+      213: -6344304983093092927
+    second: bossLaser_262
+  - first:
+      213: 4161543562522185710
+    second: bossLaser_263
+  - first:
+      213: 2645040955710063179
+    second: bossLaser_264
+  - first:
+      213: 4748636172179477660
+    second: bossLaser_265
+  - first:
+      213: 1895798320646385985
+    second: bossLaser_266
+  - first:
+      213: -2182421165718741142
+    second: bossLaser_267
+  - first:
+      213: 3599369116288448978
+    second: bossLaser_268
+  - first:
+      213: -1011863404633570269
+    second: bossLaser_269
+  - first:
+      213: 1077406384150826991
+    second: bossLaser_270
+  - first:
+      213: 3521432291600128025
+    second: bossLaser_271
+  - first:
+      213: -7824074149196391620
+    second: bossLaser_272
+  - first:
+      213: 64014281308720972
+    second: bossLaser_273
+  - first:
+      213: 7576544939311259298
+    second: bossLaser_274
+  - first:
+      213: -3036690412822024255
+    second: bossLaser_275
+  - first:
+      213: 4902629306632919668
+    second: bossLaser_276
+  - first:
+      213: -5977678305453622632
+    second: bossLaser_277
+  - first:
+      213: 247300881465703366
+    second: bossLaser_278
+  - first:
+      213: -5991742818560162710
+    second: bossLaser_279
+  - first:
+      213: 179012546682861301
+    second: bossLaser_280
+  - first:
+      213: -6570305547353552697
+    second: bossLaser_281
+  - first:
+      213: 6972896734649030043
+    second: bossLaser_282
+  - first:
+      213: 6972107417775111236
+    second: bossLaser_283
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bossLaser_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 519
+        width: 166
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6b26cc7e299c900800000000000000
+      internalID: 705256340924315385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_1
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 520
+        width: 160
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5473a1c59f7f95a10800000000000000
+      internalID: 1898821368277514053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 645
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ebb5bb20e28fec0800000000000000
+      internalID: -3533023318403989889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_3
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 624
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b23e8c84fb1a8d0800000000000000
+      internalID: -2836775970937820312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_4
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 522
+        width: 89
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ef9a99fc44b0890800000000000000
+      internalID: -7490817896773714312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_5
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 669
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44a932c65aefde30800000000000000
+      internalID: 4530597408504652874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_6
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 675
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22357a6a72cde9ed0800000000000000
+      internalID: -2405243088111447262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_7
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 663
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072d4f27af907ebe0800000000000000
+      internalID: -1448177783901203856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_8
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 675
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1da55aa28711bde0800000000000000
+      internalID: -1319247365871915749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_9
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 663
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad7d31f9ced82bc0800000000000000
+      internalID: -3807548526024622682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_10
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 518
+        width: 258
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e1fb8b686c77bc0800000000000000
+      internalID: -3785338679854162278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 562
+        width: 21
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e821e37ab16b8ff60800000000000000
+      internalID: 8068398962320478862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_12
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 600
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf1b8c6dc0a6b040800000000000000
+      internalID: 4663091268338524093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 610
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898a589e25c762740800000000000000
+      internalID: 5126921921354901656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_14
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 627
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b04aac7da0122a0800000000000000
+      internalID: -6764113243399779547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_15
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 634
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4d75aead5223a50800000000000000
+      internalID: 6499298834413769978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_16
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 642
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d226adc4fd26de160800000000000000
+      internalID: 7056404902366044717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56460b3d168b5fad0800000000000000
+      internalID: -2669024473844259739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_18
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6f79c8ba09fa1f0800000000000000
+      internalID: -1031446723171977501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_19
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 520
+        width: 83
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aa3c7e1b3eefc70800000000000000
+      internalID: 9006886658024647241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_20
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 612
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0158796c92c27230800000000000000
+      internalID: 3635181826281591052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_21
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 572
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f294b55fb8831510800000000000000
+      internalID: 1518707854712017653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_22
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 570
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3983ad5448c53e310800000000000000
+      internalID: 1433090829611317395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_23
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4550e43c7e8f702d0800000000000000
+      internalID: -3312405326609906348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_24
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 622
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f36ca6ba2f0eaf0800000000000000
+      internalID: -369028351399674019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_25
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 610
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b1fd0598d5314c0800000000000000
+      internalID: -4318004773369472230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_26
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 578
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00da80d4a3b5252f0800000000000000
+      internalID: -985625062482072320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_27
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 616
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66de6fa35c9ca73a0800000000000000
+      internalID: -6666794449433596570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_28
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 581
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b25f32f9fd5cf490800000000000000
+      internalID: -7711185133872655695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_29
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 632
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3ec924d88e2c0a0800000000000000
+      internalID: -6862667188753603614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_30
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 562
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82e395de266e5500800000000000000
+      internalID: 386858969338208910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_31
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b4be7584beeb370800000000000000
+      internalID: 8340362255881948047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_32
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 646
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265fff5363a4ace60800000000000000
+      internalID: 7983274886162281826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_33
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 646
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27996fdab4766a530800000000000000
+      internalID: 3865890904882977138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_34
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 645
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b8fd812d86a42f0800000000000000
+      internalID: -987861916684678325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_35
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 518
+        width: 132
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17405d0adadfebf10800000000000000
+      internalID: 2287544582920275057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_36
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 642
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac6266c7edb2ffd0800000000000000
+      internalID: -2309574855724208991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_37
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 578
+        width: 33
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfee6dc1f5bdc3f50800000000000000
+      internalID: 6862601133758017277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_38
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 606
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a260f6499c507f0800000000000000
+      internalID: -646889332102780302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_39
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 628
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5ad16ab4f1d8090800000000000000
+      internalID: -8030728150761757243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_40
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 612
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf68548fd7572110800000000000000
+      internalID: 1236053240246202311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_41
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 608
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1936167f0e87800800000000000000
+      internalID: 610485102604161508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_42
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 607
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2913531ccf562230800000000000000
+      internalID: 3613681081113581869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_43
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 614
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a0a42c0560daec0800000000000000
+      internalID: -3554177586998670740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_44
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 602
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1810ca531346ad80800000000000000
+      internalID: -8239824717821765606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_45
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 618
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bde79a1cb9639070800000000000000
+      internalID: 8111943610445327796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_46
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 612
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0224f4230919ed50800000000000000
+      internalID: 6766967416396456462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_47
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 538
+        width: 92
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32edee34a4a109450800000000000000
+      internalID: 6093399202101911075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_48
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 618
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b81a7081a7ffa3d0800000000000000
+      internalID: -3193061337765111629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_49
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 632
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52361ffa5143bf050800000000000000
+      internalID: 5835315009939399461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_50
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 598
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c6d7d5093822ce0800000000000000
+      internalID: -1431437075483366335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_51
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 625
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a297c65dd05f3c760800000000000000
+      internalID: 7477089246129191210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_52
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 634
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900589c1fd8ed7130800000000000000
+      internalID: 3566262524902395913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_53
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 616
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77efa759b14e93980800000000000000
+      internalID: -8558558809717801353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_54
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 641
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd65b928a343c860800000000000000
+      internalID: 7548951789936406011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_55
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 610
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71aa9c8c8152f8830800000000000000
+      internalID: 4075516976171690519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_56
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 580
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818c1c0b23e02af80800000000000000
+      internalID: -8096893569182087144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_57
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 596
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c90ffd1df537f3d0800000000000000
+      internalID: -3173008051212973629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_58
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 518
+        width: 130
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af106ae54dcfff90800000000000000
+      internalID: -6917584802449186906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_59
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 592
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253a27d2b7f28f070800000000000000
+      internalID: 8140308532562142034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_60
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 616
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573297e7a001647b0800000000000000
+      internalID: -5240483479141407883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_61
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 563
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bfd48a23861d130800000000000000
+      internalID: 3589764944772332294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_62
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 592
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d57d21db2903a2e0800000000000000
+      internalID: -2115837316136340015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_63
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 595
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c229e3da982e7ae0800000000000000
+      internalID: -1549756576323525951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_64
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 594
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b5cec3e20149e60800000000000000
+      internalID: 7968011431501912849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_65
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 516
+        width: 181
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1cb9d1b9e2e42b0800000000000000
+      internalID: -5598486043023392318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_66
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 610
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849dc427863c8e220800000000000000
+      internalID: 2515475245248076104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_67
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 608
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbf7d8c9aa7238e0800000000000000
+      internalID: -1715173638437078068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_68
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 592
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549eaaff7e1e28040800000000000000
+      internalID: 4648526151942859077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_69
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 620
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7035385c347fef0800000000000000
+      internalID: -74516353237448712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_70
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 610
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d7d8c8e9dc51120800000000000000
+      internalID: 2384037658609155338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_71
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 618
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edf962867815e9c0800000000000000
+      internalID: -3898683005146104346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_72
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 640
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a536a9a23d20e20800000000000000
+      internalID: 3315444455630396060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_73
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 642
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4492f50190689ce70800000000000000
+      internalID: 9135980692585261380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_74
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 610
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88bdfe5410cc81d0800000000000000
+      internalID: -3347089229317556085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_75
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 642
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed44d07ce22f2e60800000000000000
+      internalID: 7939603066978061800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_76
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 616
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48952c63d037f6aa0800000000000000
+      internalID: -6165582864256444028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_77
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 600
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bcacee267298bc0800000000000000
+      internalID: -3780447106334274757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_78
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 585
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6346588070f21b0800000000000000
+      internalID: -5679312871911835929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_79
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 624
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacb4b57367d2a620800000000000000
+      internalID: 2784024341844901035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_80
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 632
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baffddc2f1c7809c0800000000000000
+      internalID: -3960779398933774421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_81
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 616
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e1c07396380ee40800000000000000
+      internalID: 5683687217659911695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_82
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 631
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc6fb9499c77cf20800000000000000
+      internalID: 3442857437957156022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_83
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 610
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5d04ec30039a570800000000000000
+      internalID: 8478360566405060021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_84
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 602
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3da10cd046cab60800000000000000
+      internalID: 7758686268272858090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_85
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 628
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9012c9eff336990800000000000000
+      internalID: -7393995800438568517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_86
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 594
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea37d6880ff7e0c0800000000000000
+      internalID: -4546384886720152854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_87
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 516
+        width: 94
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edd3b587d80e36e0800000000000000
+      internalID: -1856036274675917343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_88
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 594
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7154cac51e7c9ba0800000000000000
+      internalID: -6080846764795735684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_89
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 520
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de70558099d6e39f0800000000000000
+      internalID: -486831205672220691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_90
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 560
+        width: 82
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94076d65dc13a7110800000000000000
+      internalID: 1259373803798425673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_91
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 594
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cfd757c92e6df00800000000000000
+      internalID: 1141348717198965900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_92
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 588
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb254c0ab57986020800000000000000
+      internalID: 2335282826586641087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_93
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 570
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54807b00f9cf58ce0800000000000000
+      internalID: -1403437949014046651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_94
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 592
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dbd988208a75d80800000000000000
+      internalID: -8261950262552445592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_95
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 580
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e27d88e17fced40800000000000000
+      internalID: 5615134545941048971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_96
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 518
+        width: 92
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad11bc6e98fc2b60800000000000000
+      internalID: 7722820820345626025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_97
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 578
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee17a17d8e7e18160800000000000000
+      internalID: 7026151880901947886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_98
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 557
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c26545724830a4d0800000000000000
+      internalID: -3125436283308645689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_99
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81e3628ca4b62800800000000000000
+      internalID: 587355454433386894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_100
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 565
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae8e67f0c17e7f00800000000000000
+      internalID: 1116454831233339054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_101
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 564
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6961241be493de20800000000000000
+      internalID: 3374204283206592878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_102
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 575
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54636046fd2683780800000000000000
+      internalID: -8703097568298125755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_103
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 578
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51fe6984b1ba95c0800000000000000
+      internalID: -4207855512866328227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_104
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 578
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f55f367d6cb4460800000000000000
+      internalID: 7227088655443386177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_105
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 578
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7188ac63afe739120800000000000000
+      internalID: 2419417037954254871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_106
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 580
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c56a113fd8ff3050800000000000000
+      internalID: 5782614084052215236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_107
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 522
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d00cee539a1a0030800000000000000
+      internalID: 3461608483842687191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_108
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 562
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca671c8d097a08720800000000000000
+      internalID: 2846459205051840172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_109
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 564
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c580837a5f6a69570800000000000000
+      internalID: 8473143322946832476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_110
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 562
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4b8b60f536e63a0800000000000000
+      internalID: -6670284738303314743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_111
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 566
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de0acc0b275deaa0800000000000000
+      internalID: -6130147675371598128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_112
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 582
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7b29bdfdb55db90800000000000000
+      internalID: -7217761810771691615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_113
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 548
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7478a6166ea539280800000000000000
+      internalID: -9037780081679104185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 564
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a838215c5579bf60800000000000000
+      internalID: 8050594848260503714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_115
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 560
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb32996f82ac95b0800000000000000
+      internalID: -5360230719642518592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_116
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 548
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20439101af31f980800000000000000
+      internalID: -8506948260377444307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_117
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 562
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92019652277831e0800000000000000
+      internalID: -2217891827115031909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_118
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 570
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11e081c86e592f00800000000000000
+      internalID: 1092508188630114588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_119
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 562
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56a6c4c66ff68900800000000000000
+      internalID: 686516810073679454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_120
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 548
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339ee6667066ab480800000000000000
+      internalID: -8882675133065533133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_121
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 579
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efbcf347102f4300800000000000000
+      internalID: 238444589570899944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_122
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 518
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3e60881f0941dc0800000000000000
+      internalID: -3669148429356440655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_123
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 549
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe53a2035a53d85f0800000000000000
+      internalID: -752886579107056145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_124
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 576
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979c170a9dc64ffa0800000000000000
+      internalID: -5767865540799248007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_125
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 574
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dfbd85e95605990800000000000000
+      internalID: -7399302456999674498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_126
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 562
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d325d3b0a26f40610800000000000000
+      internalID: 1586663629178884669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_127
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 554
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9e170a824ee0be0800000000000000
+      internalID: -1509017961980892706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_128
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 546
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8846acffe08cc0240800000000000000
+      internalID: 4759398872970323080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_129
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 538
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cef1f1eb45164600800000000000000
+      internalID: 452072228254777025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_130
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 552
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1476f9ca44dafd70800000000000000
+      internalID: 9077801416599696415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_131
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 546
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6415a36911c6960800000000000000
+      internalID: 7596466008388355760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_132
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 522
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d197c80b06d68b500800000000000000
+      internalID: 412199627950684445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_133
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 548
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d769d0b79a162a0800000000000000
+      internalID: -6745924420850254592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_134
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 532
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dd4e425a7ca7200800000000000000
+      internalID: 178674647337065756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_135
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 530
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0089930ba5883db40800000000000000
+      internalID: 5463860696015542272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_136
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 546
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4766fe3db8aa49a0800000000000000
+      internalID: -6247996002264520883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_137
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 526
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6ab2c58f06c5a10800000000000000
+      internalID: 1899499762658027169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_138
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 546
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a37fadb996bc4d10800000000000000
+      internalID: 2111263096758563751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_139
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 538
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609c783728766a330800000000000000
+      internalID: 3721775952049981702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_140
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 508
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc895c771468a3f20800000000000000
+      internalID: 3403180084172265679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_141
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 544
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f4e7d3d2c3556d0800000000000000
+      internalID: -3002427411569684687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_142
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 534
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6b00b7d65ccdf60800000000000000
+      internalID: 8060534507092096722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_143
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 520
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecd5c873bca8a140800000000000000
+      internalID: 4731221295378062568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_144
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 554
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb233025b1606150800000000000000
+      internalID: 5863794145393585086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_145
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 546
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ce61e36da18d210800000000000000
+      internalID: 1357864795119217823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_146
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 548
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce334b9a4b3a272b0800000000000000
+      internalID: -5588224191276764180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_147
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 548
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc1aa1c1cea4c950800000000000000
+      internalID: 6468487112011947252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_148
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 530
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329f2d31ab86c3bb0800000000000000
+      internalID: -4954970341608589021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_149
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 528
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bad89ec16d857e0800000000000000
+      internalID: -1776434633331856595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_150
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 538
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea5978b49e765410800000000000000
+      internalID: 1465497905970895586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_151
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 470
+        width: 45
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a776f7a68b8dc7c50800000000000000
+      internalID: 6664439835173807994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_152
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 530
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2909965cf23e1a160800000000000000
+      internalID: 7035153887244423314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_153
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 524
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c96a69e627b26b10800000000000000
+      internalID: 1973340964494404033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_154
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 520
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71730c72a9bac8c20800000000000000
+      internalID: 3210129312988542743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_155
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 526
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003fcf77e02a89a60800000000000000
+      internalID: 7681067347506688768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_156
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 532
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b37c1f3c1045d60800000000000000
+      internalID: 7877923589264456472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_157
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 530
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc083c6c2c63cc7a0800000000000000
+      internalID: -6355644763940355892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_158
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 528
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11741c796cc452370800000000000000
+      internalID: 8297122304333268753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_159
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 534
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad64d6ef32ad95b60800000000000000
+      internalID: 7735453683112822490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_160
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 514
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08024f98a786a9440800000000000000
+      internalID: 4943378416502317184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_161
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 525
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571a980d76e62e580800000000000000
+      internalID: -8799349329769160331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_162
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 514
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e8b8da9b5cd57d0800000000000000
+      internalID: -2927966781449728482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_163
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 514
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6ad0054fd125db0800000000000000
+      internalID: -4804744917298600282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_164
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 524
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77de361ebd2a983c0800000000000000
+      internalID: -4356772099241284233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_165
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 524
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249a5c4a83a63b9e0800000000000000
+      internalID: -1606823850526004926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_166
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 515
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04d4aec44d0f7e10800000000000000
+      internalID: 2197489732355937295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_167
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 522
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d2354f84a68b6a0800000000000000
+      internalID: -6433275206129472128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_168
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 524
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5008b55b9497540800000000000000
+      internalID: 5006113504072041951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_169
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 524
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112469414f3cc4050800000000000000
+      internalID: 5786215074349072913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_170
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2157
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dc988cd19b24870800000000000000
+      internalID: 8665692170583919912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_171
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 511
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4d9538102febd10800000000000000
+      internalID: 2143416560987526353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_172
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 510
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba478c1197b16b860800000000000000
+      internalID: 7545248432509187243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_173
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 496
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913262c78f3749440800000000000000
+      internalID: 4941702202204234521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_174
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 516
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf14089beb53db60800000000000000
+      internalID: 7769654849570086878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_175
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 504
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9d62e2d5fe51fd0800000000000000
+      internalID: -2371726445255403011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_176
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 496
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64447e654fd882d70800000000000000
+      internalID: 9018614334378951750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_177
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 494
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57239626a6d19740800000000000000
+      internalID: 5157139057416021850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_178
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 480
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f3d6369f30a1fc0800000000000000
+      internalID: -3523499388814147820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_179
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 453
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e576b7143b970410800000000000000
+      internalID: 1443292853633971684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_180
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 453
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60a0ea9ab01dbc40800000000000000
+      internalID: 5529594311129210991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_181
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 449
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8797a67062b00b1c0800000000000000
+      internalID: -4490076570527303304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_182
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 417
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d476b7dc72abed170800000000000000
+      internalID: 8205200251229529933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_183
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 419
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef017df25cc7ce320800000000000000
+      internalID: 2588581072184217854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_184
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 401
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0748250025df9b0800000000000000
+      internalID: -5044785846247198552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_185
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 5
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f18b0923686bebf0800000000000000
+      internalID: -294026575562964496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_186
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 365
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889d2f78660a73100800000000000000
+      internalID: 87715079984961928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_187
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 5
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b3b309a080d0e00800000000000000
+      internalID: 1012474332690725749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_188
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 311
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe44f18d8b9b2e50800000000000000
+      internalID: 6785688295636750073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_189
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 329
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea80b66a3f0de630800000000000000
+      internalID: 3957836391033899751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_190
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 260
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2828b93c39964b9c0800000000000000
+      internalID: -3912386092915260798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_191
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 223
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209bb1c27101f6240800000000000000
+      internalID: 4787062620628433154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_192
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 204
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88559bf423239b950800000000000000
+      internalID: 6465253931734357384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_193
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 196
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fd0e627be9fe0e0800000000000000
+      internalID: -2238395980311371938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_194
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 5
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2befe1f76d5b59210800000000000000
+      internalID: 1339176397072957106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_195
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 83
+        width: 96
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd68c61f6d2cc8390800000000000000
+      internalID: -7814657024965441825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_196
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 162
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1d1ac1702928380800000000000000
+      internalID: -8970446948525813343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_197
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 112
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ada88e92e87f130800000000000000
+      internalID: 3600502737752218267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_198
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 120
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496ca39566d95490800000000000000
+      internalID: -7756933151411377843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_199
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 0
+        width: 449
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569ab434c17b59020800000000000000
+      internalID: 2347984112759581029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_200
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 108
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec3a49abec045f80800000000000000
+      internalID: -8118850021945099030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_201
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 122
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83412fabf48c87f0800000000000000
+      internalID: -608965633092009076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_202
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 127
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c11a690a9698cc0800000000000000
+      internalID: -3708316679720067996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_203
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 118
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fd5cf543a315250800000000000000
+      internalID: 5931586180843167585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_204
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 116
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfafed69a1a698840800000000000000
+      internalID: 5226825504973060861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_205
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de854b69134e086f0800000000000000
+      internalID: -684296241727383315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_206
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 93
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12df3be859de6d80800000000000000
+      internalID: -8255422090996362724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_207
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 61
+        width: 116
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23ba7e90428b4c0800000000000000
+      internalID: -4271624621600853267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_208
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 0
+        width: 238
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18830f442d3171a10800000000000000
+      internalID: 1879993163271125121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_209
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 99
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a893b2d048f0a1f70800000000000000
+      internalID: 9158649852042361226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_210
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 106
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38c3116b1bdacbf0800000000000000
+      internalID: -303189114254800836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_211
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 101
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5def08ae2756bf150800000000000000
+      internalID: 5907426880461536981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_212
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 69
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35b917f8b63d2a80800000000000000
+      internalID: -8490069554475977413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_213
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 31
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8536ec11e51d02f70800000000000000
+      internalID: 9160551844027458392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_214
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 13
+        width: 138
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2e5d5a99632de10800000000000000
+      internalID: 2220897599787229902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_215
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 92
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196c62b9bcd0da6f0800000000000000
+      internalID: -671865601275804015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_216
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 91
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20878956efd2e6d90800000000000000
+      internalID: -7102688991667259390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_217
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 102
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a334b94751a229fb0800000000000000
+      internalID: -4642601994226547910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_218
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5075954ee6b5f00800000000000000
+      internalID: 1106600060480062908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_219
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 63
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8367d94e5af1a7890800000000000000
+      internalID: -7459615035420215752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_220
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 93
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913fb527b328c1dc0800000000000000
+      internalID: -3666912804753116391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_221
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 100
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a32c10cc2411060800000000000000
+      internalID: 6922387546215430704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_222
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 79
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9372e2f2f042800800000000000000
+      internalID: 586610546777209323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_223
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 81
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64488c7aeb873ea90800000000000000
+      internalID: -7285847011901275066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_224
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 81
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702cfd2661e246340800000000000000
+      internalID: 4856056971895226887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_225
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 77
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b830eb054bee29c30800000000000000
+      internalID: 4364813447091585931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_226
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 49
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3892b0d9d51bb93b0800000000000000
+      internalID: -5504611103905470077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_227
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 83
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df82f610d3c847150800000000000000
+      internalID: 5869470408015554813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_228
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 0
+        width: 104
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248b53c2f9b42dba0800000000000000
+      internalID: -6065702601101035454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_229
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af7db8a50722a5e0800000000000000
+      internalID: -1899913187537616991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_230
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 63
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd21a24fdd12c8e0800000000000000
+      internalID: -1674743266695631370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_231
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac1d743b5ca4ee00800000000000000
+      internalID: 1073172118943636642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_232
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 67
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6370d4280396cf40800000000000000
+      internalID: 5748443637571679082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_233
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 55
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2731bdd9c248990800000000000000
+      internalID: -7384728432483798313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_234
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 62
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a3b158ebdc84200800000000000000
+      internalID: 164607604559657613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_235
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 65
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc68fb230b9069b0800000000000000
+      internalID: -5088897141003752253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_236
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 49
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be87e8fac17ff420800000000000000
+      internalID: 2665974620999880374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_237
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 63
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e767c499aae32e0800000000000000
+      internalID: -2144088797192225128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_238
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4183177728be28a50800000000000000
+      internalID: 6522034155968083988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_239
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 65
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8175aa7003a38fbf0800000000000000
+      internalID: -290418198003951848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_240
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 47
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d81db907f806a940800000000000000
+      internalID: 5306939068016040152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_241
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a00033224745a80800000000000000
+      internalID: -8479024508198450649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_242
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 11
+        width: 152
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675244e10cc46d8c0800000000000000
+      internalID: -3974905233082669706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_243
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 63
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932dec5d407123240800000000000000
+      internalID: 4769900264873185849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_244
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 49
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814d51e34d1063ec0800000000000000
+      internalID: -3587678042067708904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_245
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 65
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d9b8ad144a89fb0800000000000000
+      internalID: -4640778813258883730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_246
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 61
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63c75233a4397380800000000000000
+      internalID: -8973082907030076566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_247
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 61
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372be6d0eb59cb100800000000000000
+      internalID: 125139533161214579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_248
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 6
+        width: 93
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7276f0247487e9f70800000000000000
+      internalID: 9195919736583448359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_249
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 47
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d03ea477c03a8ea0800000000000000
+      internalID: -5869825531109822255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_250
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be92771780e198c50800000000000000
+      internalID: 6667893744910936555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_251
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 46
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9635a24554cde7a30800000000000000
+      internalID: 4215048491588277097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_252
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19e2349684f1af70800000000000000
+      internalID: 9196900772916422938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_253
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 32
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d60926da9500880800000000000000
+      internalID: -8646812683333505771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_254
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 6
+        width: 74
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9abd9c1e150cd580800000000000000
+      internalID: -8801153944901535074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_255
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 49
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd402199b3015c3e0800000000000000
+      internalID: -2034201808530701091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_256
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec32aef2bd7db90800000000000000
+      internalID: -7217058878999769467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_257
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 0
+        width: 76
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c521bdb9ad1cb30800000000000000
+      internalID: 4305963081673104410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_258
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f320e1c8e990b70800000000000000
+      internalID: 8865791666091605896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_259
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87eec6b6f9376680800000000000000
+      internalID: -8761970818234259569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_260
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 49
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7e2620e060e64b0800000000000000
+      internalID: -5445408242205005853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_261
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 33
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd64dbe1c72055590800000000000000
+      internalID: -7686234456922962209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_262
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cddeff3b3084f7a0800000000000000
+      internalID: -6344304983093092927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_263
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 0
+        width: 110
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefc27142d5c0c930800000000000000
+      internalID: 4161543562522185710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_264
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 33
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4245753cb215b420800000000000000
+      internalID: 2645040955710063179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_265
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c941452707b86e140800000000000000
+      internalID: 4748636172179477660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_266
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 30
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141f8eb378a3f4a10800000000000000
+      internalID: 1895798320646385985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_267
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 29
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f5a03438b76b1e0800000000000000
+      internalID: -2182421165718741142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_268
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 31
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d972e7142783f130800000000000000
+      internalID: 3599369116288448978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_269
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3244995389325f1f0800000000000000
+      internalID: -1011863404633570269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_270
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef4c06e567b3fe00800000000000000
+      internalID: 1077406384150826991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_271
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9185a690304aed030800000000000000
+      internalID: 3521432291600128025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_272
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 11
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b15d8d30e4b6390800000000000000
+      internalID: -7824074149196391620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_273
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 15
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f45f156ac63e000800000000000000
+      internalID: 64014281308720972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_274
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 14
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae5e64ea7b452960800000000000000
+      internalID: 7576544939311259298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_275
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 17
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfa8ea98228bd5d0800000000000000
+      internalID: -3036690412822024255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_276
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 9
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a564f0163a90440800000000000000
+      internalID: 4902629306632919668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_277
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ab0e590450b0da0800000000000000
+      internalID: -5977678305453622632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_278
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 9
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb776867d69e6300800000000000000
+      internalID: 247300881465703366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_279
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 19
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a644932f6ad09dca0800000000000000
+      internalID: -5991742818560162710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_280
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 25
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6be5776fafb7200800000000000000
+      internalID: 179012546682861301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_281
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c886386ae591d4a0800000000000000
+      internalID: -6570305547353552697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_282
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b959c3cd2a4b4c060800000000000000
+      internalID: 6972896734649030043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossLaser_283
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 0
+        width: 83
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cf954b1c6e1c060800000000000000
+      internalID: 6972107417775111236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bossLaser_0: 705256340924315385
+      bossLaser_1: 1898821368277514053
+      bossLaser_10: -3785338679854162278
+      bossLaser_100: 1116454831233339054
+      bossLaser_101: 3374204283206592878
+      bossLaser_102: -8703097568298125755
+      bossLaser_103: -4207855512866328227
+      bossLaser_104: 7227088655443386177
+      bossLaser_105: 2419417037954254871
+      bossLaser_106: 5782614084052215236
+      bossLaser_107: 3461608483842687191
+      bossLaser_108: 2846459205051840172
+      bossLaser_109: 8473143322946832476
+      bossLaser_11: 8068398962320478862
+      bossLaser_110: -6670284738303314743
+      bossLaser_111: -6130147675371598128
+      bossLaser_112: -7217761810771691615
+      bossLaser_113: -9037780081679104185
+      bossLaser_114: 8050594848260503714
+      bossLaser_115: -5360230719642518592
+      bossLaser_116: -8506948260377444307
+      bossLaser_117: -2217891827115031909
+      bossLaser_118: 1092508188630114588
+      bossLaser_119: 686516810073679454
+      bossLaser_12: 4663091268338524093
+      bossLaser_120: -8882675133065533133
+      bossLaser_121: 238444589570899944
+      bossLaser_122: -3669148429356440655
+      bossLaser_123: -752886579107056145
+      bossLaser_124: -5767865540799248007
+      bossLaser_125: -7399302456999674498
+      bossLaser_126: 1586663629178884669
+      bossLaser_127: -1509017961980892706
+      bossLaser_128: 4759398872970323080
+      bossLaser_129: 452072228254777025
+      bossLaser_13: 5126921921354901656
+      bossLaser_130: 9077801416599696415
+      bossLaser_131: 7596466008388355760
+      bossLaser_132: 412199627950684445
+      bossLaser_133: -6745924420850254592
+      bossLaser_134: 178674647337065756
+      bossLaser_135: 5463860696015542272
+      bossLaser_136: -6247996002264520883
+      bossLaser_137: 1899499762658027169
+      bossLaser_138: 2111263096758563751
+      bossLaser_139: 3721775952049981702
+      bossLaser_14: -6764113243399779547
+      bossLaser_140: 3403180084172265679
+      bossLaser_141: -3002427411569684687
+      bossLaser_142: 8060534507092096722
+      bossLaser_143: 4731221295378062568
+      bossLaser_144: 5863794145393585086
+      bossLaser_145: 1357864795119217823
+      bossLaser_146: -5588224191276764180
+      bossLaser_147: 6468487112011947252
+      bossLaser_148: -4954970341608589021
+      bossLaser_149: -1776434633331856595
+      bossLaser_15: 6499298834413769978
+      bossLaser_150: 1465497905970895586
+      bossLaser_151: 6664439835173807994
+      bossLaser_152: 7035153887244423314
+      bossLaser_153: 1973340964494404033
+      bossLaser_154: 3210129312988542743
+      bossLaser_155: 7681067347506688768
+      bossLaser_156: 7877923589264456472
+      bossLaser_157: -6355644763940355892
+      bossLaser_158: 8297122304333268753
+      bossLaser_159: 7735453683112822490
+      bossLaser_16: 7056404902366044717
+      bossLaser_160: 4943378416502317184
+      bossLaser_161: -8799349329769160331
+      bossLaser_162: -2927966781449728482
+      bossLaser_163: -4804744917298600282
+      bossLaser_164: -4356772099241284233
+      bossLaser_165: -1606823850526004926
+      bossLaser_166: 2197489732355937295
+      bossLaser_167: -6433275206129472128
+      bossLaser_168: 5006113504072041951
+      bossLaser_169: 5786215074349072913
+      bossLaser_17: -2669024473844259739
+      bossLaser_170: 8665692170583919912
+      bossLaser_171: 2143416560987526353
+      bossLaser_172: 7545248432509187243
+      bossLaser_173: 4941702202204234521
+      bossLaser_174: 7769654849570086878
+      bossLaser_175: -2371726445255403011
+      bossLaser_176: 9018614334378951750
+      bossLaser_177: 5157139057416021850
+      bossLaser_178: -3523499388814147820
+      bossLaser_179: 1443292853633971684
+      bossLaser_18: -1031446723171977501
+      bossLaser_180: 5529594311129210991
+      bossLaser_181: -4490076570527303304
+      bossLaser_182: 8205200251229529933
+      bossLaser_183: 2588581072184217854
+      bossLaser_184: -5044785846247198552
+      bossLaser_185: -294026575562964496
+      bossLaser_186: 87715079984961928
+      bossLaser_187: 1012474332690725749
+      bossLaser_188: 6785688295636750073
+      bossLaser_189: 3957836391033899751
+      bossLaser_19: 9006886658024647241
+      bossLaser_190: -3912386092915260798
+      bossLaser_191: 4787062620628433154
+      bossLaser_192: 6465253931734357384
+      bossLaser_193: -2238395980311371938
+      bossLaser_194: 1339176397072957106
+      bossLaser_195: -7814657024965441825
+      bossLaser_196: -8970446948525813343
+      bossLaser_197: 3600502737752218267
+      bossLaser_198: -7756933151411377843
+      bossLaser_199: 2347984112759581029
+      bossLaser_2: -3533023318403989889
+      bossLaser_20: 3635181826281591052
+      bossLaser_200: -8118850021945099030
+      bossLaser_201: -608965633092009076
+      bossLaser_202: -3708316679720067996
+      bossLaser_203: 5931586180843167585
+      bossLaser_204: 5226825504973060861
+      bossLaser_205: -684296241727383315
+      bossLaser_206: -8255422090996362724
+      bossLaser_207: -4271624621600853267
+      bossLaser_208: 1879993163271125121
+      bossLaser_209: 9158649852042361226
+      bossLaser_21: 1518707854712017653
+      bossLaser_210: -303189114254800836
+      bossLaser_211: 5907426880461536981
+      bossLaser_212: -8490069554475977413
+      bossLaser_213: 9160551844027458392
+      bossLaser_214: 2220897599787229902
+      bossLaser_215: -671865601275804015
+      bossLaser_216: -7102688991667259390
+      bossLaser_217: -4642601994226547910
+      bossLaser_218: 1106600060480062908
+      bossLaser_219: -7459615035420215752
+      bossLaser_22: 1433090829611317395
+      bossLaser_220: -3666912804753116391
+      bossLaser_221: 6922387546215430704
+      bossLaser_222: 586610546777209323
+      bossLaser_223: -7285847011901275066
+      bossLaser_224: 4856056971895226887
+      bossLaser_225: 4364813447091585931
+      bossLaser_226: -5504611103905470077
+      bossLaser_227: 5869470408015554813
+      bossLaser_228: -6065702601101035454
+      bossLaser_229: -1899913187537616991
+      bossLaser_23: -3312405326609906348
+      bossLaser_230: -1674743266695631370
+      bossLaser_231: 1073172118943636642
+      bossLaser_232: 5748443637571679082
+      bossLaser_233: -7384728432483798313
+      bossLaser_234: 164607604559657613
+      bossLaser_235: -5088897141003752253
+      bossLaser_236: 2665974620999880374
+      bossLaser_237: -2144088797192225128
+      bossLaser_238: 6522034155968083988
+      bossLaser_239: -290418198003951848
+      bossLaser_24: -369028351399674019
+      bossLaser_240: 5306939068016040152
+      bossLaser_241: -8479024508198450649
+      bossLaser_242: -3974905233082669706
+      bossLaser_243: 4769900264873185849
+      bossLaser_244: -3587678042067708904
+      bossLaser_245: -4640778813258883730
+      bossLaser_246: -8973082907030076566
+      bossLaser_247: 125139533161214579
+      bossLaser_248: 9195919736583448359
+      bossLaser_249: -5869825531109822255
+      bossLaser_25: -4318004773369472230
+      bossLaser_250: 6667893744910936555
+      bossLaser_251: 4215048491588277097
+      bossLaser_252: 9196900772916422938
+      bossLaser_253: -8646812683333505771
+      bossLaser_254: -8801153944901535074
+      bossLaser_255: -2034201808530701091
+      bossLaser_256: -7217058878999769467
+      bossLaser_257: 4305963081673104410
+      bossLaser_258: 8865791666091605896
+      bossLaser_259: -8761970818234259569
+      bossLaser_26: -985625062482072320
+      bossLaser_260: -5445408242205005853
+      bossLaser_261: -7686234456922962209
+      bossLaser_262: -6344304983093092927
+      bossLaser_263: 4161543562522185710
+      bossLaser_264: 2645040955710063179
+      bossLaser_265: 4748636172179477660
+      bossLaser_266: 1895798320646385985
+      bossLaser_267: -2182421165718741142
+      bossLaser_268: 3599369116288448978
+      bossLaser_269: -1011863404633570269
+      bossLaser_27: -6666794449433596570
+      bossLaser_270: 1077406384150826991
+      bossLaser_271: 3521432291600128025
+      bossLaser_272: -7824074149196391620
+      bossLaser_273: 64014281308720972
+      bossLaser_274: 7576544939311259298
+      bossLaser_275: -3036690412822024255
+      bossLaser_276: 4902629306632919668
+      bossLaser_277: -5977678305453622632
+      bossLaser_278: 247300881465703366
+      bossLaser_279: -5991742818560162710
+      bossLaser_28: -7711185133872655695
+      bossLaser_280: 179012546682861301
+      bossLaser_281: -6570305547353552697
+      bossLaser_282: 6972896734649030043
+      bossLaser_283: 6972107417775111236
+      bossLaser_29: -6862667188753603614
+      bossLaser_3: -2836775970937820312
+      bossLaser_30: 386858969338208910
+      bossLaser_31: 8340362255881948047
+      bossLaser_32: 7983274886162281826
+      bossLaser_33: 3865890904882977138
+      bossLaser_34: -987861916684678325
+      bossLaser_35: 2287544582920275057
+      bossLaser_36: -2309574855724208991
+      bossLaser_37: 6862601133758017277
+      bossLaser_38: -646889332102780302
+      bossLaser_39: -8030728150761757243
+      bossLaser_4: -7490817896773714312
+      bossLaser_40: 1236053240246202311
+      bossLaser_41: 610485102604161508
+      bossLaser_42: 3613681081113581869
+      bossLaser_43: -3554177586998670740
+      bossLaser_44: -8239824717821765606
+      bossLaser_45: 8111943610445327796
+      bossLaser_46: 6766967416396456462
+      bossLaser_47: 6093399202101911075
+      bossLaser_48: -3193061337765111629
+      bossLaser_49: 5835315009939399461
+      bossLaser_5: 4530597408504652874
+      bossLaser_50: -1431437075483366335
+      bossLaser_51: 7477089246129191210
+      bossLaser_52: 3566262524902395913
+      bossLaser_53: -8558558809717801353
+      bossLaser_54: 7548951789936406011
+      bossLaser_55: 4075516976171690519
+      bossLaser_56: -8096893569182087144
+      bossLaser_57: -3173008051212973629
+      bossLaser_58: -6917584802449186906
+      bossLaser_59: 8140308532562142034
+      bossLaser_6: -2405243088111447262
+      bossLaser_60: -5240483479141407883
+      bossLaser_61: 3589764944772332294
+      bossLaser_62: -2115837316136340015
+      bossLaser_63: -1549756576323525951
+      bossLaser_64: 7968011431501912849
+      bossLaser_65: -5598486043023392318
+      bossLaser_66: 2515475245248076104
+      bossLaser_67: -1715173638437078068
+      bossLaser_68: 4648526151942859077
+      bossLaser_69: -74516353237448712
+      bossLaser_7: -1448177783901203856
+      bossLaser_70: 2384037658609155338
+      bossLaser_71: -3898683005146104346
+      bossLaser_72: 3315444455630396060
+      bossLaser_73: 9135980692585261380
+      bossLaser_74: -3347089229317556085
+      bossLaser_75: 7939603066978061800
+      bossLaser_76: -6165582864256444028
+      bossLaser_77: -3780447106334274757
+      bossLaser_78: -5679312871911835929
+      bossLaser_79: 2784024341844901035
+      bossLaser_8: -1319247365871915749
+      bossLaser_80: -3960779398933774421
+      bossLaser_81: 5683687217659911695
+      bossLaser_82: 3442857437957156022
+      bossLaser_83: 8478360566405060021
+      bossLaser_84: 7758686268272858090
+      bossLaser_85: -7393995800438568517
+      bossLaser_86: -4546384886720152854
+      bossLaser_87: -1856036274675917343
+      bossLaser_88: -6080846764795735684
+      bossLaser_89: -486831205672220691
+      bossLaser_9: -3807548526024622682
+      bossLaser_90: 1259373803798425673
+      bossLaser_91: 1141348717198965900
+      bossLaser_92: 2335282826586641087
+      bossLaser_93: -1403437949014046651
+      bossLaser_94: -8261950262552445592
+      bossLaser_95: 5615134545941048971
+      bossLaser_96: 7722820820345626025
+      bossLaser_97: 7026151880901947886
+      bossLaser_98: -3125436283308645689
+      bossLaser_99: 587355454433386894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
