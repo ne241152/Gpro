@@ -259,7 +259,7 @@ public class GameManager : MonoBehaviour
 
         // フィールドに残っている経験値を取得
         Experience[] remainingExps =
-            FindObjectsByType<Experience>(FindObjectsSortMode.None);
+            FindObjectsByType<Experience>();
 
         // 経験値が残っている間は待機。
         // 準備開始のあとに出た経験値（倒れる途中の敵が落としたものなど）も集まるよう、毎回引き寄せ直す
@@ -292,7 +292,7 @@ public class GameManager : MonoBehaviour
 
         // フィールド上のすべての経験値を引き寄せる
         Experience[] exps =
-            FindObjectsByType<Experience>(FindObjectsSortMode.None);
+            FindObjectsByType<Experience>();
 
         foreach (Experience exp in exps)
         {

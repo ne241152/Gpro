@@ -6778,6 +6778,7 @@ GameObject:
   - component: {fileID: 1968267941}
   - component: {fileID: 1968267942}
   - component: {fileID: 1968267943}
+  - component: {fileID: 1968267944}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -6805,7 +6806,7 @@ MonoBehaviour:
   - {fileID: 1673305358250306745, guid: 255421ea9d1d40238a6da4be26f5d031, type: 3}
   bossPrefab: {fileID: 9189011263165887692, guid: ebb742597625a4b15badc800da2f7207, type: 3}
   bossHpSlider: {fileID: 1090189872}
-  bossStartRemainingTime: 28
+  bossStartRemainingTime: 170
   doubleSpawnPrefab: {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
   spawnPhases:
   - startTime: 0
@@ -6845,7 +6846,7 @@ MonoBehaviour:
   assaultHpMultiplier: 1
   timerText: {fileID: 794336380}
   uiManager: {fileID: 1501246635}
-  timeLimit: 120
+  timeLimit: 180
   aheadSpawnChance: 0.7
   aheadSpawnAngle: 60
   aheadSpawnMinSpeed: 1
@@ -6997,6 +6998,25 @@ MonoBehaviour:
   iconSize: 220
   textSize: {x: 720, y: 240}
   iconTopOffset: 250
+--- !u!114 &1968267944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1968267937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e212b581e36d449759eeacf441b12892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhishingWarning
+  warningSprite: {fileID: 21300000, guid: d5916e0c0fe1e4097948bb02322f1352, type: 3}
+  blockedSprite: {fileID: 21300000, guid: f55beabc6497c4d1faddd2502118c5b5, type: 3}
+  displayDuration: 1
+  fadeDuration: 0.3
+  bannerSize: {x: 960, y: 240}
+  bannerTopOffset: 210
+  bannerAlpha: 0.9
 --- !u!1 &2028552150
 GameObject:
   m_ObjectHideFlags: 0
