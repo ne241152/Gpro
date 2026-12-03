@@ -85,8 +85,27 @@ public class EnemyAttack : MonoBehaviour
             return;
         }
 
-        // 通常のダメージ処理
-        playerHealth.TakeDamage(damage);
+        // ボスの場合
+        if (GetComponent<BossController>() != null)
+        {
+            // ボスから離れる方向
+            Vector2 direction =
+                (playerHealth.transform.position - transform.position);
+
+            if (direction == Vector2.zero)
+                direction = Vector2.right;
+
+            playerHealth.TakeBossDamage(
+                damage,
+                direction.normalized,
+                1.5f
+            );
+        }
+        else
+        {
+            // 雑魚敵の場合は従来どおり
+            playerHealth.TakeDamage(damage);
+        }
     }
 
 }

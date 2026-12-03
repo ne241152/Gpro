@@ -8,7 +8,12 @@ public class BossActionManager : MonoBehaviour
         Normal,
         LaserOnly,
         AreaOnly,
-        TeleportOnly
+        TeleportOnly,
+        FanOnly,
+        RandomOnly,
+        PhishingOnly,
+        DDoSLineOnly,
+        DDoSGOnly
     }
 
     // ボスが実行できる行動
@@ -16,7 +21,12 @@ public class BossActionManager : MonoBehaviour
     {
         Teleport,
         Laser,
-        Area
+        Area,
+        Fan,
+        Random,
+        Phishing,
+        DDoSLine,
+        DDoSG
     }
 
     [Header("行動モード")]
@@ -29,12 +39,48 @@ public class BossActionManager : MonoBehaviour
     [Header("ボス出現後の待機時間")]
     public float initialDelay = 1f;
 
+    // 攻撃ごとの抽選の重み
+    [System.Serializable]
+    public class AttackWeights
+    {
+        [Min(0)] public int laser = 20;
+        [Min(0)] public int area = 20;
+        [Min(0)] public int fan = 20;
+        [Min(0)] public int phishing = 20;
+        [Min(0)] public int ddosLine = 20;
+        [Min(0)] public int random = 0;
+        [Min(0)] public int ddosG = 0;
+    }
+
+    [Header("第一形態の攻撃確率")]
+    public AttackWeights firstPhaseWeights = new AttackWeights();
+
+    [Header("第二形態の攻撃確率")]
+    public AttackWeights secondPhaseWeights = new AttackWeights
+    {
+        laser = 15,
+        area = 15,
+        fan = 15,
+        phishing = 20,
+        ddosLine = 15,
+        random = 15,
+        ddosG = 5
+    };
+
+    [Header("テレポート後の攻撃回数")]
+    [Min(1)] public int firstPhaseAttackCount = 1;
+    [Min(1)] public int secondPhaseAttackCount = 2;
+
     private BossController bossController;
     private EnemyHealth enemyHealth;
 
     private BossTeleport bossTeleport;
     private BossLaserAttack bossLaserAttack;
     private BossAreaAttack bossAreaAttack;
+    private BossBruteForceAttack bossBruteForceAttack;
+    private BossPhishingAttack bossPhishingAttack;
+    private BossDDoSLineAttack bossDDoSLineAttack;
+    private BossDDoSGAttack bossDDoSGAttack;
 
     private WizardPlayerController playerController;
 
@@ -44,25 +90,19 @@ public class BossActionManager : MonoBehaviour
     private bool wasBusy;
     private bool previousSecondPhase;
 
-    // 第一形態の行動順
-    private readonly BossAction[] firstPhasePattern =
-    {
-        BossAction.Teleport,
-        BossAction.Laser,
-        BossAction.Teleport,
-        BossAction.Area
-    };
+    // 直前に実行した攻撃
+    private BossAction? lastAttack = null;
 
-    // 第二形態の行動順
-    private readonly BossAction[] secondPhasePattern =
+    // ランダム抽選に使用する攻撃一覧
+    private readonly BossAction[] attackCandidates =
     {
-        BossAction.Teleport,
         BossAction.Laser,
         BossAction.Area,
-
-        BossAction.Teleport,
-        BossAction.Area,
-        BossAction.Laser
+        BossAction.Fan,
+        BossAction.Phishing,
+        BossAction.DDoSLine,
+        BossAction.Random,
+        BossAction.DDoSG
     };
 
     void Awake()
@@ -81,6 +121,14 @@ public class BossActionManager : MonoBehaviour
 
         bossAreaAttack =
             GetComponent<BossAreaAttack>();
+
+        bossBruteForceAttack = GetComponent<BossBruteForceAttack>();
+
+        bossPhishingAttack = GetComponent<BossPhishingAttack>();
+
+        bossDDoSLineAttack = GetComponent<BossDDoSLineAttack>();
+
+        bossDDoSGAttack = GetComponent<BossDDoSGAttack>();
 
         timer = initialDelay;
     }
@@ -159,8 +207,17 @@ public class BossActionManager : MonoBehaviour
         if (timer > 0f)
             return;
 
-        BossAction nextAction =
+        BossAction? selectedAction =
             GetNextAction(secondPhase);
+
+        // 選択できる攻撃がない場合
+        if (!selectedAction.HasValue)
+        {
+            timer = 0.5f;
+            return;
+        }
+
+        BossAction nextAction = selectedAction.Value;
 
         // 次の行動を実行
         bool started = StartAction(nextAction);
@@ -169,16 +226,24 @@ public class BossActionManager : MonoBehaviour
         {
             wasBusy = true;
 
-            // 正常に開始できた場合だけ
-            // 次の行動へ進む
             if (actionMode == ActionMode.Normal)
             {
-                BossAction[] pattern = secondPhase
-                    ? secondPhasePattern
-                    : firstPhasePattern;
+                // テレポート以外は直前の攻撃として記録
+                if (nextAction != BossAction.Teleport)
+                {
+                    lastAttack = nextAction;
+                }
 
+                // 形態ごとの攻撃回数
+                int attackCount = secondPhase
+                    ? secondPhaseAttackCount
+                    : firstPhaseAttackCount;
+
+                attackCount = Mathf.Max(1, attackCount);
+
+                // テレポート1回 + 指定した攻撃回数
                 actionIndex =
-                    (actionIndex + 1) % pattern.Length;
+                    (actionIndex + 1) % (attackCount + 1);
             }
 
             Debug.Log(
@@ -208,14 +273,113 @@ public class BossActionManager : MonoBehaviour
         bool areaAttacking =
             bossAreaAttack != null &&
             bossAreaAttack.IsAttacking;
+        
+        bool bruteForceAttacking =
+            bossBruteForceAttack != null &&
+            bossBruteForceAttack.IsAttacking;
+        
+        bool phishingAttacking =
+            bossPhishingAttack != null &&
+            bossPhishingAttack.IsAttacking;
+        
+        bool ddosLineAttacking =
+            bossDDoSLineAttack != null &&
+            bossDDoSLineAttack.IsAttacking;
+
+        bool ddosGAttacking =
+            bossDDoSGAttack != null &&
+            bossDDoSGAttack.IsAttacking;
 
         return teleporting ||
-               laserAttacking ||
-               areaAttacking;
+            laserAttacking ||
+            areaAttacking ||
+            bruteForceAttacking ||
+            phishingAttacking ||
+            ddosLineAttacking ||
+            ddosGAttacking;
+    }
+
+    // 攻撃ごとの抽選の重みを取得
+    int GetAttackWeight(BossAction action, bool secondPhase)
+    {
+        AttackWeights weights = secondPhase
+            ? secondPhaseWeights
+            : firstPhaseWeights;
+
+        // 第一形態では使用しない攻撃
+        if (!secondPhase &&
+            (action == BossAction.Random ||
+            action == BossAction.DDoSG))
+        {
+            return 0;
+        }
+
+        // 直前と同じ攻撃は選択しない
+        if (lastAttack.HasValue &&
+            lastAttack.Value == action)
+        {
+            return 0;
+        }
+
+        switch (action)
+        {
+            case BossAction.Laser:
+                return Mathf.Max(0, weights.laser);
+
+            case BossAction.Area:
+                return Mathf.Max(0, weights.area);
+
+            case BossAction.Fan:
+                return Mathf.Max(0, weights.fan);
+
+            case BossAction.Phishing:
+                return Mathf.Max(0, weights.phishing);
+
+            case BossAction.DDoSLine:
+                return Mathf.Max(0, weights.ddosLine);
+
+            case BossAction.Random:
+                return Mathf.Max(0, weights.random);
+
+            case BossAction.DDoSG:
+                return Mathf.Max(0, weights.ddosG);
+        }
+
+        return 0;
+    }
+
+    // 重みに応じてランダムに攻撃を選択
+    BossAction? SelectRandomAttack(bool secondPhase)
+    {
+        int totalWeight = 0;
+
+        // 抽選対象の重みを合計
+        foreach (BossAction action in attackCandidates)
+        {
+            totalWeight += GetAttackWeight(action, secondPhase);
+        }
+
+        // 選択できる攻撃がない場合
+        if (totalWeight <= 0)
+            return null;
+
+        int randomValue = Random.Range(0, totalWeight);
+
+        foreach (BossAction action in attackCandidates)
+        {
+            int weight = GetAttackWeight(action, secondPhase);
+
+            if (randomValue < weight)
+                return action;
+
+            randomValue -= weight;
+        }
+
+        return null;
     }
 
     // 次の行動を決める
-    BossAction GetNextAction(bool secondPhase)
+    BossAction? GetNextAction(bool secondPhase)
     {
         switch (actionMode)
         {
@@ -228,15 +392,29 @@ public class BossActionManager : MonoBehaviour
             case ActionMode.TeleportOnly:
                 return BossAction.Teleport;
 
+            case ActionMode.FanOnly:
+                return BossAction.Fan;
+
+            case ActionMode.RandomOnly:
+                return BossAction.Random;
+
+            case ActionMode.PhishingOnly:
+                return BossAction.Phishing;
+
+            case ActionMode.DDoSLineOnly:
+                return BossAction.DDoSLine;
+
+            case ActionMode.DDoSGOnly:
+                return BossAction.DDoSG;
+
             default:
 
-                BossAction[] pattern = secondPhase
-                    ? secondPhasePattern
-                    : firstPhasePattern;
+                // 行動の最初はテレポート
+                if (actionIndex == 0)
+                    return BossAction.Teleport;
 
-                return pattern[
-                    actionIndex % pattern.Length
-                ];
+                // それ以外はランダム攻撃
+                return SelectRandomAttack(secondPhase);
         }
     }
 
@@ -246,19 +424,40 @@ public class BossActionManager : MonoBehaviour
         switch (action)
         {
             case BossAction.Teleport:
-
                 return bossTeleport != null &&
                     bossTeleport.TryStartTeleport();
 
             case BossAction.Laser:
-
                 return bossLaserAttack != null &&
                     bossLaserAttack.TryStartAttack();
 
             case BossAction.Area:
-
                 return bossAreaAttack != null &&
                     bossAreaAttack.TryStartAttack();
+            
+            case BossAction.Fan:
+                return bossBruteForceAttack != null &&
+                    bossBruteForceAttack.TryStartAttack(
+                        BossBruteForceAttack.AttackType.Fan
+                    );
+
+            case BossAction.Random:
+                return bossBruteForceAttack != null &&
+                    bossBruteForceAttack.TryStartAttack(
+                        BossBruteForceAttack.AttackType.Random
+                    );
+            
+            case BossAction.Phishing:
+                return bossPhishingAttack != null &&
+                    bossPhishingAttack.TryStartAttack();
+            
+            case BossAction.DDoSLine:
+                return bossDDoSLineAttack != null &&
+                    bossDDoSLineAttack.TryStartAttack();
+                
+            case BossAction.DDoSG:
+                return bossDDoSGAttack != null &&
+                    bossDDoSGAttack.TryStartAttack();
         }
 
         return false;

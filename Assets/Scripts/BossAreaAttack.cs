@@ -15,8 +15,6 @@ public class BossAreaAttack : MonoBehaviour
     public int hpGemOrder = 12;
 
     [Header("共通の攻撃設定")]
-    public float attackInterval = 7f;
-    public float firstAttackDelay = 4f;
     public float areaRadius = 1f;
     public float placementDistance = 3.2f;
     public float bindDuration = 1f;
@@ -49,13 +47,8 @@ public class BossAreaAttack : MonoBehaviour
     private PlayerHealth playerHealth;
     private WizardPlayerController playerController;
 
-    private float timer;
-    private float nextAttackDelay;
-
     private bool isAttacking;
     private bool isBindingPlayer;
-
-    private Coroutine attackRoutine;
 
     private List<Vector3> attackPositions =
         new List<Vector3>();
@@ -75,8 +68,6 @@ public class BossAreaAttack : MonoBehaviour
         bossTeleport = GetComponent<BossTeleport>();
         bossLaserAttack = GetComponent<BossLaserAttack>();
         enemyHealth = GetComponent<EnemyHealth>();
-
-        nextAttackDelay = firstAttackDelay;
     }
 
     void Update()
@@ -158,9 +149,7 @@ public class BossAreaAttack : MonoBehaviour
 
         isAttacking = true;
 
-        attackRoutine = StartCoroutine(
-            AreaAttack()
-        );
+        StartCoroutine(AreaAttack());
 
         return true;
     }
@@ -679,8 +668,6 @@ void HealBoss(int absorbedHp)
             bossController.UnlockFacing();
 
         isAttacking = false;
-        attackRoutine = null;
-        timer = 0f;
     }
 
     public void CancelAttack()

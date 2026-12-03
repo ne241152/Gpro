@@ -49,6 +49,13 @@ public class BossController : MonoBehaviour
     void Awake()
     {
         enemyHealth = GetComponent<EnemyHealth>();
+
+        // 第一形態の最大HPを実際のHPに反映する
+        if (enemyHealth != null)
+        {
+            enemyHealth.SetHP(firstPhaseMaxHp);
+        }
+
         spriteRenderer =
             GetComponentInChildren<SpriteRenderer>();
 
