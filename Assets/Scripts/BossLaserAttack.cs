@@ -41,6 +41,11 @@ public class BossLaserAttack : MonoBehaviour
     [Header("デバッグ設定")]
     public bool showHitbox = true;
 
+    [Header("連携バリアで防いだときの吹き飛ばし")]
+    public float barrierKnockbackDistance = 1.5f;
+    // ボスから離れる方向を、レーザーの線から外れる側へ傾ける角度
+    [Range(0f, 90f)] public float barrierKnockbackSideAngle = 30f;
+
     private BossController bossController;
     private BossTeleport bossTeleport;
     private BossAreaAttack bossAreaAttack;
@@ -277,7 +282,10 @@ public class BossLaserAttack : MonoBehaviour
                                 : playerHealth.currentHp;
 
                             // 現在の形態に応じたダメージを与える
-                            playerHealth.TakeDamage(currentDamage);
+                            playerHealth.TakeBossDamage(
+                                currentDamage,
+                                GetBarrierKnockbackDirection(centers[i], angles[i]),
+                                barrierKnockbackDistance);
 
                             int afterHp = controller != null
                                 ? controller.hp
@@ -492,6 +500,26 @@ public class BossLaserAttack : MonoBehaviour
         Debug.DrawLine(topRight, bottomRight, Color.green);
         Debug.DrawLine(bottomRight, bottomLeft, Color.green);
         Debug.DrawLine(bottomLeft, topLeft, Color.green);
+    }
+
+    // 連携バリアで防いだときの吹き飛ばし方向
+    // ボスから離れる方向（レーザーに沿った方向）を、プレイヤーがいる側へ傾ける
+    Vector2 GetBarrierKnockbackDirection(Vector3 laserCenter, float laserAngle)
+    {
+        Vector2 along = Quaternion.Euler(0f, 0f, laserAngle) * Vector2.right;
+        Vector2 side = new Vector2(-along.y, along.x);
+
+        Vector2 fromCenter =
+            (Vector2)playerHealth.transform.position -
+            (Vector2)laserCenter;
+
+        // プレイヤーが中心線のどちら側にいるか（線上ならランダム）
+        float sideSign = Vector2.Dot(fromCenter, side);
+        if (Mathf.Approximately(sideSign, 0f))
+            sideSign = Random.value < 0.5f ? -1f : 1f;
+
+        float rad = barrierKnockbackSideAngle * Mathf.Deg2Rad;
+        return along * Mathf.Cos(rad) + side * Mathf.Sign(sideSign) * Mathf.Sin(rad);
     }
 
     // 攻撃エフェクトをすべて削除
