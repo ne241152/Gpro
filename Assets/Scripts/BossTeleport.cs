@@ -7,7 +7,6 @@ public class BossTeleport : MonoBehaviour
     public GameObject teleportEffectPrefab;
 
     [Header("移動の設定")]
-    public float teleportInterval = 5f;
     public float teleportDistance = 5f;
     public float minimumMoveDistance = 2f;
 
@@ -28,7 +27,6 @@ public class BossTeleport : MonoBehaviour
     private Transform player;
     private GameObject currentEffect;
 
-    private float timer;
     private float bossAlpha = 1f;
     private float originalAlpha = 1f;
 
@@ -242,7 +240,6 @@ public class BossTeleport : MonoBehaviour
 
         isTeleporting = false;
         teleportRoutine = null;
-        timer = 0f;
     }
 
     // ボスの透明度を変化させる
@@ -316,7 +313,6 @@ public class BossTeleport : MonoBehaviour
         RestoreAppearance();
 
         isTeleporting = false;
-        timer = 0f;
     }
 
     void OnDisable()

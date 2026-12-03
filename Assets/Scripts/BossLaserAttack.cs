@@ -9,8 +9,6 @@ public class BossLaserAttack : MonoBehaviour
 
     [Header("攻撃の設定")]
     public int laserCount = 6;
-    public float attackInterval = 5f;
-    public float firstAttackDelay = 3f;
     public float laserLength = 8f;
     public float laserWidth = 0.7f;
     public float startOffset = 0.7f;
@@ -53,9 +51,6 @@ public class BossLaserAttack : MonoBehaviour
 
     private PlayerHealth playerHealth;
 
-    private float timer;
-    private float nextAttackDelay;
-
     private bool isAttacking;
     private Coroutine attackRoutine;
 
@@ -72,8 +67,6 @@ public class BossLaserAttack : MonoBehaviour
         bossTeleport = GetComponent<BossTeleport>();
         bossAreaAttack = GetComponent<BossAreaAttack>();
         enemyHealth = GetComponent<EnemyHealth>();
-
-        nextAttackDelay = firstAttackDelay;
 
         // 攻撃予告用の白い画像をUnity内で生成
         Texture2D texture = Texture2D.whiteTexture;
@@ -546,7 +539,6 @@ public class BossLaserAttack : MonoBehaviour
 
         isAttacking = false;
         attackRoutine = null;
-        timer = 0f;
     }
 
     public void CancelAttack()
