@@ -11,6 +11,12 @@ public class LinkBarrierController : MonoBehaviour
     public bool IsBroken => isBroken;
     public bool IsProtecting => isActiveAndEnabled && !isBroken;
 
+    [Header("弾幕攻撃の防御設定")]
+    [Min(0f)]
+    public float bulletHitCooldown = 0.5f;
+
+    private float nextBulletHitTime = 0f;
+
     private void Awake()
     {
         barrierPieces = GetComponentsInChildren<BarrierPiece>(true);
@@ -62,6 +68,26 @@ public class LinkBarrierController : MonoBehaviour
         }
 
         if (shouldBreak) BreakAll();
+    }
+
+    // 弾幕攻撃に対するバリア処理
+    public bool AbsorbBossBulletHit()
+    {
+        if (!IsProtecting) return false;
+
+        // クールタイム中は耐久値を減らさない
+        if (Time.time < nextBulletHitTime)
+        {
+            return false;
+        }
+
+        // 次に耐久値を減らせる時間を設定
+        nextBulletHitTime = Time.time + bulletHitCooldown;
+
+        // 既存のボス攻撃に対するバリア処理
+        AbsorbBossHit();
+
+        return true;
     }
 
     public void BreakAll()

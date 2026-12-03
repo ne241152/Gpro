@@ -110,6 +110,11 @@ public class BossDDoSGAttack : MonoBehaviour
             Quaternion.identity
         );
 
+        // 巨大Gにボスの位置を渡す
+        DDoSG attack = currentEffect.GetComponent<DDoSG>();
+
+        attack.SetBossPosition(transform.position);
+
         SpriteRenderer sr =
             currentEffect.GetComponent<SpriteRenderer>();
 

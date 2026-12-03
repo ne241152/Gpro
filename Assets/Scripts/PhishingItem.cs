@@ -46,7 +46,7 @@ public class PhishingItem : MonoBehaviour
 
             if (playerHealth != null)
             {
-                playerHealth.TakeDamage(damage);
+                playerHealth.TakeDamage(damage, ignoreBarrier: true);
             }
 
             Debug.Log("偽アイテムによるフィッシング攻撃！");

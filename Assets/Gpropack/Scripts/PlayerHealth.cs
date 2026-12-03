@@ -91,7 +91,42 @@ public void TakeBossDamage(
     TakeDamage(damage);
 }
 
-public void TakeDamage(int damage)
+// ボスの弾幕攻撃によるダメージ
+public void TakeBossBulletDamage(
+    int damage,
+    Vector2 knockbackDirection,
+    float knockbackDistance,
+    float knockbackDuration = 0.15f)
+{
+    LinkBarrierController barrier =
+        GetComponentInChildren<LinkBarrierController>();
+
+    if (barrier != null && barrier.IsProtecting)
+    {
+        // 耐久値を減らした場合のみ吹き飛ばす
+        if (barrier.AbsorbBossBulletHit())
+        {
+            WizardPlayerController controller =
+                GetComponent<WizardPlayerController>();
+
+            if (controller != null)
+            {
+                controller.ApplyKnockback(
+                    knockbackDirection,
+                    knockbackDistance,
+                    knockbackDuration);
+            }
+        }
+
+        // クールタイム中もHPへのダメージは防ぐ
+        return;
+    }
+
+    // バリアがなければ通常のダメージ処理
+    TakeDamage(damage);
+}
+
+public void TakeDamage(int damage, bool ignoreBarrier = false)
 {
     var controller = GetComponent<WizardPlayerController>();
 
@@ -101,11 +136,11 @@ public void TakeDamage(int damage)
         return;
     }
 
-    //バリアが有効ならプレイヤーへのダメージを防ぐ
+    // バリアが有効ならプレイヤーへのダメージを防ぐ
     LinkBarrierController barrier =
         GetComponentInChildren<LinkBarrierController>();
 
-    if (barrier != null && barrier.IsProtecting)
+    if (!ignoreBarrier && barrier != null && barrier.IsProtecting)
     {
         Debug.Log("連携バリアがダメージを防ぎました");
         return;

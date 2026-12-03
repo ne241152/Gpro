@@ -259,6 +259,8 @@ MonoBehaviour:
   warningOrder: 8
   laserOrder: 9
   showHitbox: 0
+  barrierKnockbackDistance: 1.5
+  barrierKnockbackSideAngle: 30
 --- !u!114 &4770429740885787533
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -283,6 +285,7 @@ MonoBehaviour:
   placementDistance: 5.5
   bindDuration: 1
   damageInterval: 0.5
+  barrierKnockbackDistance: 1.5
   firstPhaseCircleCount: 5
   firstPhaseDamage: 5
   firstPhaseWarningTime: 1.5
@@ -425,6 +428,8 @@ MonoBehaviour:
   secondPhaseLaserWidth: 4
   hitboxWidthRate: 0.5
   showHitbox: 0
+  barrierKnockbackDistance: 1.5
+  barrierKnockbackSideAngle: 30
   warningTime: 1.2
   laserDuration: 0.3
   warningColor: {r: 1, g: 0, b: 0, a: 0.25}

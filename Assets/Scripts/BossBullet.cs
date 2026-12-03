@@ -7,6 +7,10 @@ public class BossBullet : MonoBehaviour
     public int damage = 5;
     public float lifeTime = 5f;
 
+    [Header("バリア防御時の設定")]
+    [Min(0f)]
+    public float barrierKnockbackDistance = 1.5f;
+
     private Vector2 direction;
     private Rigidbody2D rb;
     private bool hasHit = false;
@@ -50,8 +54,12 @@ public class BossBullet : MonoBehaviour
         // 同じ弾による重複ダメージを防ぐ
         hasHit = true;
 
-        // プレイヤーにダメージを与える
-        playerHealth.TakeDamage(damage);
+        // 弾幕専用のダメージ処理
+        playerHealth.TakeBossBulletDamage(
+            damage,
+            direction,
+            barrierKnockbackDistance
+        );
 
         // 命中した弾を消す
         Destroy(gameObject);

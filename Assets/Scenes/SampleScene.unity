@@ -6806,7 +6806,7 @@ MonoBehaviour:
   - {fileID: 1673305358250306745, guid: 255421ea9d1d40238a6da4be26f5d031, type: 3}
   bossPrefab: {fileID: 9189011263165887692, guid: ebb742597625a4b15badc800da2f7207, type: 3}
   bossHpSlider: {fileID: 1090189872}
-  bossStartRemainingTime: 170
+  bossStartRemainingTime: 28
   doubleSpawnPrefab: {fileID: 1673305358250306745, guid: 13d625d4c8534e0da2e7485e532d1d5e, type: 3}
   spawnPhases:
   - startTime: 0

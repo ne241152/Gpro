@@ -9,6 +9,12 @@ public class DDoSG : MonoBehaviour
     public float warningDuration = 2f;
     public float attackDuration = 0.3f;
 
+    [Header("バリア防御時の設定")]
+    [Min(0f)]
+    public float barrierKnockbackDistance = 1.5f;
+
+    private Vector2 bossPosition;
+
     [Header("攻撃画像")]
     public Sprite warningSprite;
     public Sprite attackSprite;
@@ -38,6 +44,12 @@ public class DDoSG : MonoBehaviour
     void Start()
     {
         StartCoroutine(AttackSequence());
+    }
+
+    // 攻撃開始時のボスの位置を取得
+    public void SetBossPosition(Vector2 position)
+    {
+        bossPosition = position;
     }
 
     IEnumerator AttackSequence()
@@ -81,7 +93,19 @@ public class DDoSG : MonoBehaviour
         // 同じ攻撃で複数回ダメージを受けない
         hasHit = true;
 
-        playerHealth.TakeDamage(damage);
+        // ボスから離れる方向を計算
+        Vector2 direction =
+            (Vector2)playerHealth.transform.position - bossPosition;
+
+        if (direction == Vector2.zero)
+            direction = Vector2.right;
+
+        // バリアに対応したダメージ処理
+        playerHealth.TakeBossDamage(
+            damage,
+            direction.normalized,
+            barrierKnockbackDistance
+        );
 
         Debug.Log("DDoS巨大G攻撃が命中しました！");
     }

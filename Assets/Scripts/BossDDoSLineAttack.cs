@@ -22,6 +22,13 @@ public class BossDDoSLineAttack : MonoBehaviour
 
     public bool showHitbox = true;
 
+    [Header("バリア防御時の設定")]
+    [Min(0f)]
+    public float barrierKnockbackDistance = 1.5f;
+
+    [Range(0f, 90f)]
+    public float barrierKnockbackSideAngle = 30f;
+
     [Header("演出時間")]
     public float warningTime = 1.2f;
     public float laserDuration = 0.3f;
@@ -196,7 +203,11 @@ public class BossDDoSLineAttack : MonoBehaviour
                 {
                     hasHitPlayer = true;
 
-                    playerHealth.TakeDamage(damage);
+                    playerHealth.TakeBossDamage(
+                        damage,
+                        GetBarrierKnockbackDirection(center, angle),
+                        barrierKnockbackDistance
+                    );
 
                     Debug.Log(
                         "DDoS直線攻撃が命中！"
@@ -394,6 +405,38 @@ public class BossDDoSLineAttack : MonoBehaviour
         Debug.DrawLine(topRight, bottomRight, Color.green);
         Debug.DrawLine(bottomRight, bottomLeft, Color.green);
         Debug.DrawLine(bottomLeft, topLeft, Color.green);
+    }
+
+    // バリア防御時の吹き飛ばし方向を計算
+    Vector2 GetBarrierKnockbackDirection(
+        Vector3 laserCenter,
+        float laserAngle)
+    {
+        // レーザーの進行方向
+        Vector2 along =
+            Quaternion.Euler(0f, 0f, laserAngle)
+            * Vector2.right;
+
+        // レーザーに対して垂直な方向
+        Vector2 side = new Vector2(-along.y, along.x);
+
+        // レーザーの中心からプレイヤーへの方向
+        Vector2 fromCenter =
+            (Vector2)playerHealth.transform.position
+            - (Vector2)laserCenter;
+
+        // プレイヤーがレーザーのどちら側にいるか判定
+        float sideSign = Vector2.Dot(fromCenter, side);
+
+        // 中心線上にいる場合はランダムに方向を決める
+        if (Mathf.Approximately(sideSign, 0f))
+            sideSign = Random.value < 0.5f ? -1f : 1f;
+
+        float rad =
+            barrierKnockbackSideAngle * Mathf.Deg2Rad;
+
+        return along * Mathf.Cos(rad)
+            + side * Mathf.Sign(sideSign) * Mathf.Sin(rad);
     }
 
     // 攻撃を中断する条件
