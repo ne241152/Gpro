@@ -9,16 +9,20 @@ public class BossLaserAttack : MonoBehaviour
 
     [Header("攻撃の設定")]
     public int laserCount = 6;
-    public float attackInterval = 5f;
-    public float firstAttackDelay = 3f;
     public float laserLength = 8f;
     public float laserWidth = 0.7f;
     public float startOffset = 0.7f;
     public int damage = 15;
 
+     // 当たり判定の幅の倍率
+    [Range(0.1f, 1f)]
+    public float hitboxWidthRate = 0.5f;
+
     [Header("第二形態の攻撃設定")]
     public int secondPhaseDamage = 25;
     public float secondPhaseWarningTime = 1f;
+    public int secondPhaseLaserCount = 8;
+    public float secondPhaseLaserLength = 15f;
 
     [Header("演出時間")]
     public float warningTime = 1.5f;
@@ -32,15 +36,20 @@ public class BossLaserAttack : MonoBehaviour
     public int warningOrder = 8;
     public int laserOrder = 9;
 
+    [Header("デバッグ設定")]
+    public bool showHitbox = true;
+
+    [Header("連携バリアで防いだときの吹き飛ばし")]
+    public float barrierKnockbackDistance = 1.5f;
+    // ボスから離れる方向を、レーザーの線から外れる側へ傾ける角度
+    [Range(0f, 90f)] public float barrierKnockbackSideAngle = 30f;
+
     private BossController bossController;
     private BossTeleport bossTeleport;
     private BossAreaAttack bossAreaAttack;
     private EnemyHealth enemyHealth;
 
     private PlayerHealth playerHealth;
-
-    private float timer;
-    private float nextAttackDelay;
 
     private bool isAttacking;
     private Coroutine attackRoutine;
@@ -58,8 +67,6 @@ public class BossLaserAttack : MonoBehaviour
         bossTeleport = GetComponent<BossTeleport>();
         bossAreaAttack = GetComponent<BossAreaAttack>();
         enemyHealth = GetComponent<EnemyHealth>();
-
-        nextAttackDelay = firstAttackDelay;
 
         // 攻撃予告用の白い画像をUnity内で生成
         Texture2D texture = Texture2D.whiteTexture;
@@ -139,7 +146,18 @@ public class BossLaserAttack : MonoBehaviour
 
     IEnumerator LaserAttack()
     {
-        int count = Mathf.Max(1, laserCount);
+        int count = Mathf.Max(1,
+            bossController.IsSecondPhase
+                ? secondPhaseLaserCount
+                : laserCount
+        );
+
+        float currentLaserLength = bossController.IsSecondPhase
+            ? secondPhaseLaserLength
+            : laserLength;
+
+        float currentLaserWidth = laserWidth;
+
         // 現在の形態に応じた攻撃設定
         int currentDamage = bossController.IsSecondPhase
         ? secondPhaseDamage
@@ -158,7 +176,7 @@ public class BossLaserAttack : MonoBehaviour
         {
             Vector3 size = laserRenderer.sprite.bounds.size;
 
-            laserWidth = laserLength * size.y / size.x;
+            currentLaserWidth = laserLength * size.y / size.x;
         }
 
         // 攻撃開始時のボスの位置を保存
@@ -188,12 +206,17 @@ public class BossLaserAttack : MonoBehaviour
             );
 
             Vector3 center = origin + direction *
-                (startOffset + laserLength / 2f);
+                (startOffset + currentLaserLength / 2f);
 
             centers[i] = center;
             angles[i] = angle;
 
-            CreateWarning(center, angle);
+            CreateWarning(
+                center,
+                angle,
+                currentLaserLength,
+                currentLaserWidth
+            );
         }
 
         yield return new WaitForSeconds(currentWarningTime);
@@ -211,7 +234,12 @@ public class BossLaserAttack : MonoBehaviour
         // ③ 同じ位置にレーザーを表示
         for (int i = 0; i < count; i++)
         {
-            CreateLaser(centers[i], angles[i]);
+            CreateLaser(
+                centers[i],
+                angles[i],
+                currentLaserLength,
+                currentLaserWidth
+            );
         }
 
         // ④ レーザーのダメージ判定
@@ -232,7 +260,10 @@ public class BossLaserAttack : MonoBehaviour
                     for (int i = 0; i < count; i++)
                     {
                         if (CheckPlayerHit(
-                            centers[i], angles[i]))
+                            centers[i],
+                            angles[i],
+                            currentLaserLength,
+                            currentLaserWidth))
                         {
                             hasHitPlayer = true;
 
@@ -244,7 +275,10 @@ public class BossLaserAttack : MonoBehaviour
                                 : playerHealth.currentHp;
 
                             // 現在の形態に応じたダメージを与える
-                            playerHealth.TakeDamage(currentDamage);
+                            playerHealth.TakeBossDamage(
+                                currentDamage,
+                                GetBarrierKnockbackDirection(centers[i], angles[i]),
+                                barrierKnockbackDistance);
 
                             int afterHp = controller != null
                                 ? controller.hp
@@ -272,7 +306,11 @@ public class BossLaserAttack : MonoBehaviour
     }
 
     // 赤い攻撃予告を作成
-    void CreateWarning(Vector3 center, float angle)
+    void CreateWarning(
+        Vector3 center,
+        float angle,
+        float currentLaserLength,
+        float currentLaserWidth)
     {
         GameObject warning =
             new GameObject("LaserWarning");
@@ -302,8 +340,8 @@ public class BossLaserAttack : MonoBehaviour
         }
 
         warning.transform.localScale = new Vector3(
-            laserLength / warningSprite.bounds.size.x,
-            laserWidth / warningSprite.bounds.size.y,
+            currentLaserLength / warningSprite.bounds.size.x,
+            (currentLaserWidth * hitboxWidthRate) / warningSprite.bounds.size.y,
             1f
         );
 
@@ -311,7 +349,11 @@ public class BossLaserAttack : MonoBehaviour
     }
 
     // レーザーの画像を表示
-    void CreateLaser(Vector3 center, float angle)
+    void CreateLaser(
+        Vector3 center,
+        float angle,
+        float currentLaserLength,
+        float currentLaserWidth)
     {
         Quaternion rotation =
             Quaternion.Euler(0f, 0f, angle);
@@ -331,12 +373,10 @@ public class BossLaserAttack : MonoBehaviour
 
             Vector3 size = sr.sprite.bounds.size;
 
-            // 元の画像の縦横比を維持する
-            float scaleFactor = laserLength / size.x;
-
+            // レーザーの長さと太さを個別に設定する
             Vector3 scale = new Vector3(
-                scaleFactor,
-                scaleFactor,
+                currentLaserLength / size.x,
+                currentLaserWidth / size.y,
                 1f
             );
 
@@ -356,10 +396,28 @@ public class BossLaserAttack : MonoBehaviour
     }
 
     // プレイヤーがレーザーの範囲内にいるか確認
-    bool CheckPlayerHit(Vector3 center, float angle)
+    bool CheckPlayerHit(
+        Vector3 center,
+        float angle,
+        float currentLaserLength,
+        float currentLaserWidth)
     {
         if (playerHealth == null)
             return false;
+
+        // 当たり判定の幅を縮小する
+        currentLaserWidth *= hitboxWidthRate;
+        
+        // 当たり判定の可視化
+        if (showHitbox)
+        {
+            DrawHitbox(
+                center,
+                angle,
+                currentLaserLength,
+                currentLaserWidth
+            );
+        }
 
         // Triggerも含めてColliderを検出する
         ContactFilter2D filter = new ContactFilter2D();
@@ -371,7 +429,7 @@ public class BossLaserAttack : MonoBehaviour
 
         Physics2D.OverlapBox(
             center,
-            new Vector2(laserLength, laserWidth),
+            new Vector2(currentLaserLength, currentLaserWidth),
             angle,
             filter,
             hits
@@ -401,12 +459,60 @@ public class BossLaserAttack : MonoBehaviour
             * difference;
 
         bool insideLength =
-            Mathf.Abs(localPosition.x) <= laserLength / 2f;
+            Mathf.Abs(localPosition.x) <= currentLaserLength / 2f;
 
         bool insideWidth =
-            Mathf.Abs(localPosition.y) <= laserWidth / 2f;
+            Mathf.Abs(localPosition.y) <= currentLaserWidth / 2f;
 
         return insideLength && insideWidth;
+    }
+
+    // 当たり判定を緑色の枠で表示
+    void DrawHitbox(
+        Vector3 center,
+        float angle,
+        float length,
+        float width)
+    {
+        Quaternion rotation =
+            Quaternion.Euler(0f, 0f, angle);
+
+        Vector3 topLeft = center + rotation *
+            new Vector3(-length / 2f, width / 2f, 0f);
+
+        Vector3 topRight = center + rotation *
+            new Vector3(length / 2f, width / 2f, 0f);
+
+        Vector3 bottomLeft = center + rotation *
+            new Vector3(-length / 2f, -width / 2f, 0f);
+
+        Vector3 bottomRight = center + rotation *
+            new Vector3(length / 2f, -width / 2f, 0f);
+
+        Debug.DrawLine(topLeft, topRight, Color.green);
+        Debug.DrawLine(topRight, bottomRight, Color.green);
+        Debug.DrawLine(bottomRight, bottomLeft, Color.green);
+        Debug.DrawLine(bottomLeft, topLeft, Color.green);
+    }
+
+    // 連携バリアで防いだときの吹き飛ばし方向
+    // ボスから離れる方向（レーザーに沿った方向）を、プレイヤーがいる側へ傾ける
+    Vector2 GetBarrierKnockbackDirection(Vector3 laserCenter, float laserAngle)
+    {
+        Vector2 along = Quaternion.Euler(0f, 0f, laserAngle) * Vector2.right;
+        Vector2 side = new Vector2(-along.y, along.x);
+
+        Vector2 fromCenter =
+            (Vector2)playerHealth.transform.position -
+            (Vector2)laserCenter;
+
+        // プレイヤーが中心線のどちら側にいるか（線上ならランダム）
+        float sideSign = Vector2.Dot(fromCenter, side);
+        if (Mathf.Approximately(sideSign, 0f))
+            sideSign = Random.value < 0.5f ? -1f : 1f;
+
+        float rad = barrierKnockbackSideAngle * Mathf.Deg2Rad;
+        return along * Mathf.Cos(rad) + side * Mathf.Sign(sideSign) * Mathf.Sin(rad);
     }
 
     // 攻撃エフェクトをすべて削除
@@ -433,7 +539,6 @@ public class BossLaserAttack : MonoBehaviour
 
         isAttacking = false;
         attackRoutine = null;
-        timer = 0f;
     }
 
     public void CancelAttack()

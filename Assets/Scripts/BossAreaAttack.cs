@@ -15,12 +15,13 @@ public class BossAreaAttack : MonoBehaviour
     public int hpGemOrder = 12;
 
     [Header("共通の攻撃設定")]
-    public float attackInterval = 7f;
-    public float firstAttackDelay = 4f;
     public float areaRadius = 1f;
     public float placementDistance = 3.2f;
     public float bindDuration = 1f;
     public float damageInterval = 0.5f;
+
+    [Header("連携バリアで防いだときの吹き飛ばし")]
+    public float barrierKnockbackDistance = 1.5f;
 
     [Header("第一形態")]
     public int firstPhaseCircleCount = 5;
@@ -46,13 +47,8 @@ public class BossAreaAttack : MonoBehaviour
     private PlayerHealth playerHealth;
     private WizardPlayerController playerController;
 
-    private float timer;
-    private float nextAttackDelay;
-
     private bool isAttacking;
     private bool isBindingPlayer;
-
-    private Coroutine attackRoutine;
 
     private List<Vector3> attackPositions =
         new List<Vector3>();
@@ -72,8 +68,6 @@ public class BossAreaAttack : MonoBehaviour
         bossTeleport = GetComponent<BossTeleport>();
         bossLaserAttack = GetComponent<BossLaserAttack>();
         enemyHealth = GetComponent<EnemyHealth>();
-
-        nextAttackDelay = firstAttackDelay;
     }
 
     void Update()
@@ -155,9 +149,7 @@ public class BossAreaAttack : MonoBehaviour
 
         isAttacking = true;
 
-        attackRoutine = StartCoroutine(
-            AreaAttack()
-        );
+        StartCoroutine(AreaAttack());
 
         return true;
     }
@@ -282,6 +274,13 @@ public class BossAreaAttack : MonoBehaviour
                 if (playerInside)
                 {
                     // 初めて攻撃範囲に入った時だけ拘束
+                    // 入った時に連携バリアがあれば、この攻撃の間は拘束しない
+                    if (!hasBoundPlayer &&
+                        playerHealth.IsBarrierProtecting)
+                    {
+                        hasBoundPlayer = true;
+                    }
+
                     if (!hasBoundPlayer)
                     {
                         hasBoundPlayer = true;
@@ -305,7 +304,10 @@ public class BossAreaAttack : MonoBehaviour
 
                         int beforeHp = playerController.hp;
 
-                        playerHealth.TakeDamage(currentDamage);
+                        playerHealth.TakeBossDamage(
+                            currentDamage,
+                            GetBarrierKnockbackDirection(),
+                            barrierKnockbackDistance);
 
                         int afterHp = playerController.hp;
 
@@ -426,6 +428,39 @@ public class BossAreaAttack : MonoBehaviour
         }
 
         return false;
+    }
+
+    // 連携バリアで防いだときの吹き飛ばし方向
+    // プレイヤーが入っている魔法陣のうち、一番近いものの中心から離れる方向
+    Vector2 GetBarrierKnockbackDirection()
+    {
+        Vector2 playerPosition =
+            playerController.transform.position;
+
+        Vector2 nearestCenter = playerPosition;
+        float nearestDistance = float.MaxValue;
+
+        foreach (Vector3 position in attackPositions)
+        {
+            float distance = Vector2.Distance(
+                playerPosition,
+                (Vector2)position
+            );
+
+            if (distance < nearestDistance)
+            {
+                nearestDistance = distance;
+                nearestCenter = position;
+            }
+        }
+
+        Vector2 direction = playerPosition - nearestCenter;
+
+        // ちょうど中心にいる場合はランダムな方向
+        if (direction.sqrMagnitude < 0.0001f)
+            direction = Random.insideUnitCircle.normalized;
+
+        return direction.normalized;
     }
 
 
@@ -633,8 +668,6 @@ void HealBoss(int absorbedHp)
             bossController.UnlockFacing();
 
         isAttacking = false;
-        attackRoutine = null;
-        timer = 0f;
     }
 
     public void CancelAttack()

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
@@ -39,6 +40,7 @@ public class UIManager : MonoBehaviour
     [Header("Result UI")]
     public RectTransform surveyButton;
     public RectTransform exitButton;
+    public RectTransform characterSelectButton;
 
     [System.Serializable]
     public class ResultLayout
@@ -48,6 +50,9 @@ public class UIManager : MonoBehaviour
         public Vector2 surveySize;
         public Vector2 exitPosition;
         public Vector2 exitSize;
+
+        public Vector2 characterSelectPosition;
+        public Vector2 characterSelectSize;
     }
 
     [Header("Result Layout Settings")]
@@ -204,9 +209,6 @@ public class UIManager : MonoBehaviour
                 }
                 switch (cardNo){
                     case 1:
-                        player.IncreaseAttackSpeed(20f);
-                        player.IncreaseDefense(10f);
-                        player.IncreaseMoveSpeed(10f);
                         // バリアを有効化
                         if (linkBarrier != null)
                         {
@@ -297,6 +299,18 @@ public class UIManager : MonoBehaviour
         exitButton.sizeDelta =
             layout.exitSize * scale;
 
+        // キャラクター選択ボタンの位置・サイズ
+        if (characterSelectButton != null)
+        {
+            characterSelectButton.anchoredPosition =
+                layout.characterSelectPosition * scale;
+
+            characterSelectButton.sizeDelta =
+                layout.characterSelectSize * scale;
+
+            characterSelectButton.gameObject.SetActive(true);
+        }
+
         surveyButton.gameObject.SetActive(true);
         exitButton.gameObject.SetActive(true);
     }
@@ -304,6 +318,14 @@ public class UIManager : MonoBehaviour
     public void OpenSurvey()
     {
         Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSforOUgzDrITUtWusPw-tadVGyV5ta7bs2cNZtYD0lzk1360w/viewform?usp=header");
+    }
+
+    // キャラクター選択画面に戻る
+    public void BackToCharacterSelect()
+    {
+        GameplayAudio.StopBattleMusic();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Select Scene");
     }
 
     // 「？」ボタンを押したときに呼ばれる処理
@@ -326,7 +348,7 @@ public class UIManager : MonoBehaviour
                             "解読にはより多くの時間が必要となり、敵は簡単には突破できない。\n" +
                             "しかし扱いづらくなり行動は少し鈍くなる。\n\n" +
                             "<color=#FF0000>効果</color>\n" +
-                            "最大HP・攻撃力 <color=#FFFF00>UP</color>\n" +
+                            "最大HP・防御力 <color=#FFFF00>UP</color>\n" +
                             "攻撃速度 <color=#00BFFF>DOWN</color>";
                         //hintText.text = "【長いパスワード】\n\n文字数が多いほど解読時間は爆発的に伸びます。\n強力ですが、入力が面倒になるため「攻撃速度低下」のデメリットがついています。";
                         break;

@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4988423810772698650}
   - component: {fileID: 9081617839744044758}
-  - component: {fileID: 2121121654593318025}
   - component: {fileID: 2757160304989118800}
   - component: {fileID: 1677410203852043764}
   - component: {fileID: 5943880988535285498}
@@ -19,6 +18,12 @@ GameObject:
   - component: {fileID: 2111744706051173335}
   - component: {fileID: 4770429740885787533}
   - component: {fileID: 2390920538212517251}
+  - component: {fileID: 257206880751472741}
+  - component: {fileID: -5005739059098868885}
+  - component: {fileID: -30369086101352749}
+  - component: {fileID: 1698176153828733102}
+  - component: {fileID: 3821405475948071740}
+  - component: {fileID: 3753618139603849728}
   m_Layer: 0
   m_Name: Boss
   m_TagString: Enemy
@@ -104,42 +109,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!58 &2121121654593318025
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9189011263165887692}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
 --- !u!50 &2757160304989118800
 Rigidbody2D:
   serializedVersion: 5
@@ -179,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0b4e4f300c7e43e5948a5789b40a444, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  hp: 3000
+  hp: 150
   expPrefab: {fileID: 0}
   expDropChance: 0.5
   knockbackDistance: 0.18
@@ -197,9 +166,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd2c16d0345ea4ff2ab17d94f3906658, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
-  firstPhaseMaxHp: 3000
-  secondPhaseMaxHp: 4000
-  hpRecoveryDuration: 2
+  firstPhaseMaxHp: 150
+  secondPhaseMaxHp: 250
+  hpRecoveryDuration: 3
   secondPhaseColor: {r: 0.9716981, g: 0.03208439, b: 0.87697077, a: 1}
   secondPhaseScale: {x: 0.35, y: 0.35, z: 0.35}
   firstPhaseFront: {fileID: 21300000, guid: 11f6ed810e2e4407e9a57c57a0414ea3, type: 3}
@@ -275,17 +244,23 @@ MonoBehaviour:
   laserCount: 6
   attackInterval: 5
   firstAttackDelay: 3
-  laserLength: 12
+  laserLength: 8
   laserWidth: 0.7
   startOffset: 0.7
-  damage: 25
-  secondPhaseDamage: 30
+  damage: 15
+  hitboxWidthRate: 0.5
+  secondPhaseDamage: 20
   secondPhaseWarningTime: 1
+  secondPhaseLaserCount: 8
+  secondPhaseLaserLength: 15
   warningTime: 1.5
   laserDuration: 1
   warningColor: {r: 1, g: 0, b: 0, a: 0.38431373}
   warningOrder: 8
   laserOrder: 9
+  showHitbox: 0
+  barrierKnockbackDistance: 1.5
+  barrierKnockbackSideAngle: 30
 --- !u!114 &4770429740885787533
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -310,6 +285,7 @@ MonoBehaviour:
   placementDistance: 5.5
   bindDuration: 1
   damageInterval: 0.5
+  barrierKnockbackDistance: 1.5
   firstPhaseCircleCount: 5
   firstPhaseDamage: 5
   firstPhaseWarningTime: 1.5
@@ -336,3 +312,156 @@ MonoBehaviour:
   firstPhaseActionDelay: 1
   secondPhaseActionDelay: 0.5
   initialDelay: 1
+  firstPhaseWeights:
+    laser: 20
+    area: 20
+    fan: 20
+    phishing: 20
+    ddosLine: 20
+    random: 0
+    ddosG: 0
+  secondPhaseWeights:
+    laser: 15
+    area: 15
+    fan: 15
+    phishing: 15
+    ddosLine: 15
+    random: 15
+    ddosG: 10
+  firstPhaseAttackCount: 1
+  secondPhaseAttackCount: 2
+--- !u!70 &257206880751472741
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.20577568, y: -1.7917306}
+  m_Size: {x: 6.2158203, y: 9.3329735}
+  m_Direction: 0
+--- !u!114 &-5005739059098868885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7648d012f9db7491abe69ef7f759abe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossBruteForceAttack
+  bulletPrefab: {fileID: 1434521053049399472, guid: 17d1eefa08107478580d82fb5a54b93c, type: 3}
+  bulletCount: 7
+  spreadAngle: 120
+  secondPhaseBulletCount: 11
+  secondPhaseSpreadAngle: 180
+  randomFireInterval: 0.1
+  randomFireDuration: 3
+--- !u!114 &-30369086101352749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a875efb2086eb460b9f74fd95c36dc9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossPhishingAttack
+  fakeItemPrefabs:
+  - {fileID: 1274059503902071151, guid: b5085cf005ef54fa09320521a7ece51d, type: 3}
+  - {fileID: 3122806936598199333, guid: b96e0bebc38724937b2e37dd6f81f7eb, type: 3}
+  - {fileID: 460001942372589980, guid: a630eda285d544cd0ad8cff0bbac19f0, type: 3}
+  itemCount: 7
+  minSpawnDistance: 5
+  maxSpawnDistance: 15
+  secondPhaseItemCount: 10
+  secondPhaseMinSpawnDistance: 7
+  secondPhaseMaxSpawnDistance: 20
+--- !u!114 &1698176153828733102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02c4d6a7c0c6d42bb88ef248588064b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossDDoSLineAttack
+  laserPrefab: {fileID: 3818080536297349597, guid: b5ce0f420e26541d5b96ee1e8d937ddb, type: 3}
+  laserLength: 30
+  laserWidth: 2
+  startOffset: 0
+  damage: 20
+  secondPhaseLaserWidth: 4
+  hitboxWidthRate: 0.5
+  showHitbox: 0
+  barrierKnockbackDistance: 1.5
+  barrierKnockbackSideAngle: 30
+  warningTime: 1.2
+  laserDuration: 0.3
+  warningColor: {r: 1, g: 0, b: 0, a: 0.25}
+  warningOrder: 8
+  laserOrder: 9
+--- !u!114 &3821405475948071740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c11f53a4193a549c281a8b4adda4d49f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossDDoSGAttack
+  ddosGPrefab: {fileID: 7192966217095709053, guid: 3025bd5d5a8724ff7aa26d783e41dfbd, type: 3}
+  attackWidth: 20
+--- !u!114 &3753618139603849728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189011263165887692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de48d365b101f41d49c60ea914bff6f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  enemyType: 1
+  damage: 10
+  attackInterval: 1
+  contactTolerance: 0.08

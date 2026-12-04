@@ -85,14 +85,20 @@ public class BarrierPiece : MonoBehaviour
             Vector2 direction = enemy.transform.position - parentBarrier.transform.position;
             movement.ApplyKnockback(direction, knockbackDistance, knockbackDuration);
         }
+        if (ReduceDurability(1)) parentBarrier.BreakAll();
+    }
+
+    // 耐久値を減らして光らせる。0以下になったら true を返す
+    public bool ReduceDurability(int amount)
+    {
         if (visual != null) visual.color = Color.white;
         flashRemaining = Mathf.Max(0.01f, hitFlashDuration);
         if (hitGlow != null) {
             hitGlow.enabled = true;
             hitGlow.color = new Color(0.7f, 1f, 1f, 0.7f);
         }
-        durability--;
-        if (durability <= 0) parentBarrier.BreakAll();
+        durability -= amount;
+        return durability <= 0;
     }
 
     void OnDestroy()
