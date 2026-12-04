@@ -361,6 +361,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleManager
   howToPlayPanel: {fileID: 1281252786}
+  startClickClip: {fileID: 8300000, guid: 17bbcac5a9904b6196db4ffa7b0e67e8, type: 3}
 --- !u!4 &78808770
 Transform:
   m_ObjectHideFlags: 0

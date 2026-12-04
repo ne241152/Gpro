@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
 
     public bool IsBossBattle { get; private set; } = false;//ボス戦かを判別する
     private bool bossSpawned = false;
+    private AudioClip bossMusic;
 
     [Header("一度に2体生成する敵")]
     public GameObject doubleSpawnPrefab;
@@ -101,6 +102,11 @@ public class GameManager : MonoBehaviour
     void Start() {
         gameTime = timeLimit;
         FindPlayer();
+
+        // ボスの出現に間に合うよう、ゲーム開始時にボス戦 BGM を読み込む。
+        if (bossPrefab != null)
+            bossMusic = Resources.Load<AudioClip>("GameplayMusic/Boss");
+
         if (bossHpSlider != null)
             bossHpSlider.SetActive(false);
         activeEnemies.AddRange(GameObject.FindGameObjectsWithTag("Enemy"));
@@ -324,6 +330,9 @@ public class GameManager : MonoBehaviour
                 player.position + new Vector3(0f, 5f, 0f);
 
             Instantiate(bossPrefab, bossPosition, Quaternion.identity);
+
+            // 経験値の回収が終わり、ボスが実際に登場したタイミングで BGM を切り替える。
+            GameplayAudio.PlayMusic(bossMusic);
         }
         else
         {
