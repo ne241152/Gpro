@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
@@ -39,6 +40,7 @@ public class UIManager : MonoBehaviour
     [Header("Result UI")]
     public RectTransform surveyButton;
     public RectTransform exitButton;
+    public RectTransform characterSelectButton;
 
     [System.Serializable]
     public class ResultLayout
@@ -48,6 +50,9 @@ public class UIManager : MonoBehaviour
         public Vector2 surveySize;
         public Vector2 exitPosition;
         public Vector2 exitSize;
+
+        public Vector2 characterSelectPosition;
+        public Vector2 characterSelectSize;
     }
 
     [Header("Result Layout Settings")]
@@ -294,6 +299,18 @@ public class UIManager : MonoBehaviour
         exitButton.sizeDelta =
             layout.exitSize * scale;
 
+        // キャラクター選択ボタンの位置・サイズ
+        if (characterSelectButton != null)
+        {
+            characterSelectButton.anchoredPosition =
+                layout.characterSelectPosition * scale;
+
+            characterSelectButton.sizeDelta =
+                layout.characterSelectSize * scale;
+
+            characterSelectButton.gameObject.SetActive(true);
+        }
+
         surveyButton.gameObject.SetActive(true);
         exitButton.gameObject.SetActive(true);
     }
@@ -301,6 +318,14 @@ public class UIManager : MonoBehaviour
     public void OpenSurvey()
     {
         Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSforOUgzDrITUtWusPw-tadVGyV5ta7bs2cNZtYD0lzk1360w/viewform?usp=header");
+    }
+
+    // キャラクター選択画面に戻る
+    public void BackToCharacterSelect()
+    {
+        GameplayAudio.StopBattleMusic();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Select Scene");
     }
 
     // 「？」ボタンを押したときに呼ばれる処理
