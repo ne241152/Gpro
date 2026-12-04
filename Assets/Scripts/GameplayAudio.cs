@@ -15,21 +15,29 @@ public static class GameplayAudio
     private static readonly Dictionary<GameplaySound, int> lastPlayedFrame = new();
     private static AudioSource soundSource;
     private static AudioSource musicSource;
+    private static AudioSource transitionSoundSource;
 
     public static void StartBattleMusic()
     {
+        PlayMusic(Resources.Load<AudioClip>("GameplayMusic/Battle"));
+    }
+
+    public static void PlayMusic(AudioClip clip)
+    {
+        if (clip == null) return;
+
         if (musicSource == null)
         {
-            AudioClip clip = Resources.Load<AudioClip>("GameplayMusic/Battle");
-            if (clip == null) return;
-
             musicSource = CreateSource("Battle Music");
-            musicSource.clip = clip;
             musicSource.loop = true;
             musicSource.volume = 0.30f;
         }
 
-        if (!musicSource.isPlaying) musicSource.Play();
+        if (musicSource.clip == clip && musicSource.isPlaying) return;
+
+        // 同じ AudioSource で曲を切り替え、通常戦とボス戦の BGM が重ならないようにする。
+        musicSource.clip = clip;
+        musicSource.Play();
     }
 
     public static void StopBattleMusic()
@@ -40,6 +48,20 @@ public static class GameplayAudio
     public static void PlayOneShot(AudioClip clip)
     {
         if (clip != null) GetSoundSource().PlayOneShot(clip);
+    }
+
+    public static void PlaySceneTransitionSound(AudioClip clip)
+    {
+        if (clip == null) return;
+
+        if (transitionSoundSource == null)
+        {
+            // タイトルからストーリーに移った後も、クリック音の最後まで再生する。
+            transitionSoundSource = CreateSource("Scene Transition Sound");
+            Object.DontDestroyOnLoad(transitionSoundSource.gameObject);
+        }
+
+        transitionSoundSource.PlayOneShot(clip);
     }
 
     public static void Play(GameplaySound sound)
