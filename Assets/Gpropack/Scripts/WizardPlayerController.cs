@@ -9,6 +9,8 @@ public class WizardPlayerController : MonoBehaviour
     [Header("移動・アニメーション設定")]
     public float moveSpeed = 3.3f;
     public bool invertMovement = false;
+    // 経験値が寄ってくる範囲の倍率。キャラクターごとの設定は SampleSceneManager で入れる
+    [System.NonSerialized] public float expAttractionRadiusMultiplier = 1f;
     [Header("スマホ操作")]
     public MobileJoystick mobileJoystick;
     public Sprite front;
@@ -47,6 +49,8 @@ public class WizardPlayerController : MonoBehaviour
 
     public float attackPower = 3f;
     public float gatlingInterval = 0.45f;
+    [Tooltip("レベルアップ1回ごとに、カードとは別に攻撃力をこの割合だけ上げる（%）")]
+    [Min(0f)] public float levelUpAttackBonusPercent = 15f;
     public float damageRate = 1.0f;
     public float invincibleTime = 3f;
     [Min(0f)] public float hitInvincibilityDuration = 0.3f;
@@ -58,6 +62,9 @@ public class WizardPlayerController : MonoBehaviour
     private bool hasBurst = false;
     private bool isInvincible = false;
     public bool hasRevive = false;
+    // 演出用。二段階認証（復活）で生き返った瞬間に1回だけ呼ばれる
+    public event System.Action Revived;
+    public bool IsInvincible => isInvincible;
 
     private GameObject currentDrone;
     private GameObject currentSmsCannon;
@@ -72,12 +79,47 @@ public class WizardPlayerController : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
     private Vector2 moveInput;
+    // ボスのHP吸収攻撃による移動制限
+    private bool bossMovementLocked = false;
+
+    public bool IsBossMovementLocked => bossMovementLocked;
+
+    // 吹き飛ばし（連携バリアでボスの攻撃を防いだときなど）
+    private Vector2 knockbackVelocity;
+    private float knockbackRemaining;
+
+    public void ApplyKnockback(Vector2 direction, float distance, float duration)
+    {
+        if (duration <= 0f || distance <= 0f || direction == Vector2.zero) return;
+        knockbackVelocity = direction.normalized * distance / duration;
+        knockbackRemaining = duration;
+    }
+
+        // ボスの攻撃から移動制限を切り替える
+    public void SetBossMovementLocked(bool locked)
+    {
+        bossMovementLocked = locked;
+
+        if (locked)
+        {
+            moveInput = Vector2.zero;
+
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+            }
+        }
+    }
+
     private float animTimer;
     private int frameIndex;
     private Sprite[] lastWalkDirection;
     private bool facingLeft;
     // 最後に左右どちらへ動いたか（通常攻撃の向きなどに使う）
     public bool IsFacingLeft => facingLeft;
+    // 最後に実際に動いた方向（上下も含む。宇宙人の範囲攻撃の向きなどに使う）
+    private Vector2 lastMoveDirection = Vector2.right;
+    public Vector2 LastMoveDirection => lastMoveDirection;
 
     // ★追加：最初のゲージの大きさを記憶しておく変数
     private Vector3 initialHpFillScale;
@@ -147,24 +189,36 @@ if (hpFillTransform != null)
     {
         if (Time.timeScale == 0) return;
 
-if (mobileJoystick != null && mobileJoystick.IsActive)
-{
-    // スマホ操作
-    moveInput = mobileJoystick.Direction;
-}
-else
-{
-    // 従来のPC操作
-    moveInput.x = Input.GetAxisRaw("Horizontal");
-    moveInput.y = Input.GetAxisRaw("Vertical");
-    moveInput = moveInput.normalized;
-}
+    if (mobileJoystick != null && mobileJoystick.IsActive)
+    {
+        // スマホ操作
+        moveInput = mobileJoystick.Direction;
+    }
+    else
+    {
+        // 従来のPC操作
+        moveInput.x = Input.GetAxisRaw("Horizontal");
+        moveInput.y = Input.GetAxisRaw("Vertical");
+        moveInput = moveInput.normalized;
+    }
 
-// 宇宙人だけ移動方向を完全に反転
-if (invertMovement)
-{
-    moveInput *= -1f;
-}
+    // 宇宙人だけ移動方向を完全に反転
+    if (invertMovement)
+    {
+        moveInput *= -1f;
+    }
+
+    // ボスの攻撃で拘束されている間は移動できない
+    if (bossMovementLocked)
+    {
+        moveInput = Vector2.zero;
+    }
+
+    // 止まっている間は、最後に動いた方向を覚えておく
+    if (moveInput != Vector2.zero)
+    {
+        lastMoveDirection = moveInput;
+    }
 
         UpdateSprite();
 
@@ -192,6 +246,25 @@ if (invertMovement)
     void FixedUpdate()
     {
         if (rb == null) return;
+
+        // 吹き飛ばし中は、入力より吹き飛ばしを優先する
+        if (knockbackRemaining > 0f)
+        {
+            // 最後の1回は残り時間の分だけ動かし、指定の距離ちょうどにする
+            float step = Mathf.Min(Time.fixedDeltaTime, knockbackRemaining);
+            knockbackRemaining -= step;
+            rb.MovePosition(
+                rb.position + knockbackVelocity * step
+            );
+            return;
+        }
+
+        // ボスの攻撃による拘束中は移動を停止
+        if (bossMovementLocked)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
 
         rb.MovePosition(
             rb.position + moveInput * EffectiveMoveSpeed * Time.fixedDeltaTime
@@ -287,8 +360,19 @@ if (invertMovement)
         if (currentExp >= expToNextLevel) {
             currentExp -= expToNextLevel;
             currentLevel++;
-            if (currentLevel == 2) expToNextLevel = 60;
-            else if (currentLevel == 3) expToNextLevel = 60;
+            GameplayAudio.Play(GameplaySound.LevelUp);
+            // どのカードを選んでも、レベルアップで強くなったと感じられるようにする
+            attackPower *= 1f + levelUpAttackBonusPercent / 100f;
+            // 戦闘時間を延ばした分（ボス戦まで 80秒 → 143秒）、必要経験値も約1.8倍にしている
+            // 敵を約1.3倍に増やした分、さらに約1.3倍にしている（72 / 108 / 108 → 94 / 140 / 140）
+            // カードがそろうのが早すぎたため、Lv3以降はさらに約1.5倍にしている（140 → 210）
+            // 序盤が苦しすぎたため、3枚目までの合計は変えずに2枚目を早めている（210 / 210 → 150 / 270）
+            // 敵が経験値を落とす確率を50%にしたので、すべて半分にしている（94 / 150 / 270 / 219 → 47 / 75 / 135 / 110）
+            // 初心者がドローン（2枚目）を取る前にゾンビの段階で負けたため、Lv2→3 だけ減らしている（75 → 55）
+            if (currentLevel == 2) expToNextLevel = 55;
+            // 3枚目が早すぎたため一度 135 → 165 にしたが、初心者には遅すぎたため 140 にしている
+            else if (currentLevel == 3) expToNextLevel = 140;
+            else if (currentLevel == 4) expToNextLevel = 110;
             else expToNextLevel += 5;
             
             if (uiManager != null) {
@@ -312,19 +396,45 @@ if (invertMovement)
 
     public void TakeDamage(int dmg)
     {
-        if (isInvincible || Time.time < hitInvincibilityUntil) return;
+        Debug.Log(
+            "[ダメージ確認]" +
+            " 元のダメージ: " + dmg +
+            " / 現在HP: " + hp +
+            " / 無敵状態: " + isInvincible +
+            " / 被弾無敵の残り時間: " +
+            Mathf.Max(0f, hitInvincibilityUntil - Time.time) +
+            " / DamageRate: " + damageRate +
+            " / RiskMultiplier: " +
+            (riskScanner != null ? riskScanner.DamageMultiplier : 1f) +
+            " / EffectiveDamageRate: " + EffectiveDamageRate
+        );
+
+        if (isInvincible)
+        {
+            Debug.Log("[ダメージ無効] 復活後の無敵状態");
+            return;
+        }
+
+        if (Time.time < hitInvincibilityUntil)
+        {
+            Debug.Log("[ダメージ無効] 被弾後の一時的な無敵状態");
+            return;
+        }
 
         dmg = Mathf.RoundToInt(dmg * EffectiveDamageRate);
         if (dmg <= 0) return;
 
         hitInvincibilityUntil = Time.time + hitInvincibilityDuration;
         hp -= dmg;
+        GameplayAudio.Play(GameplaySound.PlayerHit);
         if (hp <= 0) {
             if (hasRevive){
                 hasRevive = false;
                 hp = maxHp / 2;
                 isInvincible = true;
                 invincibleTimer = 0f;
+                // 復活の演出を呼ぶ（強さには関わらない）
+                Revived?.Invoke();
             }else{
                 hp = 0;
                 if (uiManager != null) {
@@ -371,6 +481,38 @@ if (invertMovement)
     public void DecreaseMoveSpeed(float percent) { moveSpeed *= (100f - percent) / 100f; }
     public void EnableRevive() { hasRevive = true; }
     public void EnablePasskey() { hasPasskey = true; }
+
+    // =========================
+    // パスキーをそろえたときの特別なパワーアップ
+    // パスキー（1回目）・生体認証（2回目）・同期パスキー（分身）の3枚をすべて取ると発動する
+    // =========================
+    [Header("パスキーをそろえたときの特別なパワーアップ")]
+    [Tooltip("攻撃力の上昇（%）")]
+    [Min(0f)] public float passkeySetAttackBonusPercent = 20f;
+    [Tooltip("攻撃速度の上昇（%）")]
+    [Min(0f)] public float passkeySetAttackSpeedBonusPercent = 15f;
+    [System.NonSerialized] public bool hasBiometric;
+    public bool HasPasskeySet { get; private set; }
+    // 演出用。発動した瞬間に1回だけ呼ばれる
+    public event System.Action PasskeySetCompleted;
+
+    public void EnableBiometric() { hasBiometric = true; }
+
+    // カードを選ぶたびに呼ぶ。3枚そろった最初の1回だけ発動する
+    public void TryCompletePasskeySet()
+    {
+        if (HasPasskeySet || !hasPasskey || !hasBiometric || currentCompanion == null) return;
+        HasPasskeySet = true;
+        IncreaseAttackPowerPercent(passkeySetAttackBonusPercent);
+        IncreaseAttackSpeed(passkeySetAttackSpeedBonusPercent);
+        PlayPasskeySetEffect();
+    }
+
+    // パスキーをそろえたときの演出を呼ぶ（演出は PasskeyCompleteEffect.cs）
+    void PlayPasskeySetEffect()
+    {
+        PasskeySetCompleted?.Invoke();
+    }
     public void EnableDelayBomb()
     {
         if (delayBombPrefab == null) {

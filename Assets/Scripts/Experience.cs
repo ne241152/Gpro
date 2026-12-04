@@ -4,6 +4,8 @@ public class Experience : MonoBehaviour
 {
     [Min(0f)] public float attractionRadius = 3f;
     [Min(0f)] public float attractionSpeed = 10f;
+    [Tooltip("ボス戦の前に、残った経験値を一斉に集めるときの速さ")]
+    [Min(0f)] public float forceAttractionSpeed = 30f;
 
     private WizardPlayerController target;
     private bool isAttracting;
@@ -24,7 +26,9 @@ public class Experience : MonoBehaviour
         Vector2 offset = target.transform.position - transform.position;
 
         //通常時は近づいたら経験値が寄ってくるが、回収中は際限なく集める
-        if (forceAttract ||offset.sqrMagnitude <= attractionRadius * attractionRadius)
+        // キャラクターによって寄ってくる範囲が違う（初心者向けの魔法使いは広い）
+        float radius = attractionRadius * target.expAttractionRadiusMultiplier;
+        if (forceAttract ||offset.sqrMagnitude <= radius * radius)
         {
             isAttracting = true;
         }
@@ -32,7 +36,8 @@ public class Experience : MonoBehaviour
         if (!isAttracting) return;
 
         // 移動速度の強化後も追いつける速さにする。
-        float speed = Mathf.Max(attractionSpeed, target.EffectiveMoveSpeed * 1.5f);
+        float baseSpeed = forceAttract ? forceAttractionSpeed : attractionSpeed;
+        float speed = Mathf.Max(baseSpeed, target.EffectiveMoveSpeed * 1.5f);
         Vector3 destination = new Vector3(target.transform.position.x,
             target.transform.position.y, transform.position.z);
         transform.position = Vector3.MoveTowards(transform.position, destination, speed * Time.deltaTime);

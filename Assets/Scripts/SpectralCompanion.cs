@@ -11,8 +11,6 @@ public class SpectralCompanion : MonoBehaviour
     private WizardPlayerController source;
     private SpriteRenderer sourceRenderer;
     private SpriteRenderer visual;
-    private WizardAutoAttack sourceMeteor;
-    private WizardAutoAttack meteor;
     private GameObject drone;
     private GameObject smsCannon;
     private float attackTimer;
@@ -42,11 +40,7 @@ public class SpectralCompanion : MonoBehaviour
         visual.sprite = sourceRenderer.sprite;
         visual.color = new Color(1f, 1f, 1f, opacity);
 
-        sourceMeteor = source.GetComponent<WizardAutoAttack>();
-        if (sourceMeteor != null) {
-            meteor = gameObject.AddComponent<WizardAutoAttack>();
-            SyncMeteor();
-        }
+        // メテオはまねしない（本体のメテオだけで十分強く、画面も見やすくするため）
         SyncWeapons();
     }
 
@@ -56,10 +50,8 @@ public class SpectralCompanion : MonoBehaviour
         // UI pauses already stop game time; do not attack or spawn weapons in menus.
         bool active = source.isActiveAndEnabled;
         if (visual != null) visual.enabled = active;
-        if (meteor != null) meteor.enabled = active && sourceMeteor != null && sourceMeteor.enabled;
         if (!active || Time.timeScale <= 0f) return;
 
-        SyncMeteor();
         SyncWeapons();
         // 本体に付いている通常攻撃のうち、オンのものをまねする（なければ撃たない）
         BasicAttack basicAttack = null;
@@ -85,18 +77,6 @@ public class SpectralCompanion : MonoBehaviour
         visual.sprite = sourceRenderer.sprite;
         visual.flipX = sourceRenderer.flipX;
         visual.flipY = sourceRenderer.flipY;
-    }
-
-    void SyncMeteor()
-    {
-        if (sourceMeteor == null || meteor == null) return;
-        meteor.meteorPrefab = sourceMeteor.meteorPrefab;
-        meteor.attackInterval = sourceMeteor.attackInterval;
-        meteor.detectRadius = sourceMeteor.detectRadius;
-        meteor.visualOpacity = opacity;
-        meteor.damageMultiplier = damageMultiplier;
-        meteor.attackSource = source;
-        meteor.enabled = sourceMeteor.enabled;
     }
 
     void SyncWeapons()

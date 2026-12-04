@@ -79,12 +79,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 10
-  m_Sprite: {fileID: 21300000, guid: dffa747d3683d4c94b6c8bfc37a97f62, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 596ca30ca1b34c2eb3013fcf4574be1d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 12.8, y: 12.8}
+  m_Size: {x: 12.54, y: 12.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -169,3 +169,9 @@ MonoBehaviour:
   fallSpeed: 6
   lifeTime: 2
   damage: 3
+  explosionFrames:
+  - {fileID: 21300000, guid: e034bb7212934d44a641fe940bf96134, type: 3}
+  - {fileID: 21300000, guid: 6f2ed986a60a4138a8d47cf01e49feb9, type: 3}
+  - {fileID: 21300000, guid: a8ea10ba66c04302a52fbb74040e994d, type: 3}
+  - {fileID: 21300000, guid: 7760c262a1d141b3a3a547920d2be4bc, type: 3}
+  explosionFrameDuration: 0.07

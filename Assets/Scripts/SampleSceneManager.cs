@@ -9,6 +9,10 @@ public class SampleSceneManager : MonoBehaviour
     [Header("キャラクター画像（プレハブ）の配列")]
     public GameObject[] playerPrefabs;
 
+    [Header("魔法使い（ID 0）の設定")]
+    [Tooltip("経験値が寄ってくる範囲の倍率。初心者向けなので、経験値を拾いやすくしている")]
+    [Min(0f)] public float wizardExpAttractionRadiusMultiplier = 1.5f;
+
     [Header("最初からヒエラルキーにいる完璧なPlayer")]
     public GameObject defaultPlayer;
 
@@ -53,12 +57,33 @@ public class SampleSceneManager : MonoBehaviour
                 {
                     // ID 2 = 宇宙人だけ逆操作
                     controller.invertMovement = (selectedID == 2);
+                    // ID 0 = 魔法使いだけ経験値を拾いやすい
+                    controller.expAttractionRadiusMultiplier =
+                        selectedID == 0 ? wizardExpAttractionRadiusMultiplier : 1f;
                 }
 
                 if (meteorAttack != null)
                 {
                     // ID 0 = 魔法使いだけ隕石攻撃あり
                     meteorAttack.enabled = (selectedID == 0);
+                }
+
+                HeroFlameColumn flameColumn =
+                    defaultPlayer.GetComponent<HeroFlameColumn>();
+
+                if (flameColumn != null)
+                {
+                    // ID 1 = 勇者だけ炎の列（上下の敵への攻撃）あり
+                    flameColumn.enabled = (selectedID == 1);
+                }
+
+                AlienFanBurst fanBurst =
+                    defaultPlayer.GetComponent<AlienFanBurst>();
+
+                if (fanBurst != null)
+                {
+                    // ID 2 = 宇宙人だけ扇形の範囲攻撃あり
+                    fanBurst.enabled = (selectedID == 2);
                 }
 
                 // 通常攻撃：キャラクターごとに使う攻撃だけをオンにする
@@ -192,6 +217,8 @@ public class SampleSceneManager : MonoBehaviour
 
             if (defaultPlayer != null)
                 defaultPlayer.SetActive(true);
+
+            GameplayAudio.StartBattleMusic();
 
             PlayerPrefs.SetInt("IsGameStart", 0);
             PlayerPrefs.Save();

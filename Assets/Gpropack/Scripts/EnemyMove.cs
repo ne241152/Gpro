@@ -30,14 +30,21 @@ public class EnemyMove : MonoBehaviour
     [Min(0.01f)] public float bossTurnSmoothTime = 0.35f;
 
     [Header("敵同士の押し合い")]
-    public float separationDistance = 3.6f;
+    public float separationDistance = 2.9f;
     public float separationStrength = 4f;
     public float separationCheckInterval = 0.05f;
-    [Min(0f)] public float enemySpacing = 2.6f;
+    [Min(0f)] public float enemySpacing = 2.1f;
+
+    [Header("画面外の敵の追いつき")]
+    [Tooltip("画面の外にいる間の移動速度の倍率（プレイヤーが敵のいない所へ逃げても、すぐ追いつくようにする）")]
+    [Min(1f)] public float offscreenSpeedMultiplier = 1.8f;
+    [Tooltip("画面の端から、この割合だけ外側に出たら画面外とみなす（0.05 = 画面の5%）")]
+    [Min(0f)] public float offscreenMargin = 0.05f;
 
     [Header("遠く離れた敵の整理")]
     [Min(0f)] public float despawnDistance = 27f;
-    [Min(0f)] public float despawnDelay = 5f;
+    [Tooltip("離れすぎた状態がこの秒数続いたら消して、代わりの敵を出す")]
+    [Min(0f)] public float despawnDelay = 2f;
 
     private float distantTimer;
 
@@ -148,6 +155,7 @@ public class EnemyMove : MonoBehaviour
 
         // Allow sideways separation even while touching the player, without speeding up pursuit.
         float effectiveSpeed = moveSpeed * (spawnManager != null ? spawnManager.EnemyMoveSpeedMultiplier : 1f);
+        if (IsOffscreen()) effectiveSpeed *= offscreenSpeedMultiplier;
         Vector2 chase = touchingPlayer ? Vector2.zero : direction * effectiveSpeed * chaseClearance;
         Vector2 velocity = chase + separation * effectiveSpeed * Mathf.Max(0f, separationStrength);
         velocity = Vector2.ClampMagnitude(velocity, Mathf.Max(0f, effectiveSpeed));
@@ -155,6 +163,16 @@ public class EnemyMove : MonoBehaviour
 
         moveTimer = 0f;
 
+    }
+
+    // カメラに映る範囲の外にいるか（ボスは通常の移動処理を通らないので対象外）
+    bool IsOffscreen()
+    {
+        Camera cam = Camera.main;
+        if (cam == null) return false;
+        Vector3 v = cam.WorldToViewportPoint(rb.position);
+        return v.x < -offscreenMargin || v.x > 1f + offscreenMargin
+            || v.y < -offscreenMargin || v.y > 1f + offscreenMargin;
     }
 
     void MoveWithoutPushingPlayer(Vector2 displacement)

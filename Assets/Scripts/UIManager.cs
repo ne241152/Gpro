@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
@@ -36,6 +37,29 @@ public class UIManager : MonoBehaviour
     [Header("UI Elements")]
     public TextMeshProUGUI resultText;
 
+    [Header("Result UI")]
+    public RectTransform surveyButton;
+    public RectTransform exitButton;
+    public RectTransform characterSelectButton;
+
+    [System.Serializable]
+    public class ResultLayout
+    {
+        public Sprite background;
+        public Vector2 surveyPosition;
+        public Vector2 surveySize;
+        public Vector2 exitPosition;
+        public Vector2 exitSize;
+
+        public Vector2 characterSelectPosition;
+        public Vector2 characterSelectSize;
+    }
+
+    [Header("Result Layout Settings")]
+    public ResultLayout result01 = new ResultLayout();
+    public ResultLayout result02 = new ResultLayout();
+    public ResultLayout result03 = new ResultLayout();
+
     [Header("Hint UI")]
     public GameObject hintPanel;       // ネタバレを出すポップアップ画面
     public TextMeshProUGUI hintText;   // ネタバレの文章を入れるテキスト
@@ -68,6 +92,7 @@ public class UIManager : MonoBehaviour
     // タイトル画面を表示
     public void ShowTitle()
     {
+        GameplayAudio.StopBattleMusic();
         titlePanel.SetActive(true);
         gameHUDPanel.SetActive(false);
         levelUpPanel.SetActive(false);
@@ -88,7 +113,8 @@ public class UIManager : MonoBehaviour
         if (player != null) player.gameObject.SetActive(true);
         if (enemySpawner != null) enemySpawner.SetActive(true);
 
-        Time.timeScale = 1; 
+        Time.timeScale = 1;
+        GameplayAudio.StartBattleMusic();
     }
 
     // レベルアップ画面を表示
@@ -168,6 +194,7 @@ public class UIManager : MonoBehaviour
                         player.IncreaseAttackPowerPercent(50f);
                         player.IncreaseAttackSpeed(50f);
                         player.IncreaseMoveSpeed(50f);
+                        player.EnableBiometric();
                         break;
                     case 3:
                         player.CreateDrone();
@@ -182,9 +209,6 @@ public class UIManager : MonoBehaviour
                 }
                 switch (cardNo){
                     case 1:
-                        player.IncreaseAttackSpeed(20f);
-                        player.IncreaseDefense(10f);
-                        player.IncreaseMoveSpeed(10f);
                         // バリアを有効化
                         if (linkBarrier != null)
                         {
@@ -204,8 +228,11 @@ public class UIManager : MonoBehaviour
                 }
                 break;
         }
-        // レベル3到達時のカード選択を終えた時点から強襲までを計測する。
-        if (player.currentLevel >= 3) player.MarkLevel3Acquired();
+        // パスキー・生体認証・同期パスキーの3枚がそろったら、特別なパワーアップを発動する
+        player.TryCompletePasskeySet();
+        // 3回目のレベルアップ（Lv4）のカード選択を終えた時点から、無双モード → 強襲までを計測する。
+        // （関数名は以前の仕様「レベル3」のまま）
+        if (player.currentLevel >= 4) player.MarkLevel3Acquired();
         player.BattlePhase++;
         player.UpdateExpBar();
         levelUpPanel.SetActive(false);
@@ -215,20 +242,90 @@ public class UIManager : MonoBehaviour
     // クリアまたは失敗画面を表示
     public void ShowResult(bool isClear)
     {
+        GameplayAudio.StopBattleMusic();
         resultPanel.SetActive(true);
         gameHUDPanel.SetActive(false);
         Time.timeScale = 0;
 
-        if (isClear) {
-            resultText.text = "Congratulation\nアカウントを保護しました"; 
-        } else {
-            resultText.text = "GAME OVER\nあなたの情報が漏洩しました"; 
+        // リザルト画面を判定
+        ResultLayout layout;
+
+        if (!isClear)
+        {
+            layout = result03;
         }
+        else if (player != null && player.HasPasskeySet)
+        {
+            layout = result01;
+        }
+        else
+        {
+            layout = result02;
+        }
+
+        // 背景画像を切り替える
+        Image resultImage = resultPanel.GetComponent<Image>();
+        resultImage.sprite = layout.background;
+        resultImage.preserveAspect = true;
+
+        // 既存のリザルトテキストを非表示
+        if (resultText != null)
+        {
+            resultText.gameObject.SetActive(false);
+        }
+
+        // 背景の表示サイズに合わせて座標を調整
+        Canvas.ForceUpdateCanvases();
+
+        RectTransform panelRect =
+            resultPanel.GetComponent<RectTransform>();
+
+        float scale = Mathf.Min(
+            panelRect.rect.width / 2560f,
+            panelRect.rect.height / 1440f
+        );
+
+        // アンケートボタンの位置・サイズ
+        surveyButton.anchoredPosition =
+            layout.surveyPosition * scale;
+
+        surveyButton.sizeDelta =
+            layout.surveySize * scale;
+
+        // タイトルへ戻るボタンの位置・サイズ
+        exitButton.anchoredPosition =
+            layout.exitPosition * scale;
+
+        exitButton.sizeDelta =
+            layout.exitSize * scale;
+
+        // キャラクター選択ボタンの位置・サイズ
+        if (characterSelectButton != null)
+        {
+            characterSelectButton.anchoredPosition =
+                layout.characterSelectPosition * scale;
+
+            characterSelectButton.sizeDelta =
+                layout.characterSelectSize * scale;
+
+            characterSelectButton.gameObject.SetActive(true);
+        }
+
+        surveyButton.gameObject.SetActive(true);
+        exitButton.gameObject.SetActive(true);
     }
 
     public void OpenSurvey()
     {
         Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSforOUgzDrITUtWusPw-tadVGyV5ta7bs2cNZtYD0lzk1360w/viewform?usp=header");
+    }
+
+    // キャラクター選択画面に戻る
+    public void BackToCharacterSelect()
+    {
+        GameplayAudio.StopBattleMusic();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Select Scene");
     }
 
     // 「？」ボタンを押したときに呼ばれる処理
@@ -251,7 +348,7 @@ public class UIManager : MonoBehaviour
                             "解読にはより多くの時間が必要となり、敵は簡単には突破できない。\n" +
                             "しかし扱いづらくなり行動は少し鈍くなる。\n\n" +
                             "<color=#FF0000>効果</color>\n" +
-                            "最大HP・攻撃力 <color=#FFFF00>UP</color>\n" +
+                            "最大HP・防御力 <color=#FFFF00>UP</color>\n" +
                             "攻撃速度 <color=#00BFFF>DOWN</color>";
                         //hintText.text = "【長いパスワード】\n\n文字数が多いほど解読時間は爆発的に伸びます。\n強力ですが、入力が面倒になるため「攻撃速度低下」のデメリットがついています。";
                         break;

@@ -39,19 +39,43 @@ public class GameManager : MonoBehaviour
 
     [Header("レベル3取得後の強襲フェーズ")]
     [Min(0f)] public float assaultDelay = 20f;
+    [Tooltip("タイマーの残りがこの秒数になったら、3回目のカードや無双モードに関係なく強襲に入る（動かない締め切り）")]
+    [Min(0f)] public float forcedAssaultRemainingTime = 60f;
     public EnemySpawnPhase assaultPhase;
-    public bool IsAssaultActive => playerController != null && playerController.Level3AcquiredTime >= 0f
-        && Time.time - playerController.Level3AcquiredTime >= assaultDelay
-        && assaultPhase != null && assaultPhase.prefabs != null && assaultPhase.prefabs.Length > 0;
+    // 強襲に入る条件：タイマーの残りが forcedAssaultRemainingTime 以下になった（無双モード中でも入る）、
+    // または3回目のカード選択から assaultDelay 秒たって無双モードが終わった
+    public bool IsAssaultActive => HasAssaultPhase && (IsForcedAssaultTime
+        || (!IsOneHitKillActive && playerController != null && playerController.Level3AcquiredTime >= 0f
+            && Time.time - playerController.Level3AcquiredTime >= assaultDelay));
+    bool HasAssaultPhase => assaultPhase != null && assaultPhase.prefabs != null && assaultPhase.prefabs.Length > 0;
+    bool IsForcedAssaultTime => !IsBossBattle && gameTime <= forcedAssaultRemainingTime;
     // レベル3取得から強襲開始までの間だけ、既存の敵も含めて一撃で倒せる。
+    // Lv4まで行けたご褒美なので、強制的に強襲に入る時刻を過ぎたら（ボス戦を含む）無双モードにはならない。
     public bool IsOneHitKillActive => playerController != null && playerController.Level3AcquiredTime >= 0f
-        && Time.time - playerController.Level3AcquiredTime < assaultDelay;
-    public float EnemyMoveSpeedMultiplier => IsAssaultActive ? 1.2f : 1f;
+        && Time.time - playerController.Level3AcquiredTime < assaultDelay
+        && gameTime > forcedAssaultRemainingTime;
+    [Tooltip("強襲中の敵の移動速度の倍率。強くなりきれなかったプレイヤーを倒すための仕組み")]
+    [Min(1f)] public float assaultSpeedMultiplier = 1.35f;
+    public float EnemyMoveSpeedMultiplier => IsAssaultActive ? assaultSpeedMultiplier : 1f;
+
+    [Header("段階ごとの敵の体力倍率（今は数で難しくしているので、すべて1倍）")]
+    [Tooltip("spawnPhases の順（段階1、2、3…）。足りない分は最後の値を使う。ボスには効かない")]
+    public float[] phaseHpMultipliers = { 1f, 1f, 1f };
+    [Tooltip("強襲中に出る敵の体力倍率")]
+    [Min(0.1f)] public float assaultHpMultiplier = 1f;
 
     public TextMeshProUGUI timerText;
     public UIManager uiManager; 
 
     public float timeLimit = 120f; // 制限時間（秒）
+    [Header("進む方向に敵を出す（一方向に走り続けて逃げ切れないようにする）")]
+    [Tooltip("プレイヤーが動いているとき、進む方向の前方に敵を出す確率")]
+    [Range(0f, 1f)] public float aheadSpawnChance = 0.7f;
+    [Tooltip("前方に出すときの、進む方向からの角度のばらつき（片側）")]
+    [Min(0f)] public float aheadSpawnAngle = 60f;
+    [Tooltip("この速さ以上で動いているときだけ、前方に出す")]
+    [Min(0f)] public float aheadSpawnMinSpeed = 1f;
+
     [Header("同時に出現できる敵数")]
     [Min(0)] public int maxActiveEnemies = 180;
 
@@ -59,7 +83,20 @@ public class GameManager : MonoBehaviour
     private Transform player;
     private WizardPlayerController playerController;
     private float spawnTimer = 0f;
-    private float gameTime; 
+    [Header("敵の補充の間隔（秒）")]
+    [Min(0.01f)] public float normalSpawnInterval = 0.2f;
+    [Min(0.01f)] public float assaultSpawnInterval = 0.1f;
+    [Header("無双モード中の敵の出方（敵の割合はその時の段階のまま）")]
+    [Tooltip("無双モード中の補充の間隔（秒）。一撃で倒せて画面がすぐ空くので、短くしている")]
+    [Min(0.01f)] public float oneHitKillSpawnInterval = 0.07f;
+    [Tooltip("無双モード中に同時に出現できる敵数。0以下なら段階の上限を使う")]
+    [Min(0)] public int oneHitKillMaxActiveEnemies = 260;
+    // プレイヤーの移動の向きと速さ（位置の変化から求め、急な変化はならす）
+    private Vector2 playerVelocity;
+    private Vector2 lastPlayerPosition;
+    private bool hasLastPlayerPosition;
+    // Start で制限時間を入れるまでは、強襲の判定に引っかからないよう大きな値にしておく
+    private float gameTime = float.MaxValue;
 
     void Start() {
         gameTime = timeLimit;
@@ -77,6 +114,8 @@ public class GameManager : MonoBehaviour
             FindPlayer();
             return; 
         }
+
+        TrackPlayerMovement();
 
         //ラスボス戦が始まったら通常のタイマー・スポーン処理を停止
         if (IsBossBattle)
@@ -104,9 +143,10 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        // 強襲フェーズだけ通常の2倍の頻度で補充する。
+        // 強襲フェーズは通常の2倍、無双モードはさらに速く補充する。
         EnemySpawnPhase activePhase = GetActivePhase();
-        float spawnInterval = assaultPhase != null && activePhase == assaultPhase ? 0.125f : 0.25f;
+        float spawnInterval = IsOneHitKillActive ? oneHitKillSpawnInterval
+            : assaultPhase != null && activePhase == assaultPhase ? assaultSpawnInterval : normalSpawnInterval;
         if (gameTime > 0f && spawnTimer >= spawnInterval) {
             SpawnEnemy();
             spawnTimer = 0f;
@@ -124,6 +164,30 @@ public class GameManager : MonoBehaviour
             }
             enabled = false;
         }*/
+    }
+
+    void TrackPlayerMovement()
+    {
+        Vector2 position = player.position;
+        if (hasLastPlayerPosition && Time.deltaTime > 0f)
+        {
+            Vector2 current = (position - lastPlayerPosition) / Time.deltaTime;
+            playerVelocity = Vector2.Lerp(playerVelocity, current, Mathf.Clamp01(Time.deltaTime * 5f));
+        }
+        lastPlayerPosition = position;
+        hasLastPlayerPosition = true;
+    }
+
+    // 敵を出す方向。動いているときは、確率で進む方向の前方に出す
+    Vector2 SpawnDirection()
+    {
+        if (playerVelocity.magnitude >= aheadSpawnMinSpeed && Random.value < aheadSpawnChance)
+        {
+            float baseAngle = Mathf.Atan2(playerVelocity.y, playerVelocity.x) * Mathf.Rad2Deg;
+            float angle = (baseAngle + Random.Range(-aheadSpawnAngle, aheadSpawnAngle)) * Mathf.Deg2Rad;
+            return new Vector2(Mathf.Cos(angle), Mathf.Sin(angle));
+        }
+        return Random.insideUnitCircle.normalized;
     }
 
     void FindPlayer()
@@ -150,8 +214,8 @@ public class GameManager : MonoBehaviour
         // Reuse the tracked list instead of searching the whole scene on every spawn.
         activeEnemies.RemoveAll(enemy => enemy == null);
         EnemySpawnPhase phase = GetActivePhase();
-        int populationLimit = phase != null && phase.maxActiveEnemies > 0
-            ? phase.maxActiveEnemies : maxActiveEnemies;
+        int populationLimit = IsOneHitKillActive && oneHitKillMaxActiveEnemies > 0 ? oneHitKillMaxActiveEnemies
+            : phase != null && phase.maxActiveEnemies > 0 ? phase.maxActiveEnemies : maxActiveEnemies;
         int remainingSlots = Mathf.Max(0, populationLimit - activeEnemies.Count);
         if (remainingSlots == 0) return;
 
@@ -162,9 +226,11 @@ public class GameManager : MonoBehaviour
         spawnCount = Mathf.Min(spawnCount, maxSpawnCount);
         for (int i = 0; i < spawnCount; i++)
         {
-            Vector2 spawnPos = (Vector2)player.position + Random.insideUnitCircle.normalized * 26f;
+            Vector2 spawnPos = (Vector2)player.position + SpawnDirection() * 26f;
             GameObject enemy = Instantiate(prefab, spawnPos, Quaternion.identity);
             activeEnemies.Add(enemy);
+            if (enemy.TryGetComponent<EnemyHealth>(out var health))
+                health.hp *= EnemyHpMultiplier(phase);
             // 見た目と移動で同じPlayerを参照します。
             if (enemy.TryGetComponent<EnemyMove>(out var movement))
             {
@@ -193,10 +259,15 @@ public class GameManager : MonoBehaviour
 
         // フィールドに残っている経験値を取得
         Experience[] remainingExps =
-            FindObjectsByType<Experience>(FindObjectsSortMode.None);
+            FindObjectsByType<Experience>();
 
-        // 経験値が残っている間は待機
-        if (remainingExps.Length > 0) return;
+        // 経験値が残っている間は待機。
+        // 準備開始のあとに出た経験値（倒れる途中の敵が落としたものなど）も集まるよう、毎回引き寄せ直す
+        if (remainingExps.Length > 0)
+        {
+            foreach (Experience exp in remainingExps) exp.StartForceAttract();
+            return;
+        }
 
         // すべて回収できたらボスを生成
         SpawnBoss();
@@ -221,7 +292,7 @@ public class GameManager : MonoBehaviour
 
         // フィールド上のすべての経験値を引き寄せる
         Experience[] exps =
-            FindObjectsByType<Experience>(FindObjectsSortMode.None);
+            FindObjectsByType<Experience>();
 
         foreach (Experience exp in exps)
         {
@@ -279,6 +350,17 @@ public class GameManager : MonoBehaviour
                 activePhase = phase;
         }
         return activePhase != null ? activePhase.prefabs : null;
+    }
+
+    // 今の段階で出す敵の体力倍率
+    float EnemyHpMultiplier(EnemySpawnPhase phase)
+    {
+        if (phase == null) return 1f;
+        if (phase == assaultPhase) return assaultHpMultiplier;
+        if (spawnPhases == null || phaseHpMultipliers == null || phaseHpMultipliers.Length == 0) return 1f;
+        int index = System.Array.IndexOf(spawnPhases, phase);
+        if (index < 0) return 1f;
+        return Mathf.Max(0.1f, phaseHpMultipliers[Mathf.Min(index, phaseHpMultipliers.Length - 1)]);
     }
 
     EnemySpawnPhase GetActivePhase()
