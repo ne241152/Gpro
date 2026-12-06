@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: 2e83985ce73334e95ad75de13cf88059
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6276703747886369168
+    second: fakeHealth_0
+  - first:
+      213: 1022647016072961230
+    second: fakeHealth_1
+  - first:
+      213: 1204979728502703972
+    second: fakeHealth_2
+  - first:
+      213: -2984790278362378587
+    second: fakeHealth_3
+  - first:
+      213: -2182035475069236247
+    second: fakeHealth_4
+  - first:
+      213: 7397483958564012498
+    second: fakeHealth_5
+  - first:
+      213: 423833829890607919
+    second: fakeHealth_6
+  - first:
+      213: -361206242201093178
+    second: fakeHealth_7
+  - first:
+      213: 7020584373071089697
+    second: fakeHealth_8
+  - first:
+      213: -7738648394530516614
+    second: fakeHealth_9
+  - first:
+      213: 3756596597595502356
+    second: fakeHealth_10
+  - first:
+      213: -3783659543190180259
+    second: fakeHealth_11
+  - first:
+      213: -241146127117849111
+    second: fakeHealth_12
+  - first:
+      213: -1332756342379567844
+    second: fakeHealth_13
+  - first:
+      213: 8131185340652650820
+    second: fakeHealth_14
+  - first:
+      213: -7339467354714038386
+    second: fakeHealth_15
+  - first:
+      213: -2522904562867718682
+    second: fakeHealth_16
+  - first:
+      213: -2101544237049696805
+    second: fakeHealth_17
+  - first:
+      213: -7814239368067826898
+    second: fakeHealth_18
+  - first:
+      213: -3596559587299967915
+    second: fakeHealth_19
+  - first:
+      213: -1254118883066838510
+    second: fakeHealth_20
+  - first:
+      213: 4671570523045525505
+    second: fakeHealth_21
+  - first:
+      213: -31072754436267453
+    second: fakeHealth_22
+  - first:
+      213: -2532538374769694527
+    second: fakeHealth_23
+  - first:
+      213: 7656662565685049839
+    second: fakeHealth_24
+  - first:
+      213: -2465265472967776232
+    second: fakeHealth_25
+  - first:
+      213: -3947393980742183256
+    second: fakeHealth_26
+  - first:
+      213: 5659620671520206281
+    second: fakeHealth_27
+  - first:
+      213: -1679677782520547083
+    second: fakeHealth_28
+  - first:
+      213: 8989911668944428842
+    second: fakeHealth_29
+  - first:
+      213: -271652015267746705
+    second: fakeHealth_30
+  - first:
+      213: 3254517785345181834
+    second: fakeHealth_31
+  - first:
+      213: -2315856417421379386
+    second: fakeHealth_32
+  - first:
+      213: -2110872916891382111
+    second: fakeHealth_33
+  - first:
+      213: 1036128421901738210
+    second: fakeHealth_34
+  - first:
+      213: 5663470198071882524
+    second: fakeHealth_35
+  - first:
+      213: 9032823363943422841
+    second: fakeHealth_36
+  - first:
+      213: -916801101453952508
+    second: fakeHealth_37
+  - first:
+      213: 3853973157370107779
+    second: fakeHealth_38
+  - first:
+      213: -5225069732378100243
+    second: fakeHealth_39
+  - first:
+      213: 318960951653430530
+    second: fakeHealth_40
+  - first:
+      213: -4053813773404772248
+    second: fakeHealth_41
+  - first:
+      213: -6261890033546938951
+    second: fakeHealth_42
+  - first:
+      213: -1328737615971215142
+    second: fakeHealth_43
+  - first:
+      213: -1981087931940517705
+    second: fakeHealth_44
+  - first:
+      213: -3245771004091164596
+    second: fakeHealth_45
+  - first:
+      213: -836316726946610172
+    second: fakeHealth_46
+  - first:
+      213: 2624252961300470790
+    second: fakeHealth_47
+  - first:
+      213: 6210240261204052894
+    second: fakeHealth_48
+  - first:
+      213: -1517079296301483094
+    second: fakeHealth_49
+  - first:
+      213: 327408536666585691
+    second: fakeHealth_50
+  - first:
+      213: 1872141509616867711
+    second: fakeHealth_51
+  - first:
+      213: 3425047836166460345
+    second: fakeHealth_52
+  - first:
+      213: -7328990198597490507
+    second: fakeHealth_53
+  - first:
+      213: -1544164315418543958
+    second: fakeHealth_54
+  - first:
+      213: 1369367090461687116
+    second: fakeHealth_55
+  - first:
+      213: 4561632283862580322
+    second: fakeHealth_56
+  - first:
+      213: -8530057284087639671
+    second: fakeHealth_57
+  - first:
+      213: 116660443533274745
+    second: fakeHealth_58
+  - first:
+      213: 9059484800839113120
+    second: fakeHealth_59
+  - first:
+      213: -1086679474083284541
+    second: fakeHealth_60
+  - first:
+      213: -5289669723398382171
+    second: fakeHealth_61
+  - first:
+      213: 690499688892155325
+    second: fakeHealth_62
+  - first:
+      213: 4224447214460838028
+    second: fakeHealth_63
+  - first:
+      213: 199535628623198236
+    second: fakeHealth_64
+  - first:
+      213: 5488429121145305051
+    second: fakeHealth_65
+  - first:
+      213: -1249649742738118266
+    second: fakeHealth_66
+  - first:
+      213: -6641592876153651962
+    second: fakeHealth_67
+  - first:
+      213: 4326802127200051402
+    second: fakeHealth_68
+  - first:
+      213: -2636661159751601193
+    second: fakeHealth_69
+  - first:
+      213: -7262265981584505058
+    second: fakeHealth_70
+  - first:
+      213: -1003969079120249229
+    second: fakeHealth_71
+  - first:
+      213: 8655944046012283417
+    second: fakeHealth_72
+  - first:
+      213: 2003087567776958843
+    second: fakeHealth_73
+  - first:
+      213: 5705329822550802539
+    second: fakeHealth_74
+  - first:
+      213: -1767313751718966156
+    second: fakeHealth_75
+  - first:
+      213: -6435540643750107715
+    second: fakeHealth_76
+  - first:
+      213: -1232486048399422888
+    second: fakeHealth_77
+  - first:
+      213: 4362471693996074117
+    second: fakeHealth_78
+  - first:
+      213: 593153368023994072
+    second: fakeHealth_79
+  - first:
+      213: -1799697906632865700
+    second: fakeHealth_80
+  - first:
+      213: -9041526897328600088
+    second: fakeHealth_81
+  - first:
+      213: -2723212066735344363
+    second: fakeHealth_82
+  - first:
+      213: -3494330234974484459
+    second: fakeHealth_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fakeHealth_0
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1189
+        width: 140
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076beda523ba4e8a0800000000000000
+      internalID: -6276703747886369168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc54abfa0c213e00800000000000000
+      internalID: 1022647016072961230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1159
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46743f6cda2f8b010800000000000000
+      internalID: 1204979728502703972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1173
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aecb215e05e396d0800000000000000
+      internalID: -2984790278362378587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_4
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb823ddb4ad7b1e0800000000000000
+      internalID: -2182035475069236247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1157
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1cbdd777429a660800000000000000
+      internalID: 7397483958564012498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_6
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1173
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b4c6a6f92c1e500800000000000000
+      internalID: 423833829890607919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_7
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1156
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb33f226dcbcfaf0800000000000000
+      internalID: -361206242201093178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_8
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1156
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1209f886a402e6160800000000000000
+      internalID: 7020584373071089697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_9
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1122
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a719c5a494cca9490800000000000000
+      internalID: -7738648394530516614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_10
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1159
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417fe14c3bc122430800000000000000
+      internalID: 3756596597595502356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 963
+        width: 94
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ee12131bdbd7bc0800000000000000
+      internalID: -3783659543190180259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_12
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eded2200e647acf0800000000000000
+      internalID: -241146127117849111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1143
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c152158fa29118de0800000000000000
+      internalID: -1332756342379567844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_14
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1058
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44107788cf5c7d070800000000000000
+      internalID: 8131185340652650820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_15
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1132
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f91b9b359f42a90800000000000000
+      internalID: -7339467354714038386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_16
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 895
+        width: 225
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5be00caa7dcfcd0800000000000000
+      internalID: -2522904562867718682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_17
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1140
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd22ee96a0d5d2e0800000000000000
+      internalID: -2101544237049696805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_18
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1098
+        width: 61
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bb17442be3e8390800000000000000
+      internalID: -7814239368067826898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_19
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1100
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cb5795c14761ec0800000000000000
+      internalID: -3596559587299967915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_20
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1112
+        width: 122
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21201bc3589789ee0800000000000000
+      internalID: -1254118883066838510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_21
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1092
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1087051c3a0c4d040800000000000000
+      internalID: 4671570523045525505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_22
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1094
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34222a59e7b919ff0800000000000000
+      internalID: -31072754436267453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_23
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1086
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8aecf14cd9adcd0800000000000000
+      internalID: -2532538374769694527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_24
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1070
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe930b8690ee14a60800000000000000
+      internalID: 7656662565685049839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_25
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1160
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81868b62d1e99cdd0800000000000000
+      internalID: -2465265472967776232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_26
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1108
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6d855b61a0839c0800000000000000
+      internalID: -3947393980742183256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_27
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1108
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd6b69c3030b8e40800000000000000
+      internalID: 5659620671520206281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_28
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1140
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f83fb3c4f590b8e0800000000000000
+      internalID: -1679677782520547083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_29
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1139
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f5295480592cc70800000000000000
+      internalID: 8989911668944428842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_30
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1120
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c627f6ee5ea3cf0800000000000000
+      internalID: -271652015267746705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_31
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1100
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88c0bebeae5a2d20800000000000000
+      internalID: 3254517785345181834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_32
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1080
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c83ac8bbdc6cdfd0800000000000000
+      internalID: -2315856417421379386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_33
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1068
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae42b6144ca4b2e0800000000000000
+      internalID: -2110872916891382111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_34
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1020
+        width: 134
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0a3216f41116e00800000000000000
+      internalID: 1036128421901738210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_35
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 835
+        width: 250
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13f5188320b89e40800000000000000
+      internalID: 5663470198071882524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_36
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1004
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b52b6ddf80b5d70800000000000000
+      internalID: 9032823363943422841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_37
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 976
+        width: 94
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a7622714ed643f0800000000000000
+      internalID: -916801101453952508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1006
+        height: 989
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3879feada201c7530800000000000000
+      internalID: 3853973157370107779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_39
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 968
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded35f213c2dc77b0800000000000000
+      internalID: -5225069732378100243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_40
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 905
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f58cab4d2d6400800000000000000
+      internalID: 318960951653430530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_41
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 872
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8686f92e9d5fdb7c0800000000000000
+      internalID: -4053813773404772248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_42
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 873
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b530eff03c4919a0800000000000000
+      internalID: -6261890033546938951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_43
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 851
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad81650ad206f8de0800000000000000
+      internalID: -1328737615971215142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_44
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 858
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b84fdba503c184e0800000000000000
+      internalID: -1981087931940517705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_45
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 835
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4812e6f774b4f2d0800000000000000
+      internalID: -3245771004091164596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_46
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 698
+        width: 83
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40441aa2e5ec464f0800000000000000
+      internalID: -836316726946610172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 702
+        width: 23
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cd4171a283b6420800000000000000
+      internalID: 2624252961300470790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_48
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 801
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b85e24d943f2650800000000000000
+      internalID: 6210240261204052894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_49
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 795
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabb9d7fa6042fae0800000000000000
+      internalID: -1517079296301483094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_50
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 729
+        width: 116
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a317454503b8400800000000000000
+      internalID: 327408536666585691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_51
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 801
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f791af1b8ce2bf910800000000000000
+      internalID: 1872141509616867711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_52
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 680
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b31c6d3cd6388f20800000000000000
+      internalID: 3425047836166460345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_53
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 724
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8e64abe323a4a90800000000000000
+      internalID: -7328990198597490507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_54
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 724
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8b4a88cb6029ae0800000000000000
+      internalID: -1544164315418543958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_55
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 708
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d34121d18f00310800000000000000
+      internalID: 1369367090461687116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_56
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 358
+        width: 271
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c3593c46c2e4f30800000000000000
+      internalID: 4561632283862580322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_57
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 650
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981193428162f9980800000000000000
+      internalID: -8530057284087639671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_58
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 578
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee3282e067e9100800000000000000
+      internalID: 116660443533274745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_59
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 510
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9d01a5d61c9bd70800000000000000
+      internalID: 9059484800839113120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_60
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 454
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9be8a96c65be0f0800000000000000
+      internalID: -1086679474083284541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_61
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 473
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad53b599615796b0800000000000000
+      internalID: -5289669723398382171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_62
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 375
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db54fe10fc5259900800000000000000
+      internalID: 690499688892155325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 274
+        width: 7
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80a3560c5040aa30800000000000000
+      internalID: 4224447214460838028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_64
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 319
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18be18d894e4c200800000000000000
+      internalID: 199535628623198236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_65
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 319
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd776cce431da2c40800000000000000
+      internalID: 5488429121145305051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_66
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 248
+        width: 36
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689af6e0e2a58aee0800000000000000
+      internalID: -1249649742738118266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_67
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 304
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db812c77254d3a0800000000000000
+      internalID: -6641592876153651962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_68
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 242
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0e92d3c93eb0c30800000000000000
+      internalID: 4326802127200051402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_69
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 242
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3bfe315a2b86bd0800000000000000
+      internalID: -2636661159751601193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_70
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 232
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17804f119f373b90800000000000000
+      internalID: -7262265981584505058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_71
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 260
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ebf89117f2112f0800000000000000
+      internalID: -1003969079120249229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_72
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 230
+        width: 14
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a383aaf37102870800000000000000
+      internalID: 8655944046012283417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_73
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 208
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79c853b7856ccb10800000000000000
+      internalID: 2003087567776958843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_74
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 71
+        width: 164
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b604597de376d2f40800000000000000
+      internalID: 5705329822550802539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_75
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 110
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cc026a18d3977e0800000000000000
+      internalID: -1767313751718966156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_76
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 93
+        width: 65
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5afa7a1ed50b6a0800000000000000
+      internalID: -6435540643750107715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_77
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 63
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a078e087455eee0800000000000000
+      internalID: -1232486048399422888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_78
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 69
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584255f64ec9a8c30800000000000000
+      internalID: 4362471693996074117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_79
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 81
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de856678dd4b3800800000000000000
+      internalID: 593153368023994072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_80
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 31
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5842240a403607e0800000000000000
+      internalID: -1799697906632865700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_81
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 44
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebc691e03b068280800000000000000
+      internalID: -9041526897328600088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_82
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515be22bd05353ad0800000000000000
+      internalID: -2723212066735344363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeHealth_83
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 15
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51840704a25a18fc0800000000000000
+      internalID: -3494330234974484459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fakeHealth_0: -6276703747886369168
+      fakeHealth_1: 1022647016072961230
+      fakeHealth_10: 3756596597595502356
+      fakeHealth_11: -3783659543190180259
+      fakeHealth_12: -241146127117849111
+      fakeHealth_13: -1332756342379567844
+      fakeHealth_14: 8131185340652650820
+      fakeHealth_15: -7339467354714038386
+      fakeHealth_16: -2522904562867718682
+      fakeHealth_17: -2101544237049696805
+      fakeHealth_18: -7814239368067826898
+      fakeHealth_19: -3596559587299967915
+      fakeHealth_2: 1204979728502703972
+      fakeHealth_20: -1254118883066838510
+      fakeHealth_21: 4671570523045525505
+      fakeHealth_22: -31072754436267453
+      fakeHealth_23: -2532538374769694527
+      fakeHealth_24: 7656662565685049839
+      fakeHealth_25: -2465265472967776232
+      fakeHealth_26: -3947393980742183256
+      fakeHealth_27: 5659620671520206281
+      fakeHealth_28: -1679677782520547083
+      fakeHealth_29: 8989911668944428842
+      fakeHealth_3: -2984790278362378587
+      fakeHealth_30: -271652015267746705
+      fakeHealth_31: 3254517785345181834
+      fakeHealth_32: -2315856417421379386
+      fakeHealth_33: -2110872916891382111
+      fakeHealth_34: 1036128421901738210
+      fakeHealth_35: 5663470198071882524
+      fakeHealth_36: 9032823363943422841
+      fakeHealth_37: -916801101453952508
+      fakeHealth_38: 3853973157370107779
+      fakeHealth_39: -5225069732378100243
+      fakeHealth_4: -2182035475069236247
+      fakeHealth_40: 318960951653430530
+      fakeHealth_41: -4053813773404772248
+      fakeHealth_42: -6261890033546938951
+      fakeHealth_43: -1328737615971215142
+      fakeHealth_44: -1981087931940517705
+      fakeHealth_45: -3245771004091164596
+      fakeHealth_46: -836316726946610172
+      fakeHealth_47: 2624252961300470790
+      fakeHealth_48: 6210240261204052894
+      fakeHealth_49: -1517079296301483094
+      fakeHealth_5: 7397483958564012498
+      fakeHealth_50: 327408536666585691
+      fakeHealth_51: 1872141509616867711
+      fakeHealth_52: 3425047836166460345
+      fakeHealth_53: -7328990198597490507
+      fakeHealth_54: -1544164315418543958
+      fakeHealth_55: 1369367090461687116
+      fakeHealth_56: 4561632283862580322
+      fakeHealth_57: -8530057284087639671
+      fakeHealth_58: 116660443533274745
+      fakeHealth_59: 9059484800839113120
+      fakeHealth_6: 423833829890607919
+      fakeHealth_60: -1086679474083284541
+      fakeHealth_61: -5289669723398382171
+      fakeHealth_62: 690499688892155325
+      fakeHealth_63: 4224447214460838028
+      fakeHealth_64: 199535628623198236
+      fakeHealth_65: 5488429121145305051
+      fakeHealth_66: -1249649742738118266
+      fakeHealth_67: -6641592876153651962
+      fakeHealth_68: 4326802127200051402
+      fakeHealth_69: -2636661159751601193
+      fakeHealth_7: -361206242201093178
+      fakeHealth_70: -7262265981584505058
+      fakeHealth_71: -1003969079120249229
+      fakeHealth_72: 8655944046012283417
+      fakeHealth_73: 2003087567776958843
+      fakeHealth_74: 5705329822550802539
+      fakeHealth_75: -1767313751718966156
+      fakeHealth_76: -6435540643750107715
+      fakeHealth_77: -1232486048399422888
+      fakeHealth_78: 4362471693996074117
+      fakeHealth_79: 593153368023994072
+      fakeHealth_8: 7020584373071089697
+      fakeHealth_80: -1799697906632865700
+      fakeHealth_81: -9041526897328600088
+      fakeHealth_82: -2723212066735344363
+      fakeHealth_83: -3494330234974484459
+      fakeHealth_9: -7738648394530516614
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
