@@ -154,6 +154,7 @@ MonoBehaviour:
   knockbackDistance: 0.18
   knockbackDuration: 0.08
   flashDuration: 0.1
+  wizardBossDamageMultiplier: 0.3
 --- !u!114 &5943880988535285498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -220,7 +221,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossTeleport
   teleportEffectPrefab: {fileID: 4231553561832933744, guid: f7c9942b8f06d42b6a400ca5a45def5b, type: 3}
-  teleportInterval: 1
   teleportDistance: 5
   minimumMoveDistance: 2
   warningTime: 0.5
@@ -242,8 +242,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossLaserAttack
   laserPrefab: {fileID: 3818080536297349597, guid: b5ce0f420e26541d5b96ee1e8d937ddb, type: 3}
   laserCount: 6
-  attackInterval: 5
-  firstAttackDelay: 3
   laserLength: 8
   laserWidth: 0.7
   startOffset: 0.7
@@ -279,8 +277,6 @@ MonoBehaviour:
   hpGemTravelTime: 0.4
   hpAbsorbRate: 1
   hpGemOrder: 12
-  attackInterval: 7
-  firstAttackDelay: 4
   areaRadius: 1.8
   placementDistance: 5.5
   bindDuration: 1
@@ -448,7 +444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossDDoSGAttack
   ddosGPrefab: {fileID: 7192966217095709053, guid: 3025bd5d5a8724ff7aa26d783e41dfbd, type: 3}
-  attackWidth: 20
+  attackWidth: 25
 --- !u!114 &3753618139603849728
 MonoBehaviour:
   m_ObjectHideFlags: 0

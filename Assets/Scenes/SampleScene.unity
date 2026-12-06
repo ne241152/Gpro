@@ -5481,24 +5481,31 @@ MonoBehaviour:
   resultText: {fileID: 1868938915}
   surveyButton: {fileID: 8000000001}
   exitButton: {fileID: 901116027}
+  characterSelectButton: {fileID: 0}
   result01:
     background: {fileID: 21300000, guid: 1aa074d8e1bbc49c89846aa4ccd7f26a, type: 3}
     surveyPosition: {x: 909, y: -371}
     surveySize: {x: 290, y: 290}
     exitPosition: {x: 910, y: -571}
     exitSize: {x: 500, y: 100}
+    characterSelectPosition: {x: 0, y: 0}
+    characterSelectSize: {x: 0, y: 0}
   result02:
     background: {fileID: 21300000, guid: f094ea17d3e8940faa33d338a9fd06ff, type: 3}
     surveyPosition: {x: 936, y: -287}
     surveySize: {x: 370, y: 370}
     exitPosition: {x: 942, y: -543}
     exitSize: {x: 650, y: 120}
+    characterSelectPosition: {x: 0, y: 0}
+    characterSelectSize: {x: 0, y: 0}
   result03:
     background: {fileID: 21300000, guid: 19a014f5f69f5473b8c1f65945dcc854, type: 3}
     surveyPosition: {x: 910, y: -215}
     surveySize: {x: 420, y: 420}
     exitPosition: {x: 909, y: -496}
     exitSize: {x: 600, y: 110}
+    characterSelectPosition: {x: 0, y: 0}
+    characterSelectSize: {x: 0, y: 0}
   hintPanel: {fileID: 1657096686}
   hintText: {fileID: 1374959852}
   HintButton_1: {fileID: 212557240}
@@ -7282,11 +7289,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e212b581e36d449759eeacf441b12892, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhishingWarning
-  warningSprite: {fileID: 21300000, guid: d5916e0c0fe1e4097948bb02322f1352, type: 3}
-  blockedSprite: {fileID: 21300000, guid: f55beabc6497c4d1faddd2502118c5b5, type: 3}
+  warningSprite: {fileID: 21300000, guid: feb854da81c9c421e9bc2b95daa08376, type: 3}
+  blockedSprite: {fileID: 21300000, guid: 7debb68b7ba8047479a362cdeb2f0e7f, type: 3}
   displayDuration: 1
   fadeDuration: 0.3
-  bannerSize: {x: 960, y: 240}
+  bannerSize: {x: 1200, y: 300}
   bannerTopOffset: 210
   bannerAlpha: 0.9
 --- !u!1 &2028552150

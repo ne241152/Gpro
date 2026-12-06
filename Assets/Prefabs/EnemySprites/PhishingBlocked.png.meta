@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: d5916e0c0fe1e4097948bb02322f1352
+guid: 7debb68b7ba8047479a362cdeb2f0e7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7251405100980623433
-    second: PhishingWarning_0
+      213: 3390352401179980028
+    second: PhishingBlocked_0
+  - first:
+      213: -1989932938129632434
+    second: PhishingBlocked_1
+  - first:
+      213: -4838085456115281892
+    second: PhishingBlocked_2
+  - first:
+      213: 8077746874393758768
+    second: PhishingBlocked_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +84,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -100,13 +109,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PhishingWarning_0
+      name: PhishingBlocked_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 17
-        width: 688
-        height: 166
+        x: 43
+        y: 15
+        width: 2091
+        height: 671
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +124,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7b72891fa75dd5b90800000000000000
-      internalID: -7251405100980623433
+      spriteID: cf0b9b7cb83fc0f20800000000000000
+      internalID: 3390352401179980028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhishingBlocked_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 629
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e431fef29865264e0800000000000000
+      internalID: -1989932938129632434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhishingBlocked_2
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 84
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d34339eaabdcb0800000000000000
+      internalID: -4838085456115281892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhishingBlocked_3
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 83
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c03c90cfbe91070800000000000000
+      internalID: 8077746874393758768
       vertices: []
       indices: 
       edges: []
@@ -135,7 +210,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PhishingWarning_0: -7251405100980623433
+      PhishingBlocked_0: 3390352401179980028
+      PhishingBlocked_1: -1989932938129632434
+      PhishingBlocked_2: -4838085456115281892
+      PhishingBlocked_3: 8077746874393758768
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
