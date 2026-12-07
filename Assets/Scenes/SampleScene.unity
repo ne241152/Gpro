@@ -3083,8 +3083,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 910, y: -639}
-  m_SizeDelta: {x: 500, y: 90}
+  m_AnchoredPosition: {x: 910, y: -612}
+  m_SizeDelta: {x: 500, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &901116028
 MonoBehaviour:
@@ -4643,7 +4643,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 909, y: -507}
+  m_AnchoredPosition: {x: 910, y: -460}
   m_SizeDelta: {x: 500, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1272418727
@@ -4692,7 +4692,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1501246635}
         m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
-        m_MethodName: 
+        m_MethodName: BackToCharacterSelect
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5481,24 +5481,31 @@ MonoBehaviour:
   resultText: {fileID: 1868938915}
   surveyButton: {fileID: 8000000001}
   exitButton: {fileID: 901116027}
+  characterSelectButton: {fileID: 0}
   result01:
     background: {fileID: 21300000, guid: 1aa074d8e1bbc49c89846aa4ccd7f26a, type: 3}
-    surveyPosition: {x: 909, y: -371}
-    surveySize: {x: 290, y: 290}
-    exitPosition: {x: 910, y: -571}
-    exitSize: {x: 500, y: 100}
+    surveyPosition: {x: 910, y: -212}
+    surveySize: {x: 280, y: 280}
+    exitPosition: {x: 910, y: -612}
+    exitSize: {x: 500, y: 80}
+    characterSelectPosition: {x: 910, y: -460}
+    characterSelectSize: {x: 500, y: 130}
   result02:
     background: {fileID: 21300000, guid: f094ea17d3e8940faa33d338a9fd06ff, type: 3}
-    surveyPosition: {x: 936, y: -287}
-    surveySize: {x: 370, y: 370}
-    exitPosition: {x: 942, y: -543}
-    exitSize: {x: 650, y: 120}
+    surveyPosition: {x: 910, y: -212}
+    surveySize: {x: 280, y: 280}
+    exitPosition: {x: 910, y: -612}
+    exitSize: {x: 500, y: 80}
+    characterSelectPosition: {x: 910, y: -460}
+    characterSelectSize: {x: 500, y: 130}
   result03:
     background: {fileID: 21300000, guid: 19a014f5f69f5473b8c1f65945dcc854, type: 3}
-    surveyPosition: {x: 910, y: -215}
-    surveySize: {x: 420, y: 420}
-    exitPosition: {x: 909, y: -496}
-    exitSize: {x: 600, y: 110}
+    surveyPosition: {x: 910, y: -212}
+    surveySize: {x: 280, y: 280}
+    exitPosition: {x: 910, y: -612}
+    exitSize: {x: 500, y: 80}
+    characterSelectPosition: {x: 910, y: -460}
+    characterSelectSize: {x: 500, y: 130}
   hintPanel: {fileID: 1657096686}
   hintText: {fileID: 1374959852}
   HintButton_1: {fileID: 212557240}
@@ -7485,8 +7492,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 909, y: -268}
-  m_SizeDelta: {x: 290, y: 290}
+  m_AnchoredPosition: {x: 910, y: -212}
+  m_SizeDelta: {x: 280, y: 280}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &8000000002
 MonoBehaviour:
