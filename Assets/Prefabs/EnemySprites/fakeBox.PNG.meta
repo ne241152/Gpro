@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: fad6ae619245f491da54f3c28e92faae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1039451753601314446
+    second: fakeBox_0
+  - first:
+      213: 1291225590677172126
+    second: fakeBox_1
+  - first:
+      213: 9060138557385518793
+    second: fakeBox_2
+  - first:
+      213: -9181642011220086529
+    second: fakeBox_3
+  - first:
+      213: -2042939409555853033
+    second: fakeBox_4
+  - first:
+      213: -4534785591036763702
+    second: fakeBox_5
+  - first:
+      213: -3914813652353660006
+    second: fakeBox_6
+  - first:
+      213: -4303329579192518246
+    second: fakeBox_7
+  - first:
+      213: -2506463862810557021
+    second: fakeBox_8
+  - first:
+      213: -8739416677216071881
+    second: fakeBox_9
+  - first:
+      213: 6428951663930365639
+    second: fakeBox_10
+  - first:
+      213: -6274490309487821082
+    second: fakeBox_11
+  - first:
+      213: 9120697454738858187
+    second: fakeBox_12
+  - first:
+      213: -5244746089477902590
+    second: fakeBox_13
+  - first:
+      213: 5982613816219835610
+    second: fakeBox_14
+  - first:
+      213: 9035934952944179792
+    second: fakeBox_15
+  - first:
+      213: 8192531095315707592
+    second: fakeBox_16
+  - first:
+      213: -7459609877926897353
+    second: fakeBox_17
+  - first:
+      213: 8737287351521519740
+    second: fakeBox_18
+  - first:
+      213: -4974891872470813749
+    second: fakeBox_19
+  - first:
+      213: 1009323005484827548
+    second: fakeBox_20
+  - first:
+      213: -7875419875740749193
+    second: fakeBox_21
+  - first:
+      213: -7734284234937786145
+    second: fakeBox_22
+  - first:
+      213: -4649055222950811652
+    second: fakeBox_23
+  - first:
+      213: 1060117544830724377
+    second: fakeBox_24
+  - first:
+      213: 4007930550911382725
+    second: fakeBox_25
+  - first:
+      213: 3179385844555585601
+    second: fakeBox_26
+  - first:
+      213: -8608984261736143904
+    second: fakeBox_27
+  - first:
+      213: 7973632158676594987
+    second: fakeBox_28
+  - first:
+      213: 6423071539051474871
+    second: fakeBox_29
+  - first:
+      213: -3309538848853117443
+    second: fakeBox_30
+  - first:
+      213: -1409146446308430298
+    second: fakeBox_31
+  - first:
+      213: -8972644159219139681
+    second: fakeBox_32
+  - first:
+      213: -321321321772059516
+    second: fakeBox_33
+  - first:
+      213: -349999048223557837
+    second: fakeBox_34
+  - first:
+      213: -6860174654927979125
+    second: fakeBox_35
+  - first:
+      213: -202819018058109405
+    second: fakeBox_36
+  - first:
+      213: -5804592350946283405
+    second: fakeBox_37
+  - first:
+      213: -6986103733025504520
+    second: fakeBox_38
+  - first:
+      213: -8136549921860866848
+    second: fakeBox_39
+  - first:
+      213: 4912946922954047838
+    second: fakeBox_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fakeBox_0
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1123
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271df6923202391f0800000000000000
+      internalID: -1039451753601314446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1131
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fe43165da5be110800000000000000
+      internalID: 1291225590677172126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_2
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 991
+        width: 365
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cea8c8e3041cbd70800000000000000
+      internalID: 9060138557385518793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_3
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1087
+        width: 17
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff07c6abc31449080800000000000000
+      internalID: -9181642011220086529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_4
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 876
+        width: 229
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711f6c35e6506a3e0800000000000000
+      internalID: -2042939409555853033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_5
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1129
+        width: 113
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1a1b108843111c0800000000000000
+      internalID: -4534785591036763702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1070
+        width: 9
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b4c9989b9cba9c0800000000000000
+      internalID: -3914813652353660006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_7
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 893
+        width: 198
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a997cc83c808744c0800000000000000
+      internalID: -4303329579192518246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1042
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5c2d68560473dd0800000000000000
+      internalID: -2506463862810557021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_9
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1095
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f4962e5da57b680800000000000000
+      internalID: -8739416677216071881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_10
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1090
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6d9bee979383950800000000000000
+      internalID: 6428951663930365639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_11
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1080
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eef854ae488ce8a0800000000000000
+      internalID: -6274490309487821082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1030
+        width: 93
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e485f20a339e70800000000000000
+      internalID: 9120697454738858187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1006
+        width: 151
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fec8f283be637b0800000000000000
+      internalID: -5244746089477902590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_14
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1081
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc90209193860350800000000000000
+      internalID: 5982613816219835610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_15
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1048
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a16cb17f6166d70800000000000000
+      internalID: 9035934952944179792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_16
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 979
+        width: 61
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c672a310a7b1b170800000000000000
+      internalID: 8192531095315707592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 813
+        width: 67
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7391c27b6542a7890800000000000000
+      internalID: -7459609877926897353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 1247
+        height: 959
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7824f7dd84114970800000000000000
+      internalID: 8737287351521519740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_19
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 900
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc336693332a5fab0800000000000000
+      internalID: -4974891872470813749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_20
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 905
+        width: 45
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c938d850de5d10e00800000000000000
+      internalID: 1009323005484827548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_21
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 696
+        width: 105
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772fb694953e4b290800000000000000
+      internalID: -7875419875740749193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_22
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 864
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd021a0677d4aa490800000000000000
+      internalID: -7734284234937786145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_23
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 850
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7a7de08ec3b7fb0800000000000000
+      internalID: -4649055222950811652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_24
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 785
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9196bcf4a4b46be00800000000000000
+      internalID: 1060117544830724377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 669
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c43283e9970f9730800000000000000
+      internalID: 4007930550911382725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_26
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 463
+        width: 37
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14814ac94927f1c20800000000000000
+      internalID: 3179385844555585601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_27
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 201
+        width: 61
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3e9422d6eb68880800000000000000
+      internalID: -8608984261736143904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_28
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 61
+        width: 189
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21bc83c33808ae60800000000000000
+      internalID: 7973632158676594987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_29
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 40
+        width: 229
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfa51ca885532950800000000000000
+      internalID: 6423071539051474871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_30
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 216
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df531cf93f72212d0800000000000000
+      internalID: -3309538848853117443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_31
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 139
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e2847e5c4b17ce0800000000000000
+      internalID: -1409146446308430298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_32
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 51
+        width: 39
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b72c12da3ca7380800000000000000
+      internalID: -8972644159219139681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_33
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 68
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4847405d5ff6a8bf0800000000000000
+      internalID: -321321321772059516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_34
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 39
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337f8e258bd842bf0800000000000000
+      internalID: -349999048223557837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_35
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 53
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d31e38f73cbc0a0800000000000000
+      internalID: -6860174654927979125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_36
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 31
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ee3fa7d217f2df0800000000000000
+      internalID: -202819018058109405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_37
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 33
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370b5e7c202f17fa0800000000000000
+      internalID: -5804592350946283405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_38
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 27
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f20cf43baf5c0f90800000000000000
+      internalID: -6986103733025504520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_39
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 17
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec204294fa251f80800000000000000
+      internalID: -8136549921860866848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fakeBox_40
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51460f423b4e2440800000000000000
+      internalID: 4912946922954047838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fakeBox_0: -1039451753601314446
+      fakeBox_1: 1291225590677172126
+      fakeBox_10: 6428951663930365639
+      fakeBox_11: -6274490309487821082
+      fakeBox_12: 9120697454738858187
+      fakeBox_13: -5244746089477902590
+      fakeBox_14: 5982613816219835610
+      fakeBox_15: 9035934952944179792
+      fakeBox_16: 8192531095315707592
+      fakeBox_17: -7459609877926897353
+      fakeBox_18: 8737287351521519740
+      fakeBox_19: -4974891872470813749
+      fakeBox_2: 9060138557385518793
+      fakeBox_20: 1009323005484827548
+      fakeBox_21: -7875419875740749193
+      fakeBox_22: -7734284234937786145
+      fakeBox_23: -4649055222950811652
+      fakeBox_24: 1060117544830724377
+      fakeBox_25: 4007930550911382725
+      fakeBox_26: 3179385844555585601
+      fakeBox_27: -8608984261736143904
+      fakeBox_28: 7973632158676594987
+      fakeBox_29: 6423071539051474871
+      fakeBox_3: -9181642011220086529
+      fakeBox_30: -3309538848853117443
+      fakeBox_31: -1409146446308430298
+      fakeBox_32: -8972644159219139681
+      fakeBox_33: -321321321772059516
+      fakeBox_34: -349999048223557837
+      fakeBox_35: -6860174654927979125
+      fakeBox_36: -202819018058109405
+      fakeBox_37: -5804592350946283405
+      fakeBox_38: -6986103733025504520
+      fakeBox_39: -8136549921860866848
+      fakeBox_4: -2042939409555853033
+      fakeBox_40: 4912946922954047838
+      fakeBox_5: -4534785591036763702
+      fakeBox_6: -3914813652353660006
+      fakeBox_7: -4303329579192518246
+      fakeBox_8: -2506463862810557021
+      fakeBox_9: -8739416677216071881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

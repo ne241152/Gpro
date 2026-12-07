@@ -375,7 +375,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7648d012f9db7491abe69ef7f759abe4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBruteForceAttack
-  bulletPrefab: {fileID: 1434521053049399472, guid: 17d1eefa08107478580d82fb5a54b93c, type: 3}
+  bulletPrefab: {fileID: 4023290647223390859, guid: 9bdf03a21f45443d3b8ac59f1a491c5d, type: 3}
   bulletCount: 7
   spreadAngle: 120
   secondPhaseBulletCount: 11
@@ -396,8 +396,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPhishingAttack
   fakeItemPrefabs:
   - {fileID: 1274059503902071151, guid: b5085cf005ef54fa09320521a7ece51d, type: 3}
-  - {fileID: 3122806936598199333, guid: b96e0bebc38724937b2e37dd6f81f7eb, type: 3}
-  - {fileID: 460001942372589980, guid: a630eda285d544cd0ad8cff0bbac19f0, type: 3}
+  - {fileID: 1496566657388803146, guid: a528951908ee24e178e41d21a0795b3a, type: 3}
+  - {fileID: 4457673706848629589, guid: 5d7503caa13bb461abce48b335485b33, type: 3}
   itemCount: 7
   minSpawnDistance: 5
   maxSpawnDistance: 15
