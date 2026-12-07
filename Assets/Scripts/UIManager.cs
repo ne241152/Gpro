@@ -325,6 +325,12 @@ public class UIManager : MonoBehaviour
         exitButton.gameObject.SetActive(true);
     }
 
+    // Webサイトを開く
+    public void OpenWebsite()
+    {
+        Application.OpenURL("https://project.ne.senshu-u.ac.jp/2026/24/");
+    }
+
     public void OpenSurvey()
     {
         Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSforOUgzDrITUtWusPw-tadVGyV5ta7bs2cNZtYD0lzk1360w/viewform?usp=header");
