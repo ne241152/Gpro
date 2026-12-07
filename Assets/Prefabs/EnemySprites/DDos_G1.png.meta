@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 1732cc71fc6444cefabe4c9743db3a7b
+guid: 11a5c312e44894dfb9e85084fbc5d123
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4000764585088517710
-    second: DDOS_G_kari_0
+      213: -7264452455305696197
+    second: DDos_G1_0
   - first:
-      213: -2705927993145634112
-    second: DDOS_G_kari_1
+      213: 1714002325280334150
+    second: DDos_G1_1
   - first:
-      213: 6400373220097304112
-    second: DDOS_G_kari_2
+      213: -1317909512647604225
+    second: DDos_G1_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -81,7 +81,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DDOS_G_kari_0
+      name: DDos_G1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1252
-        height: 1233
+        width: 1051
+        height: 1029
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e460a247132958730800000000000000
-      internalID: 4000764585088517710
+      spriteID: b3c2ac90bfa7f2b90800000000000000
+      internalID: -7264452455305696197
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_1
+      name: DDos_G1_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 858
-        width: 5
-        height: 23
+        x: 1
+        y: 717
+        width: 34
+        height: 25
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0c2d4cca3dc927ad0800000000000000
-      internalID: -2705927993145634112
+      spriteID: 641278e980c59c710800000000000000
+      internalID: 1714002325280334150
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_2
+      name: DDos_G1_2
       rect:
         serializedVersion: 2
-        x: 559
-        y: 0
-        width: 63
-        height: 18
+        x: 3
+        y: 246
+        width: 7
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,8 +165,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 036a2d57881b2d850800000000000000
-      internalID: 6400373220097304112
+      spriteID: ff70884e748d5bde0800000000000000
+      internalID: -1317909512647604225
       vertices: []
       indices: 
       edges: []
@@ -185,9 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DDOS_G_kari_0: 4000764585088517710
-      DDOS_G_kari_1: -2705927993145634112
-      DDOS_G_kari_2: 6400373220097304112
+      DDos_G1_0: -7264452455305696197
+      DDos_G1_1: 1714002325280334150
+      DDos_G1_2: -1317909512647604225
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

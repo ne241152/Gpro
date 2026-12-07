@@ -3,6 +3,10 @@ using UnityEngine;
 public class Bullet : MonoBehaviour
 {
     public float damage = 1f;
+
+    // 魔法使い固有の通常攻撃かどうか
+    [System.NonSerialized]
+    public bool isWizardAttack = false;
     [Tooltip("命中できる敵数。0以下なら無制限")]
     public int maxTargets = 1;
     public Sprite[] animationFrames;
@@ -51,7 +55,7 @@ public class Bullet : MonoBehaviour
             if (maxTargets > 0 && hitEnemies.Count >= maxTargets) return;
             EnemyHealth enemy = col.GetComponentInParent<EnemyHealth>();
             if (enemy == null || !hitEnemies.Add(enemy)) return;
-            enemy.TakeDamage(damage);
+            enemy.TakeDamage(damage, isWizardAttack);
             if (maxTargets > 0 && hitEnemies.Count >= maxTargets) Destroy(gameObject);
         }
     }

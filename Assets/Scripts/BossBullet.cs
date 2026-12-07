@@ -30,6 +30,12 @@ public class BossBullet : MonoBehaviour
     public void SetDirection(Vector2 newDirection)
     {
         direction = newDirection.normalized;
+
+        // 発射方向に合わせて弾を回転させる
+        float angle = Mathf.Atan2(direction.y, direction.x)
+            * Mathf.Rad2Deg;
+
+        rb.rotation = angle;
     }
 
     void FixedUpdate()
