@@ -50,7 +50,7 @@ public static class GameplayAudio
         if (clip != null) GetSoundSource().PlayOneShot(clip);
     }
 
-    public static void PlaySceneTransitionSound(AudioClip clip)
+    public static void PlaySceneTransitionSound(AudioClip clip, float volumeScale = 1f)
     {
         if (clip == null) return;
 
@@ -61,7 +61,7 @@ public static class GameplayAudio
             Object.DontDestroyOnLoad(transitionSoundSource.gameObject);
         }
 
-        transitionSoundSource.PlayOneShot(clip);
+        transitionSoundSource.PlayOneShot(clip, volumeScale);
     }
 
     public static void Play(GameplaySound sound)
