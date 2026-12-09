@@ -191,8 +191,18 @@ public class UIManager : MonoBehaviour
                         player.EnableDelayBomb();
                         break;
                     case 2:
-                        player.IncreaseAttackPowerPercent(50f);
-                        player.IncreaseAttackSpeed(50f);
+                        // 魔法使いのみ攻撃力・攻撃速度の上昇を抑える
+                        if (PlayerPrefs.GetInt("SelectedCharacterID", 0) == 0)
+                        {
+                            player.IncreaseAttackPowerPercent(30f);
+                            player.IncreaseAttackSpeed(30f);
+                        }
+                        else
+                        {
+                            player.IncreaseAttackPowerPercent(50f);
+                            player.IncreaseAttackSpeed(50f);
+                        }
+
                         player.IncreaseMoveSpeed(50f);
                         player.EnableBiometric();
                         break;
@@ -315,6 +325,12 @@ public class UIManager : MonoBehaviour
         exitButton.gameObject.SetActive(true);
     }
 
+    // Webサイトを開く
+    public void OpenWebsite()
+    {
+        Application.OpenURL("https://project.ne.senshu-u.ac.jp/2026/24/");
+    }
+
     public void OpenSurvey()
     {
         Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSforOUgzDrITUtWusPw-tadVGyV5ta7bs2cNZtYD0lzk1360w/viewform?usp=header");
@@ -403,7 +419,9 @@ public class UIManager : MonoBehaviour
                             "記憶や入力の手間を一切省いた\n" +
                             "一瞬の判断が、圧倒的な速度を生む。\n\n" +
                             "<color=#FF0000>効果</color>\n" +
-                            "攻撃力・攻撃速度 <color=#FFFF00>+50%</color>\n" +
+                            "攻撃力・攻撃速度 <color=#FFFF00>+" +
+                            (PlayerPrefs.GetInt("SelectedCharacterID", 0) == 0 ? "30" : "50") +
+                            "%</color>\n" +
                             "生体非対応の敵には<color=#00BFFF>無効</color>";
                         //hintText.text = "【生体認証】\n\n指紋や顔などの身体的な特徴を使って本人確認を行う技術です。\nパスワード入力が不要で素早く認証できますが、端末の対応状況や利用環境によっては認証できない場合もあります。";
                         break;

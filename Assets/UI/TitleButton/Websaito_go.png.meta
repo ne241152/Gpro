@@ -1,0 +1,3757 @@
+fileFormatVersion: 2
+guid: d25a5db2fb7ce4afabcbad6d8b92f154
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5858410425020151786
+    second: Websaito_go_0
+  - first:
+      213: 4225919149030982533
+    second: Websaito_go_1
+  - first:
+      213: -8199686803734154985
+    second: Websaito_go_2
+  - first:
+      213: -4462275883941514868
+    second: Websaito_go_3
+  - first:
+      213: 7176348881901302441
+    second: Websaito_go_4
+  - first:
+      213: -9054683861225375948
+    second: Websaito_go_5
+  - first:
+      213: 934123954970741942
+    second: Websaito_go_6
+  - first:
+      213: -7724689876044660001
+    second: Websaito_go_7
+  - first:
+      213: 5339989505572408424
+    second: Websaito_go_8
+  - first:
+      213: -6415452144113011230
+    second: Websaito_go_9
+  - first:
+      213: -7979315096719611475
+    second: Websaito_go_10
+  - first:
+      213: -6854886849588938426
+    second: Websaito_go_11
+  - first:
+      213: -861307186451334389
+    second: Websaito_go_12
+  - first:
+      213: -1918466200452312877
+    second: Websaito_go_13
+  - first:
+      213: -8271922173217915074
+    second: Websaito_go_14
+  - first:
+      213: -6234259194673085957
+    second: Websaito_go_15
+  - first:
+      213: 1597214817900043182
+    second: Websaito_go_16
+  - first:
+      213: 431442503205605065
+    second: Websaito_go_17
+  - first:
+      213: 8486685818177723198
+    second: Websaito_go_18
+  - first:
+      213: 1893562612327572555
+    second: Websaito_go_19
+  - first:
+      213: -2435911833503931974
+    second: Websaito_go_20
+  - first:
+      213: 4818018002136739170
+    second: Websaito_go_21
+  - first:
+      213: 5186175038392289102
+    second: Websaito_go_22
+  - first:
+      213: -872056889853546631
+    second: Websaito_go_23
+  - first:
+      213: -5346662487782737211
+    second: Websaito_go_24
+  - first:
+      213: 2786235960003453970
+    second: Websaito_go_25
+  - first:
+      213: -554427046191822823
+    second: Websaito_go_26
+  - first:
+      213: 6429230854790640807
+    second: Websaito_go_27
+  - first:
+      213: -7708466358735096415
+    second: Websaito_go_28
+  - first:
+      213: 1520551171478226012
+    second: Websaito_go_29
+  - first:
+      213: -3299167955661184651
+    second: Websaito_go_30
+  - first:
+      213: -2496555700954009777
+    second: Websaito_go_31
+  - first:
+      213: -952228744674508400
+    second: Websaito_go_32
+  - first:
+      213: 2894529217515456820
+    second: Websaito_go_33
+  - first:
+      213: -2093958579798319027
+    second: Websaito_go_34
+  - first:
+      213: 2022835858785799652
+    second: Websaito_go_35
+  - first:
+      213: 7969843601674193271
+    second: Websaito_go_36
+  - first:
+      213: -311719767885720615
+    second: Websaito_go_37
+  - first:
+      213: -6387408707898221139
+    second: Websaito_go_38
+  - first:
+      213: 8819732709584800795
+    second: Websaito_go_39
+  - first:
+      213: -8830213219613833856
+    second: Websaito_go_40
+  - first:
+      213: -344252026945551909
+    second: Websaito_go_41
+  - first:
+      213: 476096789725432972
+    second: Websaito_go_42
+  - first:
+      213: 5286668541753101621
+    second: Websaito_go_43
+  - first:
+      213: 9153742513978277944
+    second: Websaito_go_44
+  - first:
+      213: 1268721904168401765
+    second: Websaito_go_45
+  - first:
+      213: 4136582331835111116
+    second: Websaito_go_46
+  - first:
+      213: -2777925528430725738
+    second: Websaito_go_47
+  - first:
+      213: -3490220612683081845
+    second: Websaito_go_48
+  - first:
+      213: 2407897995651846875
+    second: Websaito_go_49
+  - first:
+      213: -2671571722272903789
+    second: Websaito_go_50
+  - first:
+      213: 7275887052263431992
+    second: Websaito_go_51
+  - first:
+      213: -4092449947107254374
+    second: Websaito_go_52
+  - first:
+      213: -6990646355009544456
+    second: Websaito_go_53
+  - first:
+      213: 9022381806290415230
+    second: Websaito_go_54
+  - first:
+      213: -1632912666950399759
+    second: Websaito_go_55
+  - first:
+      213: -459640445876139474
+    second: Websaito_go_56
+  - first:
+      213: -2423516412940376351
+    second: Websaito_go_57
+  - first:
+      213: -5373283000559091048
+    second: Websaito_go_58
+  - first:
+      213: 186496243000776667
+    second: Websaito_go_59
+  - first:
+      213: -601789447279538473
+    second: Websaito_go_60
+  - first:
+      213: 8071398809620589959
+    second: Websaito_go_61
+  - first:
+      213: 8655573362584876739
+    second: Websaito_go_62
+  - first:
+      213: -213741536423880321
+    second: Websaito_go_63
+  - first:
+      213: 9058065177171855114
+    second: Websaito_go_64
+  - first:
+      213: 9106306577910817672
+    second: Websaito_go_65
+  - first:
+      213: 8923912878310402714
+    second: Websaito_go_66
+  - first:
+      213: -4488021280020809198
+    second: Websaito_go_67
+  - first:
+      213: 4843732297188121080
+    second: Websaito_go_68
+  - first:
+      213: 6760053931442376296
+    second: Websaito_go_69
+  - first:
+      213: -4187581091662298876
+    second: Websaito_go_70
+  - first:
+      213: -3542957446204111036
+    second: Websaito_go_71
+  - first:
+      213: -483029922359393300
+    second: Websaito_go_72
+  - first:
+      213: 4372655817715703809
+    second: Websaito_go_73
+  - first:
+      213: 2579030320366017006
+    second: Websaito_go_74
+  - first:
+      213: 5447677199359109404
+    second: Websaito_go_75
+  - first:
+      213: -1301928775767497320
+    second: Websaito_go_76
+  - first:
+      213: 1117002373194694760
+    second: Websaito_go_77
+  - first:
+      213: 6706409441448580151
+    second: Websaito_go_78
+  - first:
+      213: 4650039485938797547
+    second: Websaito_go_79
+  - first:
+      213: 1716184443961591864
+    second: Websaito_go_80
+  - first:
+      213: 2688683543781816453
+    second: Websaito_go_81
+  - first:
+      213: -186487395672410503
+    second: Websaito_go_82
+  - first:
+      213: 3702919403786464477
+    second: Websaito_go_83
+  - first:
+      213: -4636645550593337247
+    second: Websaito_go_84
+  - first:
+      213: -882592249079118559
+    second: Websaito_go_85
+  - first:
+      213: -8825434475526938149
+    second: Websaito_go_86
+  - first:
+      213: 6703659106489848522
+    second: Websaito_go_87
+  - first:
+      213: -9180169034669747601
+    second: Websaito_go_88
+  - first:
+      213: 720407198181395280
+    second: Websaito_go_89
+  - first:
+      213: -5415712645368153385
+    second: Websaito_go_90
+  - first:
+      213: -5601763924030259459
+    second: Websaito_go_91
+  - first:
+      213: -304927381922732809
+    second: Websaito_go_92
+  - first:
+      213: -1853506220372530346
+    second: Websaito_go_93
+  - first:
+      213: 5768560615083361590
+    second: Websaito_go_94
+  - first:
+      213: -5588074434995168226
+    second: Websaito_go_95
+  - first:
+      213: 4854499284905151247
+    second: Websaito_go_96
+  - first:
+      213: -7752254678398940224
+    second: Websaito_go_97
+  - first:
+      213: 2639392127529124370
+    second: Websaito_go_98
+  - first:
+      213: 3607523233975222756
+    second: Websaito_go_99
+  - first:
+      213: 8500418974423185993
+    second: Websaito_go_100
+  - first:
+      213: 2973626202825732508
+    second: Websaito_go_101
+  - first:
+      213: -7597932732519442285
+    second: Websaito_go_102
+  - first:
+      213: 2797658886037759919
+    second: Websaito_go_103
+  - first:
+      213: -4088154640727839196
+    second: Websaito_go_104
+  - first:
+      213: 7983220912216059676
+    second: Websaito_go_105
+  - first:
+      213: 6416331463166489579
+    second: Websaito_go_106
+  - first:
+      213: -943406780959357765
+    second: Websaito_go_107
+  - first:
+      213: 1015910830831515070
+    second: Websaito_go_108
+  - first:
+      213: -3517151088586542062
+    second: Websaito_go_109
+  - first:
+      213: 1707825107668656615
+    second: Websaito_go_110
+  - first:
+      213: 4516656694374634170
+    second: Websaito_go_111
+  - first:
+      213: 3798399354191721247
+    second: Websaito_go_112
+  - first:
+      213: 6071342662983600357
+    second: Websaito_go_113
+  - first:
+      213: 1948094989652600948
+    second: Websaito_go_114
+  - first:
+      213: -5203882791512614406
+    second: Websaito_go_115
+  - first:
+      213: -5396531749844214809
+    second: Websaito_go_116
+  - first:
+      213: -3762351121734012031
+    second: Websaito_go_117
+  - first:
+      213: -6149243376451612844
+    second: Websaito_go_118
+  - first:
+      213: -8138069551037756194
+    second: Websaito_go_119
+  - first:
+      213: -2101604634861040675
+    second: Websaito_go_120
+  - first:
+      213: -6871219735938531241
+    second: Websaito_go_121
+  - first:
+      213: 2523001979974766188
+    second: Websaito_go_122
+  - first:
+      213: -2057251544044226892
+    second: Websaito_go_123
+  - first:
+      213: 4516292114262698444
+    second: Websaito_go_124
+  - first:
+      213: 1604391120563875217
+    second: Websaito_go_125
+  - first:
+      213: 8770123965750950661
+    second: Websaito_go_126
+  - first:
+      213: 8966668615764906691
+    second: Websaito_go_127
+  - first:
+      213: -4177503121973479426
+    second: Websaito_go_128
+  - first:
+      213: -8324065197940508339
+    second: Websaito_go_129
+  - first:
+      213: 4949386725899112895
+    second: Websaito_go_130
+  - first:
+      213: -3361503690012642133
+    second: Websaito_go_131
+  - first:
+      213: -5397926920803914089
+    second: Websaito_go_132
+  - first:
+      213: -2378824908762611796
+    second: Websaito_go_133
+  - first:
+      213: 6259364092509953377
+    second: Websaito_go_134
+  - first:
+      213: -3321150880173038742
+    second: Websaito_go_135
+  - first:
+      213: -6543928376064148504
+    second: Websaito_go_136
+  - first:
+      213: -4277268947246621340
+    second: Websaito_go_137
+  - first:
+      213: 6226698179912189124
+    second: Websaito_go_138
+  - first:
+      213: 6662748398148062604
+    second: Websaito_go_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 28, y: 188, z: 33, w: 156}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Websaito_go_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 633
+        width: 93
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6188a34f1ceb2bea0800000000000000
+      internalID: -5858410425020151786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 713
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583438f731b75aa30800000000000000
+      internalID: 4225919149030982533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 667
+        width: 103
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711b7f9bb4cd43e80800000000000000
+      internalID: -8199686803734154985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_3
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 678
+        width: 82
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81bfd7c9bfc212c0800000000000000
+      internalID: -4462275883941514868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_4
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 638
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2bff14943879360800000000000000
+      internalID: 7176348881901302441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_5
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 709
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437f232800d475280800000000000000
+      internalID: -9054683861225375948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_6
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 713
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcc630b9cca6fc00800000000000000
+      internalID: 934123954970741942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_7
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 709
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd24d422c736cc490800000000000000
+      internalID: -7724689876044660001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_8
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 681
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c05ffa9247b1a40800000000000000
+      internalID: 5339989505572408424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_9
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 695
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e530a4f34cb7f6a0800000000000000
+      internalID: -6415452144113011230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_10
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 683
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9ad1d1237c34190800000000000000
+      internalID: -7979315096719611475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_11
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 713
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64931c2aabc8ed0a0800000000000000
+      internalID: -6854886849588938426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_12
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 713
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bb3156da50c04f0800000000000000
+      internalID: -861307186451334389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_13
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 703
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d05278b72d3065e0800000000000000
+      internalID: -1918466200452312877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_14
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 699
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f3ba72c9a343d80800000000000000
+      internalID: -8271922173217915074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_15
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 699
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf14ccffa467b79a0800000000000000
+      internalID: -6234259194673085957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_16
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 679
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab1cea1a627a2610800000000000000
+      internalID: 1597214817900043182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_17
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 661
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce4398bbaaccf500800000000000000
+      internalID: 431442503205605065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_18
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 711
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b14d889c3c6c570800000000000000
+      internalID: 8486685818177723198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_19
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 618
+        width: 78
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44eeb3d929474a10800000000000000
+      internalID: 1893562612327572555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_20
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 691
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1e3dbe717e13ed0800000000000000
+      internalID: -2435911833503931974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_21
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 711
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d2cc298d90dd240800000000000000
+      internalID: 4818018002136739170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_22
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 632
+        width: 107
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47ce5a48bef8f740800000000000000
+      internalID: 5186175038392289102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_23
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 691
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fe85801e4d5e3f0800000000000000
+      internalID: -872056889853546631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_24
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 670
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cabdc19bc6dcc5b0800000000000000
+      internalID: -5346662487782737211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_25
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 665
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214ec60f7d2baa620800000000000000
+      internalID: 2786235960003453970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_26
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 691
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9180ed9f9874e48f0800000000000000
+      internalID: -554427046191822823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_27
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 665
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4f6ce1667393950800000000000000
+      internalID: 6429230854790640807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_28
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 667
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5bb8c10b6060590800000000000000
+      internalID: -7708466358735096415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_29
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 675
+        width: 48
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5483c6fb351a1510800000000000000
+      internalID: 1520551171478226012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_30
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 606
+        width: 117
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571a67c59300732d0800000000000000
+      internalID: -3299167955661184651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_31
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 675
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fe8aa31d37a5dd0800000000000000
+      internalID: -2496555700954009777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_32
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 618
+        width: 37
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09182c8700109c2f0800000000000000
+      internalID: -952228744674508400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_33
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 670
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4398ff9ccfe6b2820800000000000000
+      internalID: 2894529217515456820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_34
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 681
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d406db414c3c0f2e0800000000000000
+      internalID: -2093958579798319027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_35
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 606
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed89d10f7e821c10800000000000000
+      internalID: 2022835858785799652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_36
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 666
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779c53997829a9e60800000000000000
+      internalID: 7969843601674193271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_37
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 675
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d354bdc58c8cabf0800000000000000
+      internalID: -311719767885720615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_38
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 665
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad5d724f9d5b57a0800000000000000
+      internalID: -6387408707898221139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_39
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 661
+        width: 78
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c02b0ab2cf56a70800000000000000
+      internalID: 8819732709584800795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_40
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 667
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08585f97cd7c47580800000000000000
+      internalID: -8830213219613833856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_41
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 634
+        width: 65
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1c3bcfa98f83bf0800000000000000
+      internalID: -344252026945551909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 618
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cc94ef18f6b9600800000000000000
+      internalID: 476096789725432972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_43
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 632
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d0d6c57050e5940800000000000000
+      internalID: 5286668541753101621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_44
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 651
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830011f5150a80f70800000000000000
+      internalID: 9153742513978277944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_45
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 630
+        width: 70
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bf6b099d76b9110800000000000000
+      internalID: 1268721904168401765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_46
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 651
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc65039d6b7186930800000000000000
+      internalID: 4136582331835111116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_47
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 632
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b5613373d279d0800000000000000
+      internalID: -2777925528430725738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_48
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 640
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87574148de309fc0800000000000000
+      internalID: -3490220612683081845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_49
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 624
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2143e28729a6120800000000000000
+      internalID: 2407897995651846875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 2149
+        height: 560
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39de1f55cabacead0800000000000000
+      internalID: -2671571722272903789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_51
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 606
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f960889b429f460800000000000000
+      internalID: 7275887052263431992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_52
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 627
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f1b91b472b437c0800000000000000
+      internalID: -4092449947107254374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_53
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 610
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fed64b9d2c3cfe90800000000000000
+      internalID: -6990646355009544456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_54
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 621
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e23ef3370f53d70800000000000000
+      internalID: 9022381806290415230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_55
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 618
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f88f29b49ab659e0800000000000000
+      internalID: -1632912666950399759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_56
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 628
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a862323770f99f0800000000000000
+      internalID: -459640445876139474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_57
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 608
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e62c5ba9a0fd5ed0800000000000000
+      internalID: -2423516412940376351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_58
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 602
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892c70274934e65b0800000000000000
+      internalID: -5373283000559091048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_59
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 618
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7910c4851969200800000000000000
+      internalID: 186496243000776667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_60
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 602
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de0355afa306a7f0800000000000000
+      internalID: -601789447279538473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_61
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 602
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d22f7047e530070800000000000000
+      internalID: 8071398809620589959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_62
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c674343d16ce1870800000000000000
+      internalID: 8655573362584876739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_63
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 186
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7955bf7433a80df0800000000000000
+      internalID: -213741536423880321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_64
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 190
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a070aa57946b4bd70800000000000000
+      internalID: 9058065177171855114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_65
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 127
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8836d28d599106e70800000000000000
+      internalID: 9106306577910817672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_66
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 110
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aa93e5b7b18db70800000000000000
+      internalID: 8923912878310402714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_67
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 108
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a37f3ac6857b1c0800000000000000
+      internalID: -4488021280020809198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_68
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 69
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f91cf07cd4683340800000000000000
+      internalID: 4843732297188121080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_69
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 103
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e0b1efb3980dd50800000000000000
+      internalID: 6760053931442376296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_70
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 93
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40183531f29b2e5c0800000000000000
+      internalID: -4187581091662298876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_71
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 91
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447cdac59f2e4dec0800000000000000
+      internalID: -3542957446204111036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_72
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 67
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce342e548deeb49f0800000000000000
+      internalID: -483029922359393300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_73
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 93
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1006df38c4bceac30800000000000000
+      internalID: 4372655817715703809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_74
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 112
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9d06e796e8ac320800000000000000
+      internalID: 2579030320366017006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_75
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 47
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c196bcebc890a9b40800000000000000
+      internalID: 5447677199359109404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_76
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895e4852dae9eede0800000000000000
+      internalID: -1301928775767497320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_77
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 97
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860c9838db3608f00800000000000000
+      internalID: 1117002373194694760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_78
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 112
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7345edbdad3f11d50800000000000000
+      internalID: 6706409441448580151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_79
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 75
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb0ce68642488040800000000000000
+      internalID: 4650039485938797547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_80
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 95
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838c167b8ac11d710800000000000000
+      internalID: 1716184443961591864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_81
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588bd84107f105520800000000000000
+      internalID: 2688683543781816453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_82
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 101
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976bbd1a3b6796df0800000000000000
+      internalID: -186487395672410503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_83
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddce79e2499636330800000000000000
+      internalID: 3702919403786464477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_84
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 111
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1681d7f007357afb0800000000000000
+      internalID: -4636645550593337247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_85
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 110
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1254020960760c3f0800000000000000
+      internalID: -882592249079118559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_86
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 76
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd12bb98a12c58580800000000000000
+      internalID: -8825434475526938149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_87
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 92
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2d3a9907e280d50800000000000000
+      internalID: 6703659106489848522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_88
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62187ec6ec799080800000000000000
+      internalID: -9180169034669747601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_89
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 98
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b8c35a7866ff900800000000000000
+      internalID: 720407198181395280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_90
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 99
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da7d3fea0687d4b0800000000000000
+      internalID: -5415712645368153385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_91
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 87
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfef398f3698242b0800000000000000
+      internalID: -5601763924030259459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_92
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 78
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4a436692ea4cbf0800000000000000
+      internalID: -304927381922732809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_93
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 77
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65be7b1b9e50746e0800000000000000
+      internalID: -1853506220372530346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_94
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 79
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6354a57f05b0e0050800000000000000
+      internalID: 5768560615083361590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_95
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 95
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cdba388eb2372b0800000000000000
+      internalID: -5588074434995168226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_96
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 94
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bc82f1165ae5340800000000000000
+      internalID: 4854499284905151247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_97
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 94
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbcba571757a6490800000000000000
+      internalID: -7752254678398940224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_98
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 81
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2120658e72101a420800000000000000
+      internalID: 2639392127529124370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_99
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 95
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1cf00944f701230800000000000000
+      internalID: 3607523233975222756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_100
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 91
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94afb74250e87f570800000000000000
+      internalID: 8500418974423185993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_101
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 81
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91b83ac641744920800000000000000
+      internalID: 2973626202825732508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_102
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 95
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3989dd27f68be8690800000000000000
+      internalID: -7597932732519442285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_103
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 98
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7eef82fe743d620800000000000000
+      internalID: 2797658886037759919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_104
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e6d84a305f347c0800000000000000
+      internalID: -4088154640727839196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_105
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fab1c6f191ace60800000000000000
+      internalID: 7983220912216059676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_106
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 85
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3733778736b0950800000000000000
+      internalID: 6416331463166489579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_107
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb40936f78858e2f0800000000000000
+      internalID: -943406780959357765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_108
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 73
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb53f23a48d391e00800000000000000
+      internalID: 1015910830831515070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_109
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 79
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214bb6738b1903fc0800000000000000
+      internalID: -3517151088586542062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_110
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 95
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1651113e963b710800000000000000
+      internalID: 1707825107668656615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_111
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 98
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2179055536eae30800000000000000
+      internalID: 4516656694374634170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_112
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13bbad7610a6b430800000000000000
+      internalID: 3798399354191721247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_113
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 70
+        width: 78
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8cfc01cfdb14450800000000000000
+      internalID: 6071342662983600357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_114
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 62
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47826f65216090b10800000000000000
+      internalID: 1948094989652600948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_115
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 83
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af95f172c2818c7b0800000000000000
+      internalID: -5203882791512614406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_116
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 79
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb1b6f27faab15b0800000000000000
+      internalID: -5396531749844214809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_117
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 78
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18370cca69179cbc0800000000000000
+      internalID: -3762351121734012031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_118
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f8d2daabf79aaa0800000000000000
+      internalID: -6149243376451612844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_119
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 47
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcc8f45cd4cf0f80800000000000000
+      internalID: -8138069551037756194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_120
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 75
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb0bc828b995d2e0800000000000000
+      internalID: -2101604634861040675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_121
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 79
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7500bb13e0684a0a0800000000000000
+      internalID: -6871219735938531241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_122
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 73
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ec000fee0830320800000000000000
+      internalID: 2523001979974766188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_123
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 73
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6be97de9c2373e0800000000000000
+      internalID: -2057251544044226892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_124
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 77
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9a684efb71dae30800000000000000
+      internalID: 4516292114262698444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_125
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 82
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d20064931f34610800000000000000
+      internalID: 1604391120563875217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_126
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 79
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bb9bed74db5b970800000000000000
+      internalID: 8770123965750950661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_127
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 79
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c29f4d3991007c70800000000000000
+      internalID: 8966668615764906691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_128
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 63
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef77fae3b078606c0800000000000000
+      internalID: -4177503121973479426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_129
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 83
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4970952ecafa7c80800000000000000
+      internalID: -8324065197940508339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_130
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 55
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb110451101cfa440800000000000000
+      internalID: 4949386725899112895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_131
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 63
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4b1a5343a8951d0800000000000000
+      internalID: -3361503690012642133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_132
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 71
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ee6f1a016b615b0800000000000000
+      internalID: -5397926920803914089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_133
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 69
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf7a5a5957bcfed0800000000000000
+      internalID: -2378824908762611796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_134
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d14e58a7abdd650800000000000000
+      internalID: 6259364092509953377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_135
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 63
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a636fc5eed6e8e1d0800000000000000
+      internalID: -3321150880173038742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_136
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 57
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebf81d20db4f25a0800000000000000
+      internalID: -6543928376064148504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_137
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 47
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d5e8eed8614a4c0800000000000000
+      internalID: -4277268947246621340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_138
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 55
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4cc31110da96650800000000000000
+      internalID: 6226698179912189124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Websaito_go_139
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d0b6b0e56d67c50800000000000000
+      internalID: 6662748398148062604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Websaito_go_0: -5858410425020151786
+      Websaito_go_1: 4225919149030982533
+      Websaito_go_10: -7979315096719611475
+      Websaito_go_100: 8500418974423185993
+      Websaito_go_101: 2973626202825732508
+      Websaito_go_102: -7597932732519442285
+      Websaito_go_103: 2797658886037759919
+      Websaito_go_104: -4088154640727839196
+      Websaito_go_105: 7983220912216059676
+      Websaito_go_106: 6416331463166489579
+      Websaito_go_107: -943406780959357765
+      Websaito_go_108: 1015910830831515070
+      Websaito_go_109: -3517151088586542062
+      Websaito_go_11: -6854886849588938426
+      Websaito_go_110: 1707825107668656615
+      Websaito_go_111: 4516656694374634170
+      Websaito_go_112: 3798399354191721247
+      Websaito_go_113: 6071342662983600357
+      Websaito_go_114: 1948094989652600948
+      Websaito_go_115: -5203882791512614406
+      Websaito_go_116: -5396531749844214809
+      Websaito_go_117: -3762351121734012031
+      Websaito_go_118: -6149243376451612844
+      Websaito_go_119: -8138069551037756194
+      Websaito_go_12: -861307186451334389
+      Websaito_go_120: -2101604634861040675
+      Websaito_go_121: -6871219735938531241
+      Websaito_go_122: 2523001979974766188
+      Websaito_go_123: -2057251544044226892
+      Websaito_go_124: 4516292114262698444
+      Websaito_go_125: 1604391120563875217
+      Websaito_go_126: 8770123965750950661
+      Websaito_go_127: 8966668615764906691
+      Websaito_go_128: -4177503121973479426
+      Websaito_go_129: -8324065197940508339
+      Websaito_go_13: -1918466200452312877
+      Websaito_go_130: 4949386725899112895
+      Websaito_go_131: -3361503690012642133
+      Websaito_go_132: -5397926920803914089
+      Websaito_go_133: -2378824908762611796
+      Websaito_go_134: 6259364092509953377
+      Websaito_go_135: -3321150880173038742
+      Websaito_go_136: -6543928376064148504
+      Websaito_go_137: -4277268947246621340
+      Websaito_go_138: 6226698179912189124
+      Websaito_go_139: 6662748398148062604
+      Websaito_go_14: -8271922173217915074
+      Websaito_go_15: -6234259194673085957
+      Websaito_go_16: 1597214817900043182
+      Websaito_go_17: 431442503205605065
+      Websaito_go_18: 8486685818177723198
+      Websaito_go_19: 1893562612327572555
+      Websaito_go_2: -8199686803734154985
+      Websaito_go_20: -2435911833503931974
+      Websaito_go_21: 4818018002136739170
+      Websaito_go_22: 5186175038392289102
+      Websaito_go_23: -872056889853546631
+      Websaito_go_24: -5346662487782737211
+      Websaito_go_25: 2786235960003453970
+      Websaito_go_26: -554427046191822823
+      Websaito_go_27: 6429230854790640807
+      Websaito_go_28: -7708466358735096415
+      Websaito_go_29: 1520551171478226012
+      Websaito_go_3: -4462275883941514868
+      Websaito_go_30: -3299167955661184651
+      Websaito_go_31: -2496555700954009777
+      Websaito_go_32: -952228744674508400
+      Websaito_go_33: 2894529217515456820
+      Websaito_go_34: -2093958579798319027
+      Websaito_go_35: 2022835858785799652
+      Websaito_go_36: 7969843601674193271
+      Websaito_go_37: -311719767885720615
+      Websaito_go_38: -6387408707898221139
+      Websaito_go_39: 8819732709584800795
+      Websaito_go_4: 7176348881901302441
+      Websaito_go_40: -8830213219613833856
+      Websaito_go_41: -344252026945551909
+      Websaito_go_42: 476096789725432972
+      Websaito_go_43: 5286668541753101621
+      Websaito_go_44: 9153742513978277944
+      Websaito_go_45: 1268721904168401765
+      Websaito_go_46: 4136582331835111116
+      Websaito_go_47: -2777925528430725738
+      Websaito_go_48: -3490220612683081845
+      Websaito_go_49: 2407897995651846875
+      Websaito_go_5: -9054683861225375948
+      Websaito_go_50: -2671571722272903789
+      Websaito_go_51: 7275887052263431992
+      Websaito_go_52: -4092449947107254374
+      Websaito_go_53: -6990646355009544456
+      Websaito_go_54: 9022381806290415230
+      Websaito_go_55: -1632912666950399759
+      Websaito_go_56: -459640445876139474
+      Websaito_go_57: -2423516412940376351
+      Websaito_go_58: -5373283000559091048
+      Websaito_go_59: 186496243000776667
+      Websaito_go_6: 934123954970741942
+      Websaito_go_60: -601789447279538473
+      Websaito_go_61: 8071398809620589959
+      Websaito_go_62: 8655573362584876739
+      Websaito_go_63: -213741536423880321
+      Websaito_go_64: 9058065177171855114
+      Websaito_go_65: 9106306577910817672
+      Websaito_go_66: 8923912878310402714
+      Websaito_go_67: -4488021280020809198
+      Websaito_go_68: 4843732297188121080
+      Websaito_go_69: 6760053931442376296
+      Websaito_go_7: -7724689876044660001
+      Websaito_go_70: -4187581091662298876
+      Websaito_go_71: -3542957446204111036
+      Websaito_go_72: -483029922359393300
+      Websaito_go_73: 4372655817715703809
+      Websaito_go_74: 2579030320366017006
+      Websaito_go_75: 5447677199359109404
+      Websaito_go_76: -1301928775767497320
+      Websaito_go_77: 1117002373194694760
+      Websaito_go_78: 6706409441448580151
+      Websaito_go_79: 4650039485938797547
+      Websaito_go_8: 5339989505572408424
+      Websaito_go_80: 1716184443961591864
+      Websaito_go_81: 2688683543781816453
+      Websaito_go_82: -186487395672410503
+      Websaito_go_83: 3702919403786464477
+      Websaito_go_84: -4636645550593337247
+      Websaito_go_85: -882592249079118559
+      Websaito_go_86: -8825434475526938149
+      Websaito_go_87: 6703659106489848522
+      Websaito_go_88: -9180169034669747601
+      Websaito_go_89: 720407198181395280
+      Websaito_go_9: -6415452144113011230
+      Websaito_go_90: -5415712645368153385
+      Websaito_go_91: -5601763924030259459
+      Websaito_go_92: -304927381922732809
+      Websaito_go_93: -1853506220372530346
+      Websaito_go_94: 5768560615083361590
+      Websaito_go_95: -5588074434995168226
+      Websaito_go_96: 4854499284905151247
+      Websaito_go_97: -7752254678398940224
+      Websaito_go_98: 2639392127529124370
+      Websaito_go_99: 3607523233975222756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

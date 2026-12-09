@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 507e352f92b494a12828fdf735c6856e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2563212426464753546
+    second: BossnoTama_0
+  - first:
+      213: -3658566820320587759
+    second: BossnoTama_1
+  - first:
+      213: 4031090678624832996
+    second: BossnoTama_2
+  - first:
+      213: -7200755377215941903
+    second: BossnoTama_3
+  - first:
+      213: 1065929067354900342
+    second: BossnoTama_4
+  - first:
+      213: 797307327004429808
+    second: BossnoTama_5
+  - first:
+      213: 8177191660981555947
+    second: BossnoTama_6
+  - first:
+      213: -2354921067100595731
+    second: BossnoTama_7
+  - first:
+      213: -452161595691806298
+    second: BossnoTama_8
+  - first:
+      213: 2336728212810242278
+    second: BossnoTama_9
+  - first:
+      213: -5203001988159780438
+    second: BossnoTama_10
+  - first:
+      213: 2999046789770410265
+    second: BossnoTama_11
+  - first:
+      213: 6202183524722669759
+    second: BossnoTama_12
+  - first:
+      213: -2496871079558028078
+    second: BossnoTama_13
+  - first:
+      213: -8384591585241734051
+    second: BossnoTama_14
+  - first:
+      213: 3025152932204403186
+    second: BossnoTama_15
+  - first:
+      213: 4831428120999682370
+    second: BossnoTama_16
+  - first:
+      213: -7112333067288483764
+    second: BossnoTama_17
+  - first:
+      213: -8079293474653670710
+    second: BossnoTama_18
+  - first:
+      213: 8817827265804351614
+    second: BossnoTama_19
+  - first:
+      213: 7437415827994128451
+    second: BossnoTama_20
+  - first:
+      213: -6152308373968403217
+    second: BossnoTama_21
+  - first:
+      213: -8050500192722302586
+    second: BossnoTama_22
+  - first:
+      213: 5022368362602798441
+    second: BossnoTama_23
+  - first:
+      213: -761342844290033768
+    second: BossnoTama_24
+  - first:
+      213: -8132897073231921416
+    second: BossnoTama_25
+  - first:
+      213: -550805589877156089
+    second: BossnoTama_26
+  - first:
+      213: -6159306921305426560
+    second: BossnoTama_27
+  - first:
+      213: 8338943186053918693
+    second: BossnoTama_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BossnoTama_0
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 872
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a877c431f1c529320800000000000000
+      internalID: 2563212426464753546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 15
+        width: 1477
+        height: 850
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110d2cf5cd82a3dc0800000000000000
+      internalID: -3658566820320587759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_2
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 855
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed42d45d9f41f730800000000000000
+      internalID: 4031090678624832996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_3
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 842
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f25f8ab227c11c90800000000000000
+      internalID: -7200755377215941903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_4
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 845
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677c377d6d0face00800000000000000
+      internalID: 1065929067354900342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_5
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 829
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd4ae22aca901b00800000000000000
+      internalID: 797307327004429808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_6
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 844
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be29715bd783b7170800000000000000
+      internalID: 8177191660981555947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_7
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 826
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9926134c3a15fd0800000000000000
+      internalID: -2354921067100595731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_8
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 811
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a157b3ac6999b9f0800000000000000
+      internalID: -452161595691806298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_9
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 828
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e81035dde9bd6020800000000000000
+      internalID: 2336728212810242278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_10
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 804
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9c51a22493bc7b0800000000000000
+      internalID: -5203001988159780438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_11
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 813
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9197a096a21ce9920800000000000000
+      internalID: 2999046789770410265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_12
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 828
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8ffde1e05921650800000000000000
+      internalID: 6202183524722669759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_13
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 572
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d46ffc6bf4595dd0800000000000000
+      internalID: -2496871079558028078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_14
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 357
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54efee6062f3ab80800000000000000
+      internalID: -8384591585241734051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_15
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 259
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9564b50908bf920800000000000000
+      internalID: 3025152932204403186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_16
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 265
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241e40e274eac0340800000000000000
+      internalID: 4831428120999682370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_17
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 86
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48610012caeb4d90800000000000000
+      internalID: -7112333067288483764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_18
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 82
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2f227046590ef80800000000000000
+      internalID: -8079293474653670710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_19
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 63
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78b50ded273f5a70800000000000000
+      internalID: 8817827265804351614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_20
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 59
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340357a5a42073760800000000000000
+      internalID: 7437415827994128451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_21
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 59
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4c3f4512c9e9aa0800000000000000
+      internalID: -6152308373968403217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_22
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 50
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689c2946ab0e64090800000000000000
+      internalID: -8050500192722302586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_23
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 72
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d99188a6903b540800000000000000
+      internalID: 5022368362602798441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_24
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 56
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8979ec587ba2f65f0800000000000000
+      internalID: -761342844290033768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_25
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe723ba335222f80800000000000000
+      internalID: -8132897073231921416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_26
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 29
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707921bfb352b58f0800000000000000
+      internalID: -550805589877156089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_27
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0853cfc0dfeb58aa0800000000000000
+      internalID: -6159306921305426560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossnoTama_28
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 31
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef68e665a0e9b370800000000000000
+      internalID: 8338943186053918693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BossnoTama_0: 2563212426464753546
+      BossnoTama_1: -3658566820320587759
+      BossnoTama_10: -5203001988159780438
+      BossnoTama_11: 2999046789770410265
+      BossnoTama_12: 6202183524722669759
+      BossnoTama_13: -2496871079558028078
+      BossnoTama_14: -8384591585241734051
+      BossnoTama_15: 3025152932204403186
+      BossnoTama_16: 4831428120999682370
+      BossnoTama_17: -7112333067288483764
+      BossnoTama_18: -8079293474653670710
+      BossnoTama_19: 8817827265804351614
+      BossnoTama_2: 4031090678624832996
+      BossnoTama_20: 7437415827994128451
+      BossnoTama_21: -6152308373968403217
+      BossnoTama_22: -8050500192722302586
+      BossnoTama_23: 5022368362602798441
+      BossnoTama_24: -761342844290033768
+      BossnoTama_25: -8132897073231921416
+      BossnoTama_26: -550805589877156089
+      BossnoTama_27: -6159306921305426560
+      BossnoTama_28: 8338943186053918693
+      BossnoTama_3: -7200755377215941903
+      BossnoTama_4: 1065929067354900342
+      BossnoTama_5: 797307327004429808
+      BossnoTama_6: 8177191660981555947
+      BossnoTama_7: -2354921067100595731
+      BossnoTama_8: -452161595691806298
+      BossnoTama_9: 2336728212810242278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -25,6 +25,9 @@ public class DDoSG : MonoBehaviour
 
     public Color attackColor =
         new Color(1f, 0f, 0f, 1f);
+    
+    [Header("当たり判定の設定")]
+    public bool showHitbox = true;
 
     private SpriteRenderer spriteRenderer;
     private PolygonCollider2D attackCollider;
@@ -44,6 +47,15 @@ public class DDoSG : MonoBehaviour
     void Start()
     {
         StartCoroutine(AttackSequence());
+    }
+
+    void Update()
+    {
+        // 攻撃判定が有効な間だけ可視化
+        if (showHitbox && isAttackActive)
+        {
+            DrawHitbox();
+        }
     }
 
     // 攻撃開始時のボスの位置を取得
@@ -77,6 +89,32 @@ public class DDoSG : MonoBehaviour
         attackCollider.enabled = false;
 
         Destroy(gameObject);
+    }
+
+    // 当たり判定を緑色の線で表示
+    void DrawHitbox()
+    {
+        if (attackCollider == null)
+            return;
+
+        for (int i = 0; i < attackCollider.pathCount; i++)
+        {
+            Vector2[] points = attackCollider.GetPath(i);
+
+            for (int j = 0; j < points.Length; j++)
+            {
+                Vector3 start = transform.TransformPoint(
+                    points[j] + attackCollider.offset
+                );
+
+                Vector3 end = transform.TransformPoint(
+                    points[(j + 1) % points.Length]
+                    + attackCollider.offset
+                );
+
+                Debug.DrawLine(start, end, Color.green);
+            }
+        }
     }
 
     void OnTriggerEnter2D(Collider2D collision)

@@ -1,16 +1,22 @@
 fileFormatVersion: 2
-guid: 1732cc71fc6444cefabe4c9743db3a7b
+guid: 13b20201952884bd9b65618a2a82d3c4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4000764585088517710
-    second: DDOS_G_kari_0
+      213: 723929470416558091
+    second: bossBullet_0
   - first:
-      213: -2705927993145634112
-    second: DDOS_G_kari_1
+      213: 6968402922448704049
+    second: bossBullet_1
   - first:
-      213: 6400373220097304112
-    second: DDOS_G_kari_2
+      213: -3702169053420685158
+    second: bossBullet_2
+  - first:
+      213: 7015041116669796325
+    second: bossBullet_3
+  - first:
+      213: -5323126711929298414
+    second: bossBullet_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,7 +49,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -106,13 +112,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DDOS_G_kari_0
+      name: bossBullet_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1252
-        height: 1233
+        y: 15
+        width: 1222
+        height: 1125
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,20 +127,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e460a247132958730800000000000000
-      internalID: 4000764585088517710
+      spriteID: b089d9e840aeb0a00800000000000000
+      internalID: 723929470416558091
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_1
+      name: bossBullet_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 858
-        width: 5
-        height: 23
+        x: 1148
+        y: 616
+        width: 13
+        height: 27
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,20 +149,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0c2d4cca3dc927ad0800000000000000
-      internalID: -2705927993145634112
+      spriteID: 132595ca98db4b060800000000000000
+      internalID: 6968402922448704049
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_2
+      name: bossBullet_2
       rect:
         serializedVersion: 2
-        x: 559
-        y: 0
-        width: 63
-        height: 18
+        x: 1130
+        y: 533
+        width: 11
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,8 +171,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 036a2d57881b2d850800000000000000
-      internalID: 6400373220097304112
+      spriteID: a987a606cd04f9cc0800000000000000
+      internalID: -3702169053420685158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossBullet_3
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 525
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efdcd37abe6a5160800000000000000
+      internalID: 7015041116669796325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bossBullet_4
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 500
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212af0965747026b0800000000000000
+      internalID: -5323126711929298414
       vertices: []
       indices: 
       edges: []
@@ -185,9 +235,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DDOS_G_kari_0: 4000764585088517710
-      DDOS_G_kari_1: -2705927993145634112
-      DDOS_G_kari_2: 6400373220097304112
+      bossBullet_0: 723929470416558091
+      bossBullet_1: 6968402922448704049
+      bossBullet_2: -3702169053420685158
+      bossBullet_3: 7015041116669796325
+      bossBullet_4: -5323126711929298414
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
