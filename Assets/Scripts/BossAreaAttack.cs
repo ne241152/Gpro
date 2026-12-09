@@ -53,6 +53,17 @@ public class BossAreaAttack : MonoBehaviour
     private List<Vector3> attackPositions =
         new List<Vector3>();
 
+    private readonly List<SpriteRenderer> warningSigils = new();
+    private readonly List<SpriteRenderer> groundTraps = new();
+    private Sprite[] groundFrames;
+    private Sprite[] footBindFrames;
+    private int currentGroundFrame;
+    private SpriteRenderer footBind;
+    private float footBindReleaseEndTime;
+    private const int FootBindMinimumOrder = 12;
+    private const float FootBindReleaseDuration = 0.22f;
+    private static readonly Vector3 FootBindOffset = new Vector3(0f, -0.25f, 0f);
+
     private List<GameObject> effects =
         new List<GameObject>();
 
@@ -68,6 +79,8 @@ public class BossAreaAttack : MonoBehaviour
         bossTeleport = GetComponent<BossTeleport>();
         bossLaserAttack = GetComponent<BossLaserAttack>();
         enemyHealth = GetComponent<EnemyHealth>();
+        groundFrames = LoadEffectFrames("BossAreaSludge", 2, 2);
+        footBindFrames = LoadEffectFrames("BossAreaBind", 2, 1);
     }
 
     void Update()
@@ -116,8 +129,7 @@ public class BossAreaAttack : MonoBehaviour
             bossLaserAttack.IsAttacking)
             return false;
 
-        if (attackMagicCirclePrefab == null ||
-            sludgePrefab == null)
+        if (attackMagicCirclePrefab == null || sludgePrefab == null)
             return false;
 
         // プレイヤーを取得
@@ -216,18 +228,31 @@ public class BossAreaAttack : MonoBehaviour
             attackPositions.Add(position);
         }
 
-        // 攻撃予告の魔法陣を表示
         foreach (Vector3 position in attackPositions)
         {
-            CreateEffect(
-                attackMagicCirclePrefab,
-                position,
-                magicCircleOrder
-            );
+            var sigil = CreateEffect(attackMagicCirclePrefab, position, magicCircleOrder);
+            if (sigil != null)
+                warningSigils.Add(sigil);
         }
 
-        // この間はダメージなし・移動可能
-        yield return new WaitForSeconds(warningTime);
+        // 予告の大きさは固定し、発動直前に明るさを上げる。
+        float warningElapsed = 0f;
+        while (warningElapsed < warningTime)
+        {
+            if (ShouldCancelAttack())
+            {
+                FinishAttack();
+                yield break;
+            }
+
+            float progress = warningElapsed / warningTime;
+            float charge = Mathf.InverseLerp(0.78f, 1f, progress);
+            foreach (var sigil in warningSigils)
+                sigil.color = Color.Lerp(new Color(0.72f, 0.45f, 0.58f, 0.72f), Color.white, charge);
+
+            yield return null;
+            warningElapsed += Time.deltaTime;
+        }
 
         if (ShouldCancelAttack())
         {
@@ -235,20 +260,19 @@ public class BossAreaAttack : MonoBehaviour
             yield break;
         }
 
-        // ③ 魔法陣の上にドロドロを表示
+        ClearEffectObjects();
+        currentGroundFrame = 0;
         foreach (Vector3 position in attackPositions)
         {
-            CreateEffect(
-                sludgePrefab,
-                position,
-                sludgeOrder
-            );
+            var trap = CreateEffect(sludgePrefab, position, sludgeOrder, groundFrames?[0]);
+            if (groundFrames != null && trap != null)
+                groundTraps.Add(trap);
         }
 
         float elapsed = 0f;
 
-        // 拘束は1回の攻撃につき1回だけ
-        bool hasBoundPlayer = false;
+        // 拘束の判定は魔法陣ごとに一度だけ行う。
+        var bindAttempted = new bool[attackPositions.Count];
 
         float bindEndTime = 0f;
         float nextDamageTime = Time.time;
@@ -261,38 +285,35 @@ public class BossAreaAttack : MonoBehaviour
 
             if (Time.timeScale > 0f)
             {
+                UpdateGroundTrap(elapsed);
+                UpdateFootBind();
+
                 // 拘束時間が終了したら解除
                 if (isBindingPlayer &&
                     Time.time >= bindEndTime)
                 {
-                    ReleasePlayer();
+                    ReleasePlayer(showReleaseEffect: true);
                 }
 
-                bool playerInside =
-                    CheckPlayerInsideArea();
+                int areaIndex = FindPlayerAreaIndex();
 
-                if (playerInside)
+                if (areaIndex >= 0)
                 {
-                    // 初めて攻撃範囲に入った時だけ拘束
-                    // 入った時に連携バリアがあれば、この攻撃の間は拘束しない
-                    if (!hasBoundPlayer &&
-                        playerHealth.IsBarrierProtecting)
+                    if (!isBindingPlayer && !bindAttempted[areaIndex])
                     {
-                        hasBoundPlayer = true;
-                    }
+                        bindAttempted[areaIndex] = true;
 
-                    if (!hasBoundPlayer)
-                    {
-                        hasBoundPlayer = true;
-                        isBindingPlayer = true;
+                        // 連携バリアが有効なら、この魔法陣の拘束を防ぐ。
+                        if (!playerHealth.IsBarrierProtecting)
+                        {
+                            isBindingPlayer = true;
+                            bindEndTime = Time.time + bindDuration;
 
-                        bindEndTime =
-                            Time.time + bindDuration;
+                            playerController.SetBossMovementLocked(true);
+                            ShowFootBind();
 
-                        playerController
-                            .SetBossMovementLocked(true);
-
-                        Debug.Log("ボスの攻撃で拘束された！");
+                            Debug.Log("ボスの攻撃で拘束された！");
+                        }
                     }
 
                     // 範囲内にいる間、一定間隔でダメージ
@@ -306,7 +327,7 @@ public class BossAreaAttack : MonoBehaviour
 
                         playerHealth.TakeBossDamage(
                             currentDamage,
-                            GetBarrierKnockbackDirection(),
+                            GetBarrierKnockbackDirection(areaIndex),
                             barrierKnockbackDistance);
 
                         int afterHp = playerController.hp;
@@ -356,11 +377,103 @@ public class BossAreaAttack : MonoBehaviour
         FinishAttack();
     }
 
+    static Sprite[] LoadEffectFrames(string resourceName, int columns, int rows)
+    {
+        Texture2D sheet = Resources.Load<Texture2D>(resourceName);
+        if (sheet == null)
+            return null;
+
+        int cellSize = sheet.width / columns;
+        if (cellSize * columns != sheet.width || cellSize * rows != sheet.height)
+            return null;
+
+        var frames = new Sprite[columns * rows];
+        for (int i = 0; i < frames.Length; i++)
+        {
+            // 左上から右へ読み、下段へ進む。Unityの座標は下から数える。
+            var cell = new Rect(i % columns * cellSize, (rows - 1 - i / columns) * cellSize, cellSize, cellSize);
+            frames[i] = Sprite.Create(sheet, cell, new Vector2(0.5f, 0.5f),
+                cellSize, 0, SpriteMeshType.FullRect);
+        }
+
+        return frames;
+    }
+
+    void UpdateGroundTrap(float elapsed)
+    {
+        if (groundTraps.Count == 0)
+            return;
+
+        int frame = elapsed switch
+        {
+            < 0.08f => 0,
+            < 0.55f => 1,
+            < 0.72f => 2,
+            _ => 3
+        };
+        if (frame == currentGroundFrame)
+            return;
+
+        currentGroundFrame = frame;
+        foreach (var renderer in groundTraps)
+            renderer.sprite = groundFrames[frame];
+    }
+
+    void ShowFootBind()
+    {
+        if (footBindFrames == null)
+            return;
+
+        ClearFootBind();
+        GameObject effect = new GameObject("Boss Foot Bind");
+        effect.transform.position = playerController.transform.position + FootBindOffset;
+        effect.transform.localScale = new Vector3(1.45f, 1.45f, 1f);
+        footBind = effect.AddComponent<SpriteRenderer>();
+        footBind.sprite = footBindFrames[0];
+        footBind.sortingOrder = FootBindMinimumOrder;
+
+        var playerRenderer = playerController.GetComponentInChildren<SpriteRenderer>();
+        if (playerRenderer != null)
+        {
+            footBind.sortingLayerID = playerRenderer.sortingLayerID;
+            footBind.sortingOrder = Mathf.Max(footBind.sortingOrder, playerRenderer.sortingOrder + 1);
+        }
+    }
+
+    void UpdateFootBind()
+    {
+        if (footBind == null)
+            return;
+
+        if (isBindingPlayer)
+        {
+            footBind.transform.position = playerController.transform.position + FootBindOffset;
+            return;
+        }
+
+        float opacity = Mathf.Clamp01((footBindReleaseEndTime - Time.time) / FootBindReleaseDuration);
+        if (opacity <= 0f)
+            ClearFootBind();
+        else
+            footBind.color = new Color(1f, 1f, 1f, opacity);
+    }
+
+    void ClearFootBind()
+    {
+        if (footBind == null)
+            return;
+
+        footBind.gameObject.SetActive(false);
+        Destroy(footBind.gameObject);
+        footBind = null;
+    }
+
     // 魔法陣・ドロドロを生成
-    void CreateEffect(
+    SpriteRenderer CreateEffect(
         GameObject prefab,
         Vector3 position,
-        int sortingOrder)
+        int sortingOrder,
+        Sprite spriteOverride = null)
     {
         GameObject effect = Instantiate(
             prefab,
@@ -370,6 +483,9 @@ public class BossAreaAttack : MonoBehaviour
 
         SpriteRenderer sr =
             effect.GetComponent<SpriteRenderer>();
+
+        if (sr != null && spriteOverride != null)
+            sr.sprite = spriteOverride;
 
         if (sr != null && sr.sprite != null)
         {
@@ -405,56 +521,34 @@ public class BossAreaAttack : MonoBehaviour
         }
 
         effects.Add(effect);
+        return sr;
     }
 
-    // プレイヤーが魔法陣の範囲内にいるか確認
-    bool CheckPlayerInsideArea()
+    // プレイヤーが入っている魔法陣のうち、中心が一番近いものを返す。
+    int FindPlayerAreaIndex()
     {
-        if (playerController == null)
-            return false;
+        Vector2 playerPosition = playerController.transform.position;
+        float nearestDistance = float.PositiveInfinity;
+        int nearestIndex = -1;
 
-        Vector2 playerPosition =
-            playerController.transform.position;
-
-        foreach (Vector3 position in attackPositions)
+        for (int i = 0; i < attackPositions.Count; i++)
         {
-            float distance = Vector2.Distance(
-                playerPosition,
-                (Vector2)position
-            );
-
-            if (distance <= areaRadius)
-                return true;
+            float distance = (playerPosition - (Vector2)attackPositions[i]).sqrMagnitude;
+            if (distance < nearestDistance)
+            {
+                nearestDistance = distance;
+                nearestIndex = i;
+            }
         }
 
-        return false;
+        return nearestDistance <= areaRadius * areaRadius ? nearestIndex : -1;
     }
 
     // 連携バリアで防いだときの吹き飛ばし方向
     // プレイヤーが入っている魔法陣のうち、一番近いものの中心から離れる方向
-    Vector2 GetBarrierKnockbackDirection()
+    Vector2 GetBarrierKnockbackDirection(int areaIndex)
     {
-        Vector2 playerPosition =
-            playerController.transform.position;
-
-        Vector2 nearestCenter = playerPosition;
-        float nearestDistance = float.MaxValue;
-
-        foreach (Vector3 position in attackPositions)
-        {
-            float distance = Vector2.Distance(
-                playerPosition,
-                (Vector2)position
-            );
-
-            if (distance < nearestDistance)
-            {
-                nearestDistance = distance;
-                nearestCenter = position;
-            }
-        }
-
-        Vector2 direction = playerPosition - nearestCenter;
+        Vector2 direction = (Vector2)playerController.transform.position - (Vector2)attackPositions[areaIndex];
 
         // ちょうど中心にいる場合はランダムな方向
         if (direction.sqrMagnitude < 0.0001f)
@@ -616,7 +710,7 @@ void HealBoss(int absorbedHp)
 
 
     // 拘束を解除
-    void ReleasePlayer()
+    void ReleasePlayer(bool showReleaseEffect = false)
     {
         if (!isBindingPlayer)
             return;
@@ -627,6 +721,11 @@ void HealBoss(int absorbedHp)
         }
 
         isBindingPlayer = false;
+        if (showReleaseEffect && footBind != null)
+        {
+            footBind.sprite = footBindFrames[1];
+            footBindReleaseEndTime = Time.time + FootBindReleaseDuration;
+        }
 
         Debug.Log("ボスの攻撃による拘束が解除された！");
     }
@@ -643,7 +742,7 @@ void HealBoss(int absorbedHp)
     }
 
     // 攻撃エフェクトを削除
-    void ClearEffects()
+    void ClearEffectObjects()
     {
         foreach (GameObject effect in effects)
         {
@@ -655,6 +754,14 @@ void HealBoss(int absorbedHp)
         }
 
         effects.Clear();
+        warningSigils.Clear();
+        groundTraps.Clear();
+        ClearFootBind();
+    }
+
+    void ClearEffects()
+    {
+        ClearEffectObjects();
         attackPositions.Clear();
     }
 
@@ -663,7 +770,6 @@ void HealBoss(int absorbedHp)
         ReleasePlayer();
         ClearEffects();
         ClearHpGems();
-
         if (bossController != null)
             bossController.UnlockFacing();
 
@@ -691,5 +797,17 @@ void HealBoss(int absorbedHp)
         ReleasePlayer();
         ClearEffects();
         ClearHpGems();
+
+        DestroyEffectFrames(groundFrames);
+        DestroyEffectFrames(footBindFrames);
+    }
+
+    static void DestroyEffectFrames(Sprite[] frames)
+    {
+        if (frames == null)
+            return;
+
+        foreach (Sprite frame in frames)
+            Destroy(frame);
     }
 }

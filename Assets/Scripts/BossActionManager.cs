@@ -81,6 +81,7 @@ public class BossActionManager : MonoBehaviour
     private BossPhishingAttack bossPhishingAttack;
     private BossDDoSLineAttack bossDDoSLineAttack;
     private BossDDoSGAttack bossDDoSGAttack;
+    private BossOuterWaveAttack bossOuterWaveAttack;
 
     private WizardPlayerController playerController;
 
@@ -130,6 +131,13 @@ public class BossActionManager : MonoBehaviour
 
         bossDDoSGAttack = GetComponent<BossDDoSGAttack>();
 
+        if (bossController != null && enemyHealth != null)
+        {
+            bossOuterWaveAttack = GetComponent<BossOuterWaveAttack>();
+            if (bossOuterWaveAttack == null)
+                bossOuterWaveAttack = gameObject.AddComponent<BossOuterWaveAttack>();
+        }
+
         timer = initialDelay;
     }
 
@@ -143,6 +151,8 @@ public class BossActionManager : MonoBehaviour
         if (bossController.IsTransitioning ||
             enemyHealth.hp <= 0f)
         {
+            if (bossOuterWaveAttack != null)
+                bossOuterWaveAttack.ResetDistance();
             timer = initialDelay;
             actionIndex = 0;
             wasBusy = false;
@@ -168,8 +178,21 @@ public class BossActionManager : MonoBehaviour
 
         // プレイヤーがいない・死亡している場合
         if (playerController == null ||
-            playerController.hp <= 0)
+            playerController.hp <= 0 ||
+            !playerController.gameObject.activeInHierarchy)
+        {
+            if (bossOuterWaveAttack != null)
+                bossOuterWaveAttack.ResetDistance();
             return;
+        }
+
+        if (bossOuterWaveAttack != null)
+        {
+            if (actionMode == ActionMode.Normal)
+                bossOuterWaveAttack.TrackDistance(playerController);
+            else
+                bossOuterWaveAttack.ResetDistance();
+        }
 
         bool secondPhase =
             bossController.IsSecondPhase;
@@ -206,6 +229,14 @@ public class BossActionManager : MonoBehaviour
 
         if (timer > 0f)
             return;
+
+        if (actionMode == ActionMode.Normal &&
+            bossOuterWaveAttack != null &&
+            bossOuterWaveAttack.TryStartAttack(playerController))
+        {
+            wasBusy = true;
+            return;
+        }
 
         BossAction? selectedAction =
             GetNextAction(secondPhase);
@@ -296,7 +327,14 @@ public class BossActionManager : MonoBehaviour
             bruteForceAttacking ||
             phishingAttacking ||
             ddosLineAttacking ||
-            ddosGAttacking;
+            ddosGAttacking ||
+            (bossOuterWaveAttack != null && bossOuterWaveAttack.IsAttacking);
+    }
+
+    void OnDisable()
+    {
+        if (bossOuterWaveAttack != null)
+            bossOuterWaveAttack.CancelAttack();
     }
 
     // 攻撃ごとの抽選の重みを取得

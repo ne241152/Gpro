@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class BossTeleport : MonoBehaviour
 {
+    private const float SecondPhaseTransitionTimeRate = 0.6f;
+
     [Header("移動用魔法陣")]
     public GameObject teleportEffectPrefab;
 
@@ -157,6 +159,9 @@ public class BossTeleport : MonoBehaviour
 
     IEnumerator Teleport(Vector3 destination)
     {
+        // 着地点の予告時間を確保し、第二形態では予告後の動きだけ速める。
+        float transitionTimeRate = bossController.IsSecondPhase ? SecondPhaseTransitionTimeRate : 1f;
+
         // ① 移動先に魔法陣を表示
         currentEffect = Instantiate(
             teleportEffectPrefab,
@@ -179,7 +184,7 @@ public class BossTeleport : MonoBehaviour
 
         // ③ ボスが徐々に消える
         yield return FadeBoss(
-            originalAlpha, 0f, fadeOutTime
+            originalAlpha, 0f, fadeOutTime * transitionTimeRate
         );
 
         // ④ 魔法陣の位置に瞬間移動
@@ -196,10 +201,10 @@ public class BossTeleport : MonoBehaviour
 
         // ⑤ ボスが徐々に現れる
         yield return FadeBoss(
-            0f, originalAlpha, fadeInTime
+            0f, originalAlpha, fadeInTime * transitionTimeRate
         );
 
-        yield return new WaitForSeconds(frontHoldTime);
+        yield return new WaitForSeconds(frontHoldTime * transitionTimeRate);
 
         // ⑥ 移動用魔法陣が徐々に消える
         if (currentEffect != null)
@@ -211,9 +216,10 @@ public class BossTeleport : MonoBehaviour
             if (effectRenderer != null)
             {
                 float elapsed = 0f;
+                float fadeDuration = effectFadeTime * transitionTimeRate;
                 Color startColor = effectRenderer.color;
 
-                while (elapsed < effectFadeTime)
+                while (elapsed < fadeDuration)
                 {
                     elapsed += Time.deltaTime;
 
@@ -222,7 +228,7 @@ public class BossTeleport : MonoBehaviour
                     color.a = Mathf.Lerp(
                         startColor.a,
                         0f,
-                        elapsed / effectFadeTime
+                        elapsed / fadeDuration
                     );
 
                     effectRenderer.color = color;
