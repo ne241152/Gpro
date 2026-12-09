@@ -4,6 +4,10 @@ using UnityEngine;
 
 public class DDoSG : MonoBehaviour
 {
+    private static readonly int AttackPhaseId = Shader.PropertyToID("_AttackPhase");
+    private static readonly int WavePatternId = Shader.PropertyToID("_WavePattern");
+    private static readonly int HasPatternId = Shader.PropertyToID("_HasPattern");
+
     [Header("攻撃設定")]
     public int damage = 25;
     public float warningDuration = 2f;
@@ -25,12 +29,13 @@ public class DDoSG : MonoBehaviour
 
     public Color attackColor =
         new Color(1f, 0f, 0f, 1f);
-    
+
     [Header("当たり判定の設定")]
     public bool showHitbox = true;
 
     private SpriteRenderer spriteRenderer;
     private PolygonCollider2D attackCollider;
+    private Material effectMaterial;
 
     private bool isAttackActive = false;
     private bool hasHit = false;
@@ -42,6 +47,20 @@ public class DDoSG : MonoBehaviour
 
         // 予告中は攻撃判定を無効にする
         attackCollider.enabled = false;
+
+        Shader shader = Resources.Load<Shader>("BossDDoSGEffect");
+        if (shader != null && shader.isSupported)
+        {
+            effectMaterial = new Material(shader);
+            Texture2D pattern = Resources.Load<Texture2D>("BossOuterWavePattern");
+            if (pattern != null)
+            {
+                effectMaterial.SetTexture(WavePatternId, pattern);
+                effectMaterial.SetFloat(HasPatternId, 1f);
+            }
+
+            spriteRenderer.sharedMaterial = effectMaterial;
+        }
     }
 
     void Start()
@@ -70,19 +89,16 @@ public class DDoSG : MonoBehaviour
         if (warningSprite != null)
             spriteRenderer.sprite = warningSprite;
 
-        spriteRenderer.color = warningColor;
-
-        yield return new WaitForSeconds(warningDuration);
+        yield return PlayPhase(warningDuration, false, warningColor);
 
         // 攻撃発生
         if (attackSprite != null)
             spriteRenderer.sprite = attackSprite;
 
-        spriteRenderer.color = attackColor;
         isAttackActive = true;
         attackCollider.enabled = true;
 
-        yield return new WaitForSeconds(attackDuration);
+        yield return PlayPhase(attackDuration, true, attackColor);
 
         // 攻撃終了
         isAttackActive = false;
@@ -115,6 +131,32 @@ public class DDoSG : MonoBehaviour
                 Debug.DrawLine(start, end, Color.green);
             }
         }
+    }
+
+    IEnumerator PlayPhase(float duration, bool active, Color fallbackColor)
+    {
+        if (effectMaterial == null)
+        {
+            spriteRenderer.color = fallbackColor;
+            yield return new WaitForSeconds(duration);
+            yield break;
+        }
+
+        spriteRenderer.color = Color.white;
+        float started = Time.time;
+        do
+        {
+            float progress = Mathf.Clamp01((Time.time - started) / Mathf.Max(duration, 0.001f));
+            effectMaterial.SetVector(AttackPhaseId, new Vector4(active ? 1f : 0f, progress, 0f, 0f));
+            yield return null;
+        }
+        while (Time.time - started < duration);
+    }
+
+    void OnDestroy()
+    {
+        if (effectMaterial != null)
+            Destroy(effectMaterial);
     }
 
     void OnTriggerEnter2D(Collider2D collision)

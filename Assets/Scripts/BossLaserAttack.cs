@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class BossLaserAttack : MonoBehaviour
 {
+    private const float RadialBeamVisualWidthRate = 0.65f;
+
     [Header("レーザーのPrefab")]
     public GameObject laserPrefab;
 
@@ -55,6 +57,7 @@ public class BossLaserAttack : MonoBehaviour
     private Coroutine attackRoutine;
 
     private Sprite warningSprite;
+    private readonly BossLaserVisual laserVisual = new();
 
     private List<GameObject> effects =
         new List<GameObject>();
@@ -77,6 +80,8 @@ public class BossLaserAttack : MonoBehaviour
             new Vector2(0.5f, 0.5f),
             texture.width
         );
+
+        laserVisual.Load();
     }
 
     void Update()
@@ -242,9 +247,14 @@ public class BossLaserAttack : MonoBehaviour
             );
         }
 
-        // ④ レーザーのダメージ判定
+        if (laserVisual.HasFrames)
+            yield return laserVisual.PlayStartup();
+
+        // ④ 全長になったレーザーのダメージ判定
         float elapsed = 0f;
         bool hasHitPlayer = false;
+        bool advancedLaserFrame = false;
+        laserVisual.ShowFullBeam();
 
         while (elapsed < laserDuration)
         {
@@ -299,7 +309,16 @@ public class BossLaserAttack : MonoBehaviour
             }
 
             yield return null;
+
+            if (!advancedLaserFrame && elapsed >= laserDuration * BossLaserVisual.FullBeamPulseStart && elapsed < laserDuration)
+            {
+                laserVisual.ShowFullBeamPulse();
+                advancedLaserFrame = true;
+            }
         }
+
+        if (laserVisual.HasFrames && !bossController.IsTransitioning && enemyHealth.hp > 0f)
+            yield return laserVisual.PlayAfterglow();
 
         // ⑤ 攻撃終了
         FinishAttack();
@@ -370,13 +389,15 @@ public class BossLaserAttack : MonoBehaviour
         if (sr != null && sr.sprite != null)
         {
             sr.sortingOrder = laserOrder;
+            laserVisual.Register(sr);
 
             Vector3 size = sr.sprite.bounds.size;
 
-            // レーザーの長さと太さを個別に設定する
+            // 放射状のビームは発射口付近で光が重ならないよう、表示幅を絞る。
+            // 予告と当たり判定には引き続き currentLaserWidth を使う。
             Vector3 scale = new Vector3(
                 currentLaserLength / size.x,
-                currentLaserWidth / size.y,
+                currentLaserWidth * RadialBeamVisualWidthRate / size.y,
                 1f
             );
 
@@ -528,6 +549,7 @@ public class BossLaserAttack : MonoBehaviour
         }
 
         effects.Clear();
+        laserVisual.ClearRenderers();
     }
 
     void FinishAttack()
@@ -563,5 +585,92 @@ public class BossLaserAttack : MonoBehaviour
 
         if (warningSprite != null)
             Destroy(warningSprite);
+
+        laserVisual.Dispose();
+    }
+}
+
+// 通常レーザーとDDoS直線攻撃で発射・維持・消滅の見せ方を揃える。
+internal sealed class BossLaserVisual
+{
+    public const float FullBeamPulseStart = 0.75f;
+
+    private readonly List<SpriteRenderer> renderers = new();
+    private Sprite[] frames;
+
+    public bool HasFrames => frames != null;
+
+    public void Load()
+    {
+        Texture2D sheet = Resources.Load<Texture2D>("BossLaserSheet");
+        if (sheet == null || sheet.width != 2172 || sheet.height != 724)
+            return;
+
+        int[] muzzlePositions = { 52, 38, 43, 45, 49, 51 };
+        frames = new Sprite[muzzlePositions.Length];
+        for (int i = 0; i < frames.Length; i++)
+        {
+            // 発射口を揃え、上下の透明な余白を除いて表示する。
+            frames[i] = Sprite.Create(
+                sheet,
+                new Rect(i * 362, 300, 362, 112),
+                new Vector2((181f + muzzlePositions[i] - 43f) / 362f, 0.5f),
+                100f,
+                0,
+                SpriteMeshType.FullRect
+            );
+        }
+    }
+
+    public void Register(SpriteRenderer renderer)
+    {
+        if (!HasFrames)
+            return;
+
+        renderer.sprite = frames[2];
+        renderers.Add(renderer);
+    }
+
+    public IEnumerator PlayStartup()
+    {
+        ShowFrame(0);
+        yield return new WaitForSeconds(0.015f);
+        ShowFrame(1);
+        yield return new WaitForSeconds(0.025f);
+    }
+
+    public void ShowFullBeam() => ShowFrame(2);
+
+    public void ShowFullBeamPulse() => ShowFrame(3);
+
+    public IEnumerator PlayAfterglow()
+    {
+        ShowFrame(4);
+        yield return new WaitForSeconds(0.025f);
+        ShowFrame(5);
+        yield return new WaitForSeconds(0.035f);
+    }
+
+    private void ShowFrame(int frame)
+    {
+        if (!HasFrames)
+            return;
+
+        foreach (SpriteRenderer renderer in renderers)
+        {
+            if (renderer != null)
+                renderer.sprite = frames[frame];
+        }
+    }
+
+    public void ClearRenderers() => renderers.Clear();
+
+    public void Dispose()
+    {
+        if (!HasFrames)
+            return;
+
+        foreach (Sprite frame in frames)
+            Object.Destroy(frame);
     }
 }
