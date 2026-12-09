@@ -20,10 +20,8 @@ public class PhishingItem : MonoBehaviour
     {
         if (hasTriggered) return;
 
-        WizardPlayerController player =
-            collision.GetComponentInParent<WizardPlayerController>();
-
-        if (player == null) return;
+        // バリアなどの子オブジェクトを拾得判定に含めない。
+        if (!collision.TryGetComponent<WizardPlayerController>(out var player)) return;
 
         hasTriggered = true;
         // パスキーの取得状況に応じた通知を表示
