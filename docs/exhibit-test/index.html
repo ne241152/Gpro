@@ -178,7 +178,7 @@
       script.onload = async () => {
         // GPRO_DATA_PARTS_V1: reassemble Unity's original compressed data.
         try {
-          const parts = [{"path": "Build/Gpro_exhibit_build.data.unityweb.part00", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part01", "size": 61546278}];
+          const parts = [{"path": "Build/Gpro_exhibit_build.data.unityweb.part00", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part01", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part02", "size": 7674232}];
           const blobs = [];
           for (const part of parts) {
             const response = await fetch(part.path, {cache: "no-store"});
@@ -188,7 +188,7 @@
             blobs.push(blob);
           }
           const allData = new Blob(blobs, {type: "application/octet-stream"});
-          if (allData.size !== 128655142) throw new Error("ゲームデータの合計サイズが一致しません");
+          if (allData.size !== 141891960) throw new Error("ゲームデータの合計サイズが一致しません");
           config.dataUrl = URL.createObjectURL(allData);
         } catch (error) {
           unityShowBanner("ゲームデータの取得に失敗しました: " + String(error), "error");
