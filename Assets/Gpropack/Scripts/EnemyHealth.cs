@@ -61,14 +61,17 @@ public class EnemyHealth : MonoBehaviour
                 return;
             }
 
-            //第二形態のボスを倒したらクリア画面を表示する
+            // 第二形態の撃破位置を、破棄前に演出へ渡す。
             if (boss != null)
             {
                 UIManager uiManager = FindFirstObjectByType<UIManager>();
 
                 if (uiManager != null)
                 {
-                    uiManager.ShowResult(true);
+                    defeated = true;
+                    uiManager.ShowBossVictory(transform.position);
+                    Destroy(gameObject);
+                    return;
                 }
             }
 

@@ -20,6 +20,8 @@ public class UIManager : MonoBehaviour
     public Sprite extraWithoutRiskImage;
     public Button[] skillButtons = System.Array.Empty<Button>();
 
+    private bool bossVictoryStarted;
+
     private int firstPhase3Card;
     private int[] displayedCards = { 1, 2, 3 };
     private Vector2[] originalCardPositions;
@@ -120,7 +122,7 @@ public class UIManager : MonoBehaviour
     // レベルアップ画面を表示
     public void ShowLevelUp(int phase)
     {
-        if (phase < 1 || phase > 4) return;
+        if (bossVictoryStarted || phase < 1 || phase > 4) return;
         hintPanel.SetActive(false);
         displayedCards = new[] { 1, 2, 3 };
         if (phase == 1)
@@ -239,9 +241,19 @@ public class UIManager : MonoBehaviour
         Time.timeScale = 1;
     }
 
+    public void ShowBossVictory(Vector3 bossPosition)
+    {
+        if (bossVictoryStarted) return;
+        bossVictoryStarted = true;
+        var prefab = Resources.Load<BossVictorySequence>("BossVictory/VictorySequence");
+        if (prefab != null) Instantiate(prefab).Begin(this, bossPosition);
+        else ShowResult(true);
+    }
+
     // クリアまたは失敗画面を表示
     public void ShowResult(bool isClear)
     {
+        if (bossVictoryStarted && !isClear) return;
         GameplayAudio.StopBattleMusic();
         resultPanel.SetActive(true);
         gameHUDPanel.SetActive(false);
