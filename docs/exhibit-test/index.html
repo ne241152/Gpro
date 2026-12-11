@@ -175,7 +175,25 @@
 
       var script = document.createElement("script");
       script.src = loaderUrl;
-      script.onload = () => {
+      script.onload = async () => {
+        // GPRO_DATA_PARTS_V1: reassemble Unity's original compressed data.
+        try {
+          const parts = [{"path": "Build/Gpro_exhibit_build.data.unityweb.part00", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part01", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part02", "size": 7674232}];
+          const blobs = [];
+          for (const part of parts) {
+            const response = await fetch(part.path, {cache: "no-store"});
+            if (!response.ok) throw new Error(part.path + ": HTTP " + response.status);
+            const blob = await response.blob();
+            if (blob.size !== part.size) throw new Error(part.path + ": サイズが一致しません");
+            blobs.push(blob);
+          }
+          const allData = new Blob(blobs, {type: "application/octet-stream"});
+          if (allData.size !== 141891960) throw new Error("ゲームデータの合計サイズが一致しません");
+          config.dataUrl = URL.createObjectURL(allData);
+        } catch (error) {
+          unityShowBanner("ゲームデータの取得に失敗しました: " + String(error), "error");
+          return;
+        }
         createUnityInstance(canvas, config, (progress) => {
           document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
               }).then((unityInstance) => {

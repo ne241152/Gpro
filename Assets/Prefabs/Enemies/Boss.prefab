@@ -148,12 +148,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0b4e4f300c7e43e5948a5789b40a444, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  hp: 150
+  hp: 550
   expPrefab: {fileID: 0}
   expDropChance: 0.5
   knockbackDistance: 0.18
   knockbackDuration: 0.08
   flashDuration: 0.1
+  wizardBossDamageMultiplier: 0.3
 --- !u!114 &5943880988535285498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -166,8 +167,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd2c16d0345ea4ff2ab17d94f3906658, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
-  firstPhaseMaxHp: 150
-  secondPhaseMaxHp: 250
+  firstPhaseMaxHp: 550
+  secondPhaseMaxHp: 750
   hpRecoveryDuration: 3
   secondPhaseColor: {r: 0.9716981, g: 0.03208439, b: 0.87697077, a: 1}
   secondPhaseScale: {x: 0.35, y: 0.35, z: 0.35}
@@ -220,7 +221,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossTeleport
   teleportEffectPrefab: {fileID: 4231553561832933744, guid: f7c9942b8f06d42b6a400ca5a45def5b, type: 3}
-  teleportInterval: 1
   teleportDistance: 5
   minimumMoveDistance: 2
   warningTime: 0.5
@@ -242,8 +242,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossLaserAttack
   laserPrefab: {fileID: 3818080536297349597, guid: b5ce0f420e26541d5b96ee1e8d937ddb, type: 3}
   laserCount: 6
-  attackInterval: 5
-  firstAttackDelay: 3
   laserLength: 8
   laserWidth: 0.7
   startOffset: 0.7
@@ -279,10 +277,8 @@ MonoBehaviour:
   hpGemTravelTime: 0.4
   hpAbsorbRate: 1
   hpGemOrder: 12
-  attackInterval: 7
-  firstAttackDelay: 4
-  areaRadius: 1.8
-  placementDistance: 5.5
+  areaRadius: 2.1
+  placementDistance: 6.5
   bindDuration: 1
   damageInterval: 0.5
   barrierKnockbackDistance: 1.5
@@ -295,7 +291,7 @@ MonoBehaviour:
   secondPhaseWarningTime: 1
   secondPhaseDuration: 4
   magicCircleOrder: 7
-  sludgeOrder: 11
+  sludgeOrder: 8
 --- !u!114 &2390920538212517251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -379,7 +375,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7648d012f9db7491abe69ef7f759abe4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBruteForceAttack
-  bulletPrefab: {fileID: 1434521053049399472, guid: 17d1eefa08107478580d82fb5a54b93c, type: 3}
+  bulletPrefab: {fileID: 4023290647223390859, guid: 9bdf03a21f45443d3b8ac59f1a491c5d, type: 3}
   bulletCount: 7
   spreadAngle: 120
   secondPhaseBulletCount: 11
@@ -400,8 +396,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPhishingAttack
   fakeItemPrefabs:
   - {fileID: 1274059503902071151, guid: b5085cf005ef54fa09320521a7ece51d, type: 3}
-  - {fileID: 3122806936598199333, guid: b96e0bebc38724937b2e37dd6f81f7eb, type: 3}
-  - {fileID: 460001942372589980, guid: a630eda285d544cd0ad8cff0bbac19f0, type: 3}
+  - {fileID: 1496566657388803146, guid: a528951908ee24e178e41d21a0795b3a, type: 3}
+  - {fileID: 4457673706848629589, guid: 5d7503caa13bb461abce48b335485b33, type: 3}
   itemCount: 7
   minSpawnDistance: 5
   maxSpawnDistance: 15
@@ -448,7 +444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossDDoSGAttack
   ddosGPrefab: {fileID: 7192966217095709053, guid: 3025bd5d5a8724ff7aa26d783e41dfbd, type: 3}
-  attackWidth: 20
+  attackWidth: 25
 --- !u!114 &3753618139603849728
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -50,6 +50,7 @@ public class BossDDoSLineAttack : MonoBehaviour
     private Coroutine attackRoutine;
 
     private Sprite warningSprite;
+    private readonly BossLaserVisual laserVisual = new();
 
     private List<GameObject> effects =
         new List<GameObject>();
@@ -73,6 +74,8 @@ public class BossDDoSLineAttack : MonoBehaviour
             new Vector2(0.5f, 0.5f),
             texture.width
         );
+
+        laserVisual.Load();
     }
 
     void Update()
@@ -187,9 +190,14 @@ public class BossDDoSLineAttack : MonoBehaviour
         // ③ 同じ位置にレーザーを表示
         CreateLaser(center, angle, currentLaserWidth);
 
-        // ④ ダメージ判定
+        if (laserVisual.HasFrames)
+            yield return laserVisual.PlayStartup();
+
+        // ④ 全長になったビームのダメージ判定
         float elapsed = 0f;
         bool hasHitPlayer = false;
+        bool advancedLaserFrame = false;
+        laserVisual.ShowFullBeam();
 
         while (elapsed < laserDuration)
         {
@@ -218,7 +226,16 @@ public class BossDDoSLineAttack : MonoBehaviour
             }
 
             yield return null;
+
+            if (!advancedLaserFrame && elapsed >= laserDuration * BossLaserVisual.FullBeamPulseStart && elapsed < laserDuration)
+            {
+                laserVisual.ShowFullBeamPulse();
+                advancedLaserFrame = true;
+            }
         }
+
+        if (laserVisual.HasFrames && !ShouldCancelAttack())
+            yield return laserVisual.PlayAfterglow();
 
         // ⑤ 攻撃終了
         FinishAttack();
@@ -283,6 +300,7 @@ public class BossDDoSLineAttack : MonoBehaviour
             laser.GetComponent<SpriteRenderer>();
 
         sr.sortingOrder = laserOrder;
+        laserVisual.Register(sr);
 
         Vector3 size = sr.sprite.bounds.size;
 
@@ -464,6 +482,7 @@ public class BossDDoSLineAttack : MonoBehaviour
         }
 
         effects.Clear();
+        laserVisual.ClearRenderers();
     }
 
     // 攻撃終了
@@ -501,5 +520,7 @@ public class BossDDoSLineAttack : MonoBehaviour
 
         if (warningSprite != null)
             Destroy(warningSprite);
+
+        laserVisual.Dispose();
     }
 }
