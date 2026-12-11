@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: e530903f4d6e24a7d96d654bfcb9530f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1791158238598898796
+    second: boss_explotion_alien_0
+  - first:
+      213: 853904177462730794
+    second: boss_explotion_alien_1
+  - first:
+      213: -2350533244995665887
+    second: boss_explotion_alien_2
+  - first:
+      213: -6845786404113790018
+    second: boss_explotion_alien_3
+  - first:
+      213: -6369846757358087630
+    second: boss_explotion_alien_4
+  - first:
+      213: 3699792890779036484
+    second: boss_explotion_alien_5
+  - first:
+      213: 1597010581897568180
+    second: boss_explotion_alien_6
+  - first:
+      213: -2217562412597932532
+    second: boss_explotion_alien_7
+  - first:
+      213: -5744818792793282771
+    second: boss_explotion_alien_8
+  - first:
+      213: -7264094135398328914
+    second: boss_explotion_alien_9
+  - first:
+      213: 833832474057207490
+    second: boss_explotion_alien_10
+  - first:
+      213: 9018589246805666116
+    second: boss_explotion_alien_11
+  - first:
+      213: 6572727267468525319
+    second: boss_explotion_alien_12
+  - first:
+      213: -1562996038196653698
+    second: boss_explotion_alien_13
+  - first:
+      213: 1272068876055061373
+    second: boss_explotion_alien_14
+  - first:
+      213: -2647981082756329140
+    second: boss_explotion_alien_15
+  - first:
+      213: 8925298401878071002
+    second: boss_explotion_alien_16
+  - first:
+      213: 5164982825625747333
+    second: boss_explotion_alien_17
+  - first:
+      213: 5205817300858689465
+    second: boss_explotion_alien_18
+  - first:
+      213: -5386560595316224931
+    second: boss_explotion_alien_19
+  - first:
+      213: -4017406468155649314
+    second: boss_explotion_alien_20
+  - first:
+      213: -1832299681112323087
+    second: boss_explotion_alien_21
+  - first:
+      213: 5505000054443895879
+    second: boss_explotion_alien_22
+  - first:
+      213: -3523732484823818279
+    second: boss_explotion_alien_23
+  - first:
+      213: -5346231862370341766
+    second: boss_explotion_alien_24
+  - first:
+      213: 7723232813941625865
+    second: boss_explotion_alien_25
+  - first:
+      213: -2684614103440172029
+    second: boss_explotion_alien_26
+  - first:
+      213: 4767155191859322694
+    second: boss_explotion_alien_27
+  - first:
+      213: 1019803604219204144
+    second: boss_explotion_alien_28
+  - first:
+      213: -2620751784731185680
+    second: boss_explotion_alien_29
+  - first:
+      213: 8957488910416111216
+    second: boss_explotion_alien_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_explotion_alien_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1245
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b5ccb62178427e0800000000000000
+      internalID: -1791158238598898796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_1
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1223
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2063e1435da9db00800000000000000
+      internalID: 853904177462730794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_2
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1207
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1208943a77a316fd0800000000000000
+      internalID: -2350533244995665887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1181
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb49963981eef0a0800000000000000
+      internalID: -6845786404113790018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_4
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1191
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2325ff18f12c997a0800000000000000
+      internalID: -6369846757358087630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_5
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1130
+        width: 95
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b6665280e485330800000000000000
+      internalID: 3699792890779036484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1040
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf5b84b9a8b92610800000000000000
+      internalID: 1597010581897568180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1040
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e87d12cb2a931e0800000000000000
+      internalID: -2217562412597932532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_8
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1043
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27619ccebd4640b0800000000000000
+      internalID: -5744818792793282771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_9
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1042
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea59594eed0c03b90800000000000000
+      internalID: -7264094135398328914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 992
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce6d52a73e529b00800000000000000
+      internalID: 833832474057207490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_11
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 967
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449620f2327782d70800000000000000
+      internalID: 9018589246805666116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_12
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 885
+        width: 93
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f3cfe30a4073b50800000000000000
+      internalID: 6572727267468525319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_13
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 882
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7112f5626f1f4ae0800000000000000
+      internalID: -1562996038196653698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_14
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 791
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73a71f27eb47a110800000000000000
+      internalID: 1272068876055061373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_15
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 801
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41da5e1c3b704bd0800000000000000
+      internalID: -2647981082756329140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_16
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 808
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6dd46bb970ddb70800000000000000
+      internalID: 8925298401878071002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 767
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f7a60c384bda740800000000000000
+      internalID: 5164982825625747333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_18
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 763
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7d347e047ce3840800000000000000
+      internalID: 5205817300858689465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_19
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 606
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c4f038da71f35b0800000000000000
+      internalID: -5386560595316224931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_20
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 642
+        width: 83
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2d9333a1e4f38c0800000000000000
+      internalID: -4017406468155649314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_21
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 497
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb0d31e52d5296e0800000000000000
+      internalID: -1832299681112323087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_22
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 535
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c62adf160b56c40800000000000000
+      internalID: 5505000054443895879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_23
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 212
+        width: 109
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df529e79ff291fc0800000000000000
+      internalID: -3523732484823818279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c6a8c527e5ec5b0800000000000000
+      internalID: -5346231862370341766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_25
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 113
+        width: 110
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90491a8235f6e2b60800000000000000
+      internalID: 7723232813941625865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_26
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 19
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cd17552b55ebad0800000000000000
+      internalID: -2684614103440172029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_27
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 13
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f1fe7b366582240800000000000000
+      internalID: 4767155191859322694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_28
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 19
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032162299f1172e00800000000000000
+      internalID: 1019803604219204144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_29
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 30
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd60aa132831abd0800000000000000
+      internalID: -2620751784731185680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_alien_30
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 11
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0766ad884b46f4c70800000000000000
+      internalID: 8957488910416111216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_explotion_alien_0: -1791158238598898796
+      boss_explotion_alien_1: 853904177462730794
+      boss_explotion_alien_10: 833832474057207490
+      boss_explotion_alien_11: 9018589246805666116
+      boss_explotion_alien_12: 6572727267468525319
+      boss_explotion_alien_13: -1562996038196653698
+      boss_explotion_alien_14: 1272068876055061373
+      boss_explotion_alien_15: -2647981082756329140
+      boss_explotion_alien_16: 8925298401878071002
+      boss_explotion_alien_17: 5164982825625747333
+      boss_explotion_alien_18: 5205817300858689465
+      boss_explotion_alien_19: -5386560595316224931
+      boss_explotion_alien_2: -2350533244995665887
+      boss_explotion_alien_20: -4017406468155649314
+      boss_explotion_alien_21: -1832299681112323087
+      boss_explotion_alien_22: 5505000054443895879
+      boss_explotion_alien_23: -3523732484823818279
+      boss_explotion_alien_24: -5346231862370341766
+      boss_explotion_alien_25: 7723232813941625865
+      boss_explotion_alien_26: -2684614103440172029
+      boss_explotion_alien_27: 4767155191859322694
+      boss_explotion_alien_28: 1019803604219204144
+      boss_explotion_alien_29: -2620751784731185680
+      boss_explotion_alien_3: -6845786404113790018
+      boss_explotion_alien_30: 8957488910416111216
+      boss_explotion_alien_4: -6369846757358087630
+      boss_explotion_alien_5: 3699792890779036484
+      boss_explotion_alien_6: 1597010581897568180
+      boss_explotion_alien_7: -2217562412597932532
+      boss_explotion_alien_8: -5744818792793282771
+      boss_explotion_alien_9: -7264094135398328914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
