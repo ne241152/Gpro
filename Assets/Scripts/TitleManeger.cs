@@ -15,12 +15,14 @@ public class TitleManeger : MonoBehaviour
 
     public void OpenHowToPlay()
     {
+        PlayTitleClick();
         howToPlayPanel.SetActive(true);
         webSiteButton.SetActive(false);
     }
 
     public void CloseHowToPlay()
     {
+        PlayTitleClick();
         howToPlayPanel.SetActive(false);
         webSiteButton.SetActive(true);
     }
@@ -33,17 +35,21 @@ public class TitleManeger : MonoBehaviour
         StartCoroutine(PlayStartClickAndLoadStory());
     }
 
-    private IEnumerator PlayStartClickAndLoadStory()
+    private AudioClip PlayTitleClick()
     {
         // Inspector の割り当てが空の場合は、同梱のクリック音を使う。
-        AudioClip clip = startClickClip != null
-            ? startClickClip
-            : Resources.Load<AudioClip>("GameplaySounds/StartClick");
+        if (startClickClip == null)
+            startClickClip = Resources.Load<AudioClip>("GameplaySounds/StartClick");
 
+        GameplayAudio.PlaySceneTransitionSound(startClickClip);
+        return startClickClip;
+    }
+
+    private IEnumerator PlayStartClickAndLoadStory()
+    {
+        AudioClip clip = PlayTitleClick();
         if (clip != null)
         {
-            GameplayAudio.PlaySceneTransitionSound(clip);
-
             // タイトルで時間が停止していても、クリック音の冒頭を鳴らしてから画面を読み込む。
             yield return new WaitForSecondsRealtime(Mathf.Min(StartClickLeadTime, clip.length));
         }

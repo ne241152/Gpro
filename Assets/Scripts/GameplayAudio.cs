@@ -11,6 +11,7 @@ public enum GameplaySound
 
 public static class GameplayAudio
 {
+    private const float ButtonClickGain = 1.2f;
     private static readonly Dictionary<GameplaySound, AudioClip> clips = new();
     private static readonly Dictionary<GameplaySound, int> lastPlayedFrame = new();
     private static AudioSource soundSource;
@@ -20,10 +21,10 @@ public static class GameplayAudio
     public static void StartBattleMusic()
     {
         // キャラクター選択後、通常戦が始まるときに流す BGM。
-        PlayMusic(Resources.Load<AudioClip>("GameplayMusic/The_Pocket_Riddle"));
+        PlayMusic(Resources.Load<AudioClip>("GameplayMusic/Champion_s_Joyride"), volume: 0.15f);
     }
 
-    public static void PlayMusic(AudioClip clip)
+    public static void PlayMusic(AudioClip clip, float volume = 0.30f)
     {
         if (clip == null) return;
 
@@ -31,9 +32,9 @@ public static class GameplayAudio
         {
             musicSource = CreateSource("Battle Music");
             musicSource.loop = true;
-            musicSource.volume = 0.30f;
         }
 
+        musicSource.volume = volume;
         if (musicSource.clip == clip && musicSource.isPlaying) return;
 
         // 同じ AudioSource で曲を切り替え、通常戦とボス戦の BGM が重ならないようにする。
@@ -62,7 +63,7 @@ public static class GameplayAudio
             Object.DontDestroyOnLoad(transitionSoundSource.gameObject);
         }
 
-        transitionSoundSource.PlayOneShot(clip, volumeScale);
+        transitionSoundSource.PlayOneShot(clip, volumeScale * ButtonClickGain);
     }
 
     public static void Play(GameplaySound sound)
