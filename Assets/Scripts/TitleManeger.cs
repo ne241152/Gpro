@@ -7,6 +7,7 @@ public class TitleManeger : MonoBehaviour
     private const float StartClickLeadTime = 0.2f;
 
     [SerializeField] private GameObject howToPlayPanel;
+    [SerializeField] private GameObject webSiteButton;
 
     // SampleScene の TitleManager を選択して、Inspector でクリック音を割り当てる。
     [SerializeField] private AudioClip startClickClip;
@@ -15,11 +16,13 @@ public class TitleManeger : MonoBehaviour
     public void OpenHowToPlay()
     {
         howToPlayPanel.SetActive(true);
+        webSiteButton.SetActive(false);
     }
 
     public void CloseHowToPlay()
     {
         howToPlayPanel.SetActive(false);
+        webSiteButton.SetActive(true);
     }
 
     public void GoToSelectScene()

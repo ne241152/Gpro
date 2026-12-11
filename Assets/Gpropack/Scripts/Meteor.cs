@@ -72,14 +72,14 @@ public class Meteor : MonoBehaviour
         // 当たった敵には必ず当て、着弾した点の周りの敵にもまとめて当てる
         HashSet<EnemyHealth> damaged = new HashSet<EnemyHealth>();
         EnemyHealth enemyHealth = collision.GetComponent<EnemyHealth>();
-        if (enemyHealth != null && damaged.Add(enemyHealth)) enemyHealth.TakeDamage(hitDamage);
+        if (enemyHealth != null && damaged.Add(enemyHealth)) enemyHealth.TakeDamage(hitDamage, true);
         if (splashRadius > 0f)
         {
             foreach (Collider2D other in Physics2D.OverlapCircleAll(transform.position, splashRadius))
             {
                 if (!other.CompareTag("Enemy")) continue;
                 EnemyHealth nearby = other.GetComponentInParent<EnemyHealth>();
-                if (nearby != null && damaged.Add(nearby)) nearby.TakeDamage(hitDamage);
+                if (nearby != null && damaged.Add(nearby)) nearby.TakeDamage(hitDamage, true);
             }
         }
 

@@ -1,16 +1,28 @@
 fileFormatVersion: 2
-guid: 1732cc71fc6444cefabe4c9743db3a7b
+guid: 9c4fbab9bf112458ea2bd7e040e53259
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4000764585088517710
-    second: DDOS_G_kari_0
+      213: 8285806952478210825
+    second: boss_explotion_hero_0
   - first:
-      213: -2705927993145634112
-    second: DDOS_G_kari_1
+      213: -5720854290680151634
+    second: boss_explotion_hero_1
   - first:
-      213: 6400373220097304112
-    second: DDOS_G_kari_2
+      213: -2811994422740379659
+    second: boss_explotion_hero_2
+  - first:
+      213: 3826401940123405144
+    second: boss_explotion_hero_3
+  - first:
+      213: -5442314646510345895
+    second: boss_explotion_hero_4
+  - first:
+      213: -4754520520410028018
+    second: boss_explotion_hero_5
+  - first:
+      213: -1950732077605276358
+    second: boss_explotion_hero_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -81,7 +93,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,13 +118,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DDOS_G_kari_0
+      name: boss_explotion_hero_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1252
-        height: 1233
+        width: 1209
+        height: 1222
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,20 +133,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e460a247132958730800000000000000
-      internalID: 4000764585088517710
+      spriteID: 90bfcefe5891df270800000000000000
+      internalID: 8285806952478210825
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_1
+      name: boss_explotion_hero_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 858
-        width: 5
-        height: 23
+        x: 687
+        y: 1164
+        width: 73
+        height: 40
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,20 +155,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0c2d4cca3dc927ad0800000000000000
-      internalID: -2705927993145634112
+      spriteID: ea18d3045517b90b0800000000000000
+      internalID: -5720854290680151634
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DDOS_G_kari_2
+      name: boss_explotion_hero_2
       rect:
         serializedVersion: 2
-        x: 559
-        y: 0
-        width: 63
-        height: 18
+        x: 52
+        y: 609
+        width: 46
+        height: 36
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,8 +177,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 036a2d57881b2d850800000000000000
-      internalID: 6400373220097304112
+      spriteID: 5f71e2a98f9c9f8d0800000000000000
+      internalID: -2811994422740379659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_hero_3
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 644
+        width: 87
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bcbe89a4c1a1530800000000000000
+      internalID: 3826401940123405144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_hero_4
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 302
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95168d2e9a30974b0800000000000000
+      internalID: -5442314646510345895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_hero_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08a7a7f6cc840eb0800000000000000
+      internalID: -4754520520410028018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_explotion_hero_6
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 15
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35b066c28b9de4e0800000000000000
+      internalID: -1950732077605276358
       vertices: []
       indices: 
       edges: []
@@ -185,9 +285,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DDOS_G_kari_0: 4000764585088517710
-      DDOS_G_kari_1: -2705927993145634112
-      DDOS_G_kari_2: 6400373220097304112
+      boss_explotion_hero_0: 8285806952478210825
+      boss_explotion_hero_1: -5720854290680151634
+      boss_explotion_hero_2: -2811994422740379659
+      boss_explotion_hero_3: 3826401940123405144
+      boss_explotion_hero_4: -5442314646510345895
+      boss_explotion_hero_5: -4754520520410028018
+      boss_explotion_hero_6: -1950732077605276358
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

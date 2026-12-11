@@ -5,6 +5,8 @@ using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
+    private const float BiometricAttackBonusPercent = 50f;
+
     [Header("Panels")]
     public GameObject titlePanel;
     public GameObject gameHUDPanel;
@@ -19,6 +21,8 @@ public class UIManager : MonoBehaviour
     public Sprite extraWithoutCompanionImage;
     public Sprite extraWithoutRiskImage;
     public Button[] skillButtons = System.Array.Empty<Button>();
+
+    private bool bossVictoryStarted;
 
     private int firstPhase3Card;
     private int[] displayedCards = { 1, 2, 3 };
@@ -120,7 +124,7 @@ public class UIManager : MonoBehaviour
     // レベルアップ画面を表示
     public void ShowLevelUp(int phase)
     {
-        if (phase < 1 || phase > 4) return;
+        if (bossVictoryStarted || phase < 1 || phase > 4) return;
         hintPanel.SetActive(false);
         displayedCards = new[] { 1, 2, 3 };
         if (phase == 1)
@@ -191,8 +195,8 @@ public class UIManager : MonoBehaviour
                         player.EnableDelayBomb();
                         break;
                     case 2:
-                        player.IncreaseAttackPowerPercent(50f);
-                        player.IncreaseAttackSpeed(50f);
+                        player.IncreaseAttackPowerPercent(BiometricAttackBonusPercent);
+                        player.IncreaseAttackSpeed(BiometricAttackBonusPercent);
                         player.IncreaseMoveSpeed(50f);
                         player.EnableBiometric();
                         break;
@@ -239,9 +243,19 @@ public class UIManager : MonoBehaviour
         Time.timeScale = 1;
     }
 
+    public void ShowBossVictory(Vector3 bossPosition)
+    {
+        if (bossVictoryStarted) return;
+        bossVictoryStarted = true;
+        var prefab = Resources.Load<BossVictorySequence>("BossVictory/VictorySequence");
+        if (prefab != null) Instantiate(prefab).Begin(this, bossPosition);
+        else ShowResult(true);
+    }
+
     // クリアまたは失敗画面を表示
     public void ShowResult(bool isClear)
     {
+        if (bossVictoryStarted && !isClear) return;
         GameplayAudio.StopBattleMusic();
         resultPanel.SetActive(true);
         gameHUDPanel.SetActive(false);
@@ -313,6 +327,12 @@ public class UIManager : MonoBehaviour
 
         surveyButton.gameObject.SetActive(true);
         exitButton.gameObject.SetActive(true);
+    }
+
+    // Webサイトを開く
+    public void OpenWebsite()
+    {
+        Application.OpenURL("https://project.ne.senshu-u.ac.jp/2026/24/");
     }
 
     public void OpenSurvey()
@@ -403,7 +423,7 @@ public class UIManager : MonoBehaviour
                             "記憶や入力の手間を一切省いた\n" +
                             "一瞬の判断が、圧倒的な速度を生む。\n\n" +
                             "<color=#FF0000>効果</color>\n" +
-                            "攻撃力・攻撃速度 <color=#FFFF00>+50%</color>\n" +
+                            $"攻撃力・攻撃速度 <color=#FFFF00>+{BiometricAttackBonusPercent}%</color>\n" +
                             "生体非対応の敵には<color=#00BFFF>無効</color>";
                         //hintText.text = "【生体認証】\n\n指紋や顔などの身体的な特徴を使って本人確認を行う技術です。\nパスワード入力が不要で素早く認証できますが、端末の対応状況や利用環境によっては認証できない場合もあります。";
                         break;

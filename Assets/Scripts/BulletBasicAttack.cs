@@ -47,6 +47,7 @@ public class BulletBasicAttack : BasicAttack
         GameObject b = Instantiate(player.bulletPrefab, origin, Quaternion.identity);
         SpectralAppearance.Apply(b, opacity);
         b.GetComponent<Bullet>().damage = player.EffectiveAttackPower * damageMultiplier;
+        b.GetComponent<Bullet>().isWizardAttack = true;
         Vector2 dir = (nearest.transform.position - origin).normalized;
         b.GetComponent<Rigidbody2D>().linearVelocity = dir * bulletSpeed;
         return true;

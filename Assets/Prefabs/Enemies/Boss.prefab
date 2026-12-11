@@ -148,12 +148,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0b4e4f300c7e43e5948a5789b40a444, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  hp: 150
+  hp: 550
   expPrefab: {fileID: 0}
   expDropChance: 0.5
   knockbackDistance: 0.18
   knockbackDuration: 0.08
   flashDuration: 0.1
+  wizardBossDamageMultiplier: 0.3
 --- !u!114 &5943880988535285498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -166,8 +167,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd2c16d0345ea4ff2ab17d94f3906658, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
-  firstPhaseMaxHp: 150
-  secondPhaseMaxHp: 250
+  firstPhaseMaxHp: 550
+  secondPhaseMaxHp: 750
   hpRecoveryDuration: 3
   secondPhaseColor: {r: 0.9716981, g: 0.03208439, b: 0.87697077, a: 1}
   secondPhaseScale: {x: 0.35, y: 0.35, z: 0.35}
@@ -276,8 +277,8 @@ MonoBehaviour:
   hpGemTravelTime: 0.4
   hpAbsorbRate: 1
   hpGemOrder: 12
-  areaRadius: 1.8
-  placementDistance: 5.5
+  areaRadius: 2.1
+  placementDistance: 6.5
   bindDuration: 1
   damageInterval: 0.5
   barrierKnockbackDistance: 1.5
@@ -290,7 +291,7 @@ MonoBehaviour:
   secondPhaseWarningTime: 1
   secondPhaseDuration: 4
   magicCircleOrder: 7
-  sludgeOrder: 11
+  sludgeOrder: 8
 --- !u!114 &2390920538212517251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443,7 +444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossDDoSGAttack
   ddosGPrefab: {fileID: 7192966217095709053, guid: 3025bd5d5a8724ff7aa26d783e41dfbd, type: 3}
-  attackWidth: 20
+  attackWidth: 25
 --- !u!114 &3753618139603849728
 MonoBehaviour:
   m_ObjectHideFlags: 0

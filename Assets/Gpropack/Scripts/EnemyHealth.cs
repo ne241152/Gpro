@@ -10,6 +10,11 @@ public class EnemyHealth : MonoBehaviour
     public float knockbackDuration = 0.08f;
     public float flashDuration = 0.1f;
 
+    [Header("ボス戦のダメージ補正")]
+    [Tooltip("魔法使いがボスに与えるダメージの倍率")]
+    [Range(0f, 1f)]
+    public float wizardBossDamageMultiplier = 0.7f;
+
     private SpriteRenderer spriteRenderer;
     private Color originalColor;
     private EnemyMove movement;
@@ -37,9 +42,20 @@ public class EnemyHealth : MonoBehaviour
         if (spriteRenderer != null) spriteRenderer.color = originalColor;
     }
 
-    public void TakeDamage(float damage)
+    public void TakeDamage(float damage, bool isWizardAttack = false)
     {
         if (defeated || invulnerable || damage <= 0) return;
+
+        // 魔法使い固有の攻撃がボスに命中した場合のみ補正
+        if (isWizardAttack &&
+            GetComponent<BossController>() != null &&
+            PlayerPrefs.GetInt("SelectedCharacterID", 0) == 0)
+        {
+            damage *= wizardBossDamageMultiplier;
+        }
+
+        if (damage <= 0f) return;
+
         GameManager spawnManager = movement != null ? movement.spawnManager : null;
         if (spawnManager != null && spawnManager.IsOneHitKillActive)
             hp = 0f;
@@ -61,14 +77,17 @@ public class EnemyHealth : MonoBehaviour
                 return;
             }
 
-            //第二形態のボスを倒したらクリア画面を表示する
+            // 第二形態の撃破位置を、破棄前に演出へ渡す。
             if (boss != null)
             {
                 UIManager uiManager = FindFirstObjectByType<UIManager>();
 
                 if (uiManager != null)
                 {
-                    uiManager.ShowResult(true);
+                    defeated = true;
+                    uiManager.ShowBossVictory(transform.position);
+                    Destroy(gameObject);
+                    return;
                 }
             }
 
