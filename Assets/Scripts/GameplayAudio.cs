@@ -19,7 +19,8 @@ public static class GameplayAudio
 
     public static void StartBattleMusic()
     {
-        PlayMusic(Resources.Load<AudioClip>("GameplayMusic/Battle"));
+        // キャラクター選択後、通常戦が始まるときに流す BGM。
+        PlayMusic(Resources.Load<AudioClip>("GameplayMusic/The_Pocket_Riddle"));
     }
 
     public static void PlayMusic(AudioClip clip)
