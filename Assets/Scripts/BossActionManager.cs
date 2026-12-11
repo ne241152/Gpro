@@ -39,6 +39,17 @@ public class BossActionManager : MonoBehaviour
     [Header("ボス出現後の待機時間")]
     public float initialDelay = 1f;
 
+    [Header("ボスの攻撃ボイス")]
+    [Range(0f, 1f)] public float voiceVolume = 0.85f;
+
+    private AudioSource voiceSource;
+    private AudioClip giantGVoice;
+    private AudioClip beamVoice;
+    private AudioClip healVoice;
+    private AudioClip phishingVoice;
+    private AudioClip barrageVoice;
+    private AudioClip pendingVoice;
+
     // 攻撃ごとの抽選の重み
     [System.Serializable]
     public class AttackWeights
@@ -130,7 +141,49 @@ public class BossActionManager : MonoBehaviour
 
         bossDDoSGAttack = GetComponent<BossDDoSGAttack>();
 
+        voiceSource = gameObject.AddComponent<AudioSource>();
+        voiceSource.playOnAwake = false;
+        voiceSource.spatialBlend = 0f;
+        giantGVoice = Resources.Load<AudioClip>("GameplaySounds/BossGiantG");
+        beamVoice = Resources.Load<AudioClip>("GameplaySounds/BossBeam");
+        healVoice = Resources.Load<AudioClip>("GameplaySounds/BossHeal");
+        phishingVoice = Resources.Load<AudioClip>("GameplaySounds/BossPhishing");
+        barrageVoice = Resources.Load<AudioClip>("GameplaySounds/BossBarrage");
+
         timer = initialDelay;
+    }
+
+    void PlayAttackVoice(BossAction action)
+    {
+        AudioClip clip = action switch
+        {
+            BossAction.DDoSG => giantGVoice,
+            BossAction.Laser or BossAction.DDoSLine => beamVoice,
+            BossAction.Area => healVoice,
+            BossAction.Phishing => phishingVoice,
+            BossAction.Fan or BossAction.Random => barrageVoice,
+            _ => null
+        };
+
+        if (clip == null) return;
+
+        // 第二形態の連続攻撃でも、先のセリフを最後まで再生する。
+        if (voiceSource.isPlaying)
+            pendingVoice = clip;
+        else
+            voiceSource.PlayOneShot(clip, voiceVolume);
+    }
+
+    void StopVoice()
+    {
+        pendingVoice = null;
+        if (voiceSource != null && voiceSource.isPlaying)
+            voiceSource.Stop();
+    }
+
+    void OnDisable()
+    {
+        StopVoice();
     }
 
     void Update()
@@ -143,6 +196,7 @@ public class BossActionManager : MonoBehaviour
         if (bossController.IsTransitioning ||
             enemyHealth.hp <= 0f)
         {
+            StopVoice();
             timer = initialDelay;
             actionIndex = 0;
             wasBusy = false;
@@ -150,7 +204,11 @@ public class BossActionManager : MonoBehaviour
         }
 
         if (Time.timeScale == 0f)
+        {
+            if (playerController == null || playerController.hp <= 0)
+                StopVoice();
             return;
+        }
 
         // プレイヤーを取得
         if (playerController == null)
@@ -169,7 +227,16 @@ public class BossActionManager : MonoBehaviour
         // プレイヤーがいない・死亡している場合
         if (playerController == null ||
             playerController.hp <= 0)
+        {
+            StopVoice();
             return;
+        }
+
+        if (pendingVoice != null && !voiceSource.isPlaying)
+        {
+            voiceSource.PlayOneShot(pendingVoice, voiceVolume);
+            pendingVoice = null;
+        }
 
         bool secondPhase =
             bossController.IsSecondPhase;
@@ -224,6 +291,7 @@ public class BossActionManager : MonoBehaviour
 
         if (started)
         {
+            PlayAttackVoice(nextAction);
             wasBusy = true;
 
             if (actionMode == ActionMode.Normal)
