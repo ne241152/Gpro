@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | My project (3)</title>
+    <title>Gpro 展示版</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   <style>
@@ -84,6 +84,9 @@
       </div>
     </div>
     <script>
+      if (new URLSearchParams(window.location.search).get("delivery") === "github") {
+        window.location.replace("./index-standard.html" + window.location.search + window.location.hash);
+      } else {
       var canvas = document.querySelector("#unity-canvas");
       // 縦向き案内に触れても、iOS Safariのページが引きずられないようにする。
       document.getElementById("gpro-rotate-notice").addEventListener(
@@ -115,14 +118,14 @@
         updateBannerVisibility();
       }
 
-      var buildUrl = "Build";
-      var buildVersion = "?v=77e06ff";
-      var loaderUrl = buildUrl + "/Gpro_exhibit_build.loader.js" + buildVersion;
+      var buildUrl = "https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d";
+      var buildVersion = "";
+      var loaderUrl = buildUrl + "/Gpro_exhibit_build_light_build.loader.js" + buildVersion;
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Gpro_exhibit_build.data.unityweb",
-        frameworkUrl: buildUrl + "/Gpro_exhibit_build.framework.js.unityweb" + buildVersion,
-        codeUrl: buildUrl + "/Gpro_exhibit_build.wasm.unityweb" + buildVersion,
+        dataUrl: buildUrl + "/Gpro_exhibit_build_light_build.data.unityweb",
+        frameworkUrl: buildUrl + "/Gpro_exhibit_build_light_build.framework.js.unityweb" + buildVersion,
+        codeUrl: buildUrl + "/Gpro_exhibit_build_light_build.wasm.unityweb" + buildVersion,
         // Do not persist the temporary, unique Blob URL in Unity’s IndexedDB cache.
         cacheControl: function(url) { return /\.bundle(?:\?|$)/.test(url) ? "must-revalidate" : "no-store"; },
         streamingAssetsUrl: "StreamingAssets",
@@ -178,6 +181,7 @@
       document.querySelector("#unity-loading-bar").style.display = "block";
 
       var script = document.createElement("script");
+      script.crossOrigin = "anonymous";
       script.src = loaderUrl;
       // GPRO_LOAD_HOTFIX_20261212: bounded retries, progress and low-memory mobile rendering.
       const loadStatus = document.querySelector("#gpro-load-status");
@@ -195,6 +199,11 @@
         retry.style.cssText = "display:block;margin:8px auto;padding:8px;color:#111;background:white;border:1px solid #888;border-radius:4px;";
         retry.onclick = () => window.location.reload();
         loadStatus.appendChild(retry);
+        const standard = document.createElement("a");
+        standard.href = "./index-standard.html";
+        standard.textContent = "通常版で開く";
+        standard.style.cssText = "display:block;color:white;margin:8px;";
+        loadStatus.appendChild(standard);
       }
       async function fetchPart(part, index, count, completed, total, source) {
         let lastError;
@@ -262,39 +271,16 @@
         let blobUrl = null;
         let initializationTimer = null;
         try {
-          // GPRO_CLOUDFLARE_DELIVERY_20261212: versioned data assets only.
-          const githubParts = [{"path":"Build/Gpro_exhibit_build.data.unityweb.part00","size":67108864},{"path":"Build/Gpro_exhibit_build.data.unityweb.part01","size":67108864},{"path":"Build/Gpro_exhibit_build.data.unityweb.part02","size":23018451}].map(part => ({
-            path: part.path + buildVersion, size: part.size
-          }));
-          const cloudflareParts = [{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part00","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part01","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part02","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part03","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part04","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part05","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part06","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part07","size":10435539}];
-          const total = 157236179;
-          async function downloadParts(parts, source) {
-            const blobs = [];
-            let completed = 0;
-            try {
-              for (let i = 0; i < parts.length; i++) {
-                blobs.push(await fetchPart(parts[i], i, parts.length, completed, total, source));
-                completed += parts[i].size;
-                showProgress(65 * completed / total, source + " 取得済み " +
-                  Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB");
-              }
-              return blobs;
-            } catch (error) {
-              blobs.length = 0;
-              throw error;
-            }
-          }
-          let blobs;
-          if (new URLSearchParams(window.location.search).get("delivery") === "github") {
-            blobs = await downloadParts(githubParts, "GitHub");
-          } else {
-            try {
-              blobs = await downloadParts(cloudflareParts, "Cloudflare");
-            } catch (error) {
-              console.warn("[Gpro loader] Cloudflare delivery failed; using GitHub", error);
-              showProgress(0, "予備配信先に切り替えています…");
-              blobs = await downloadParts(githubParts, "GitHub");
-            }
+          // Independent light build: do not mix standard and light assets.
+          const parts = [{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d/Gpro_exhibit_build_light_build.data.unityweb.part00","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d/Gpro_exhibit_build_light_build.data.unityweb.part01","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d/Gpro_exhibit_build_light_build.data.unityweb.part02","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d/Gpro_exhibit_build_light_build.data.unityweb.part03","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/light-5759e08d713d/Gpro_exhibit_build_light_build.data.unityweb.part04","size":6022129}];
+          const total = 89908209;
+          const blobs = [];
+          let completed = 0;
+          for (let i = 0; i < parts.length; i++) {
+            blobs.push(await fetchPart(parts[i], i, parts.length, completed, total, "軽量版"));
+            completed += parts[i].size;
+            showProgress(65 * completed / total, "軽量版 取得済み " +
+              Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB");
           }
           const allData = new Blob(blobs, {type: "application/octet-stream"});
           if (allData.size !== total) throw new Error("ゲームデータの合計サイズ不一致");
@@ -322,7 +308,7 @@
       };
 
       document.body.appendChild(script);
-
+      }
     </script>
     <script src="https://unpkg.com/@simplewebauthn/browser@14.0.0/dist/bundle/index.umd.min.js"></script>
   <script src="passkey-exhibit.js?v=20261104-door-landscape"></script>
