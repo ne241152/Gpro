@@ -71,6 +71,7 @@
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
+        <div id="gpro-load-status" role="status" aria-live="polite" style="color:white;background:#182235;padding:8px;margin:4px auto;text-align:center;font:14px sans-serif;max-width:280px;border-radius:4px;">読み込み準備中…</div>
         <div id="unity-progress-bar-empty">
           <div id="unity-progress-bar-full"></div>
         </div>
@@ -115,12 +116,15 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Gpro_exhibit_build.loader.js";
+      var buildVersion = "?v=77e06ff";
+      var loaderUrl = buildUrl + "/Gpro_exhibit_build.loader.js" + buildVersion;
       var config = {
         arguments: [],
         dataUrl: buildUrl + "/Gpro_exhibit_build.data.unityweb",
-        frameworkUrl: buildUrl + "/Gpro_exhibit_build.framework.js.unityweb",
-        codeUrl: buildUrl + "/Gpro_exhibit_build.wasm.unityweb",
+        frameworkUrl: buildUrl + "/Gpro_exhibit_build.framework.js.unityweb" + buildVersion,
+        codeUrl: buildUrl + "/Gpro_exhibit_build.wasm.unityweb" + buildVersion,
+        // Do not persist the temporary, unique Blob URL in Unity’s IndexedDB cache.
+        cacheControl: function(url) { return /\.bundle(?:\?|$)/.test(url) ? "must-revalidate" : "no-store"; },
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "My project (3)",
@@ -162,7 +166,7 @@
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        config.devicePixelRatio = 1;
 
 
       } else {
@@ -175,38 +179,91 @@
 
       var script = document.createElement("script");
       script.src = loaderUrl;
+      // GPRO_LOAD_HOTFIX_20261212: bounded retries, progress and low-memory mobile rendering.
+      const loadStatus = document.querySelector("#gpro-load-status");
+      const progressFill = document.querySelector("#unity-progress-bar-full");
+      function showProgress(pct, message) {
+        progressFill.style.width = Math.max(0, Math.min(100, pct)) + "%";
+        loadStatus.textContent = message;
+      }
+      function showFailure(message) {
+        console.error("[Gpro loader]", message);
+        loadStatus.textContent = message + "。通信状況を確認し、必要に応じて再試行してください。";
+        const retry = document.createElement("button");
+        retry.type = "button";
+        retry.textContent = "もう一度読み込む";
+        retry.style.cssText = "display:block;margin:8px auto;padding:8px;color:#111;background:white;border:1px solid #888;border-radius:4px;";
+        retry.onclick = () => window.location.reload();
+        loadStatus.appendChild(retry);
+      }
+      async function fetchPart(part, index, count, completed, total) {
+        let lastError;
+        for (let attempt = 0; attempt < 2; attempt++) {
+          const controller = new AbortController();
+          // Allow slow connections, but do not wait indefinitely.
+          const timer = setTimeout(() => controller.abort(), 180000);
+          try {
+            showProgress(65 * completed / total,
+              "ゲームデータ取得中 " + (index + 1) + "/" + count +
+              "（" + Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB 完了）" +
+              (attempt ? " 再試行中" : ""));
+            const response = await fetch(part.path + buildVersion, {
+              cache: attempt ? "reload" : "default",
+              signal: controller.signal
+            });
+            if (!response.ok) throw new Error("HTTP " + response.status);
+            // Keep binary data in Blob form rather than accumulating JS byte arrays.
+            const blob = await response.blob();
+            if (blob.size !== part.size) throw new Error("サイズ不一致");
+            return blob;
+          } catch (error) {
+            lastError = error;
+            console.warn("[Gpro loader] part", index + 1, "attempt", attempt + 1, error);
+          } finally {
+            clearTimeout(timer);
+          }
+        }
+        throw new Error("データ " + (index + 1) + "/" + count + " の取得失敗: " + String(lastError));
+      }
+      script.onerror = () => showFailure("Unityローダーの取得に失敗しました");
       script.onload = async () => {
-        // GPRO_DATA_PARTS_V1: reassemble Unity's original compressed data.
+        let blobUrl = null;
+        let initializationTimer = null;
         try {
           const parts = [{"path": "Build/Gpro_exhibit_build.data.unityweb.part00", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part01", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part02", "size": 23018451}];
+          const total = 157236179;
           const blobs = [];
-          for (const part of parts) {
-            const response = await fetch(part.path, {cache: "no-store"});
-            if (!response.ok) throw new Error(part.path + ": HTTP " + response.status);
-            const blob = await response.blob();
-            if (blob.size !== part.size) throw new Error(part.path + ": サイズが一致しません");
-            blobs.push(blob);
+          let completed = 0;
+          for (let i = 0; i < parts.length; i++) {
+            blobs.push(await fetchPart(parts[i], i, parts.length, completed, total));
+            completed += parts[i].size;
+            showProgress(65 * completed / total, "ゲームデータ取得済み " +
+              Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB");
           }
           const allData = new Blob(blobs, {type: "application/octet-stream"});
-          if (allData.size !== 157236179) throw new Error("ゲームデータの合計サイズが一致しません");
-          config.dataUrl = URL.createObjectURL(allData);
+          if (allData.size !== total) throw new Error("ゲームデータの合計サイズ不一致");
+          blobUrl = URL.createObjectURL(allData);
+          config.dataUrl = blobUrl;
+          blobs.length = 0;
+          showProgress(65, "Unityを起動しています…");
+          initializationTimer = setTimeout(() => {
+            loadStatus.textContent = "Unityの起動に時間がかかっています。不要なタブを閉じてお待ちください。";
+          }, 60000);
+          const unityInstance = await createUnityInstance(canvas, config, (progress) => {
+            showProgress(65 + 35 * progress, "Unity起動中 " + Math.round(100 * progress) + "%");
+          });
+          window.GproUnityInstance = unityInstance;
+          document.querySelector("#unity-loading-bar").style.display = "none";
+          document.querySelector("#unity-fullscreen-button").onclick = () => {
+            unityInstance.SetFullscreen(1);
+          };
         } catch (error) {
-          unityShowBanner("ゲームデータの取得に失敗しました: " + String(error), "error");
-          return;
+          showFailure("ゲームの起動に失敗しました: " + String(error));
+        } finally {
+          if (initializationTimer !== null) clearTimeout(initializationTimer);
+          if (blobUrl !== null) URL.revokeObjectURL(blobUrl);
         }
-        createUnityInstance(canvas, config, (progress) => {
-          document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
-              }).then((unityInstance) => {
-                window.GproUnityInstance = unityInstance;
-                document.querySelector("#unity-loading-bar").style.display = "none";
-                document.querySelector("#unity-fullscreen-button").onclick = () => {
-                  unityInstance.SetFullscreen(1);
-                };
-
-              }).catch((message) => {
-                alert(message);
-              });
-            };
+      };
 
       document.body.appendChild(script);
 
