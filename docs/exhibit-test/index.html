@@ -196,7 +196,7 @@
         retry.onclick = () => window.location.reload();
         loadStatus.appendChild(retry);
       }
-      async function fetchPart(part, index, count, completed, total) {
+      async function fetchPart(part, index, count, completed, total, source) {
         let lastError;
         for (let attempt = 0; attempt < 2; attempt++) {
           const controller = new AbortController();
@@ -210,7 +210,7 @@
           function render() {
             const bytes = completed + received;
             showProgress(65 * bytes / total,
-              "ゲームデータ取得中 " + (index + 1) + "/" + count +
+              source + " から取得中 " + (index + 1) + "/" + count +
               "（" + (bytes / 1000000).toFixed(1) + "/" + Math.round(total / 1000000) + " MB）" +
               (attempt ? " 再試行中" : ""));
           }
@@ -218,7 +218,7 @@
             render();
             // Abort only after two minutes without any incoming bytes.
             armTimeout(120000);
-            const response = await fetch(part.path + buildVersion, {
+            const response = await fetch(part.path, {
               cache: attempt ? "reload" : "default",
               signal: controller.signal
             });
@@ -262,15 +262,39 @@
         let blobUrl = null;
         let initializationTimer = null;
         try {
-          const parts = [{"path": "Build/Gpro_exhibit_build.data.unityweb.part00", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part01", "size": 67108864}, {"path": "Build/Gpro_exhibit_build.data.unityweb.part02", "size": 23018451}];
+          // GPRO_CLOUDFLARE_DELIVERY_20261212: versioned data assets only.
+          const githubParts = [{"path":"Build/Gpro_exhibit_build.data.unityweb.part00","size":67108864},{"path":"Build/Gpro_exhibit_build.data.unityweb.part01","size":67108864},{"path":"Build/Gpro_exhibit_build.data.unityweb.part02","size":23018451}].map(part => ({
+            path: part.path + buildVersion, size: part.size
+          }));
+          const cloudflareParts = [{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part00","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part01","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part02","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part03","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part04","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part05","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part06","size":20971520},{"path":"https://gpro-exhibit-assets.gpro-security.workers.dev/77e06ff/Gpro_exhibit_build.data.unityweb.part07","size":10435539}];
           const total = 157236179;
-          const blobs = [];
-          let completed = 0;
-          for (let i = 0; i < parts.length; i++) {
-            blobs.push(await fetchPart(parts[i], i, parts.length, completed, total));
-            completed += parts[i].size;
-            showProgress(65 * completed / total, "ゲームデータ取得済み " +
-              Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB");
+          async function downloadParts(parts, source) {
+            const blobs = [];
+            let completed = 0;
+            try {
+              for (let i = 0; i < parts.length; i++) {
+                blobs.push(await fetchPart(parts[i], i, parts.length, completed, total, source));
+                completed += parts[i].size;
+                showProgress(65 * completed / total, source + " 取得済み " +
+                  Math.round(completed / 1000000) + "/" + Math.round(total / 1000000) + " MB");
+              }
+              return blobs;
+            } catch (error) {
+              blobs.length = 0;
+              throw error;
+            }
+          }
+          let blobs;
+          if (new URLSearchParams(window.location.search).get("delivery") === "github") {
+            blobs = await downloadParts(githubParts, "GitHub");
+          } else {
+            try {
+              blobs = await downloadParts(cloudflareParts, "Cloudflare");
+            } catch (error) {
+              console.warn("[Gpro loader] Cloudflare delivery failed; using GitHub", error);
+              showProgress(0, "予備配信先に切り替えています…");
+              blobs = await downloadParts(githubParts, "GitHub");
+            }
           }
           const allData = new Blob(blobs, {type: "application/octet-stream"});
           if (allData.size !== total) throw new Error("ゲームデータの合計サイズ不一致");
